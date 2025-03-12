@@ -1,44 +1,46 @@
-<div style="text-align:center; margin:20px 0;">
-  <!-- Banner ilustrativo - substitua pela URL da sua imagem -->
-  <img src="https://github.com/booletech/projetowikifemar/blob/master/assets/imagens/1-apresentacao.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+<div style="text-align:center; margin-top:20px;">
+  <!-- Banner ilustrativo para Acesso - substitua a URL conforme necessário -->
+  <img src="https://via.placeholder.com/800x200.png?text=Acesso+Rationalis" alt="Acesso Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
-# ACESSO
+# Acesso
 
-Bem-vindo à documentação do **Rationalis**, o sistema ERP interno da FEMAR que integra e simplifica a gestão dos setores de Projetos, RH, Financeiro, Aquisições, e demais áreas.
+Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 
-<div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
-  <h2 style="text-align:center; margin-bottom:10px;">Sobre o Rationalis</h2>
-  <p style="font-size:16px; text-align:justify;">
-    Desenvolvido pela equipe de TI interna, o Rationalis foi criado para proporcionar uma visão integrada e em tempo real dos processos institucionais. A ferramenta reúne dados cadastrais, informações financeiras, solicitações de aquisição, atividades de RH e muito mais, facilitando o acesso e a tomada de decisões.
-  </p>
-  <ul style="font-size:16px; margin-left:20px;">
-    <li><strong>Dados Cadastrais:</strong> Informações completas sobre projetos, coordenadores e equipes.</li>
-    <li><strong>Informações Financeiras:</strong> Controle de desembolsos, saldos e demonstrativos de recursos.</li>
-    <li><strong>Aquisições:</strong> Gerenciamento de solicitações de bens/serviços, diárias, passagens e contratações.</li>
-    <li><strong>Recursos Humanos:</strong> Processos de progressão, desligamento, e relatórios de funcionários.</li>
-  </ul>
+## 1. Acesso ao Portal da FEMAR
+
+1. Acesse o [Portal da FEMAR](https://fundacaofemar.org.br/portalwordpress).
+2. No canto direito da tela, clique em **Área do Coordenador**.
+3. Na nova tela, selecione o botão **RATIONALIS - Módulo Externo** para ser redirecionado ao sistema.
+
+## 2. Login no Rationalis
+
+- **Página de Login:**  
+  Você será direcionado para a página de login do Rationalis.
+- **Credenciais:**  
+  Insira seu **login** e **senha** fornecidos pela equipe de apoio técnico da FEMAR.
+- **Dúvidas sobre Credenciais:**  
+  Caso você não possua suas credenciais ou esteja enfrentando problemas para acessar, entre em contato com o suporte.
+
+<div style="background-color:#f7f7f7; padding:15px; border-radius:8px; margin:20px 0;">
+  <strong>Observação:</strong>
+  <p>As opções disponíveis na tela de login podem variar conforme as permissões associadas ao seu cargo. Se tiver dificuldades, verifique suas credenciais ou entre em contato com o suporte técnico.</p>
 </div>
 
-<div style="text-align:center; margin:30px 0;">
-  <h3 style="margin-bottom:10px;">Objetivos da Wiki</h3>
-  <p style="font-size:16px;">
-    Esta documentação foi elaborada para orientar os usuários do módulo Coordenador do Rationalis, oferecendo um guia completo e interativo para acessar, entender e utilizar as diversas funcionalidades do sistema.
-  </p>
-</div>
+## 3. Recuperação de Senha
 
-<div style="background-color:#e9ecef; padding:15px; border-radius:5px; margin:20px 0;">
-  <h4 style="text-align:center; margin-bottom:10px;">Destaques do Sistema</h4>
-  <ul style="font-size:16px; margin-left:20px;">
-    <li>Interface intuitiva e de fácil navegação.</li>
-    <li>Integração completa entre os setores da FEMAR.</li>
-    <li>Atualizações constantes para melhor desempenho.</li>
-  </ul>
-</div>
+- Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
+- Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
 
-<div style="text-align:center; margin:30px 0;">
-  <p style="font-size:14px; color:#555;">
-    Última atualização: <em>12/03/2025</em>
-  </p>
-</div>
+## Contato para Suporte
 
+Em caso de dúvidas ou problemas com o acesso, utilize os seguintes canais:
+
+- **Telefone:** (21) 3237-9500  
+- **E-mail:** [suporte@femar.org.br](mailto:suporte@femar.org.br)
+
+---
+
+<div style="text-align:center; margin-top:30px;">
+  <em>Última atualização: DD/MM/AAAA</em>
+</div>
