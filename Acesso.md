@@ -24,7 +24,7 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 
 <div style="background-color:#f7f7f7; padding:15px; border-radius:8px; margin:20px 0;">
   <strong>Observação:</strong>
-  <p>As opções disponíveis na tela de login podem variar conforme as permissões associadas ao seu cargo. Se tiver dificuldades, verifique suas credenciais ou entre em contato com o suporte técnico.</p>
+  <p>As opções disponíveis na pagina inicial podem variar conforme as permissões associadas ao seu cargo. Se tiver dificuldades, verifique suas credenciais ou entre em contato com o suporte técnico.</p>
 </div>
 
 ## 3. Recuperação de Senha
