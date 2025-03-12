@@ -28,14 +28,12 @@ Utilize o menu lateral (_Sidebar_) para acessar as principais seções:
 - **Facilitar o Uso:** Orientar os usuários com guias, tutoriais e FAQs para utilização eficaz do sistema.
 - **Apoiar Decisões:** Disponibilizar informações atualizadas que auxiliem na tomada de decisões em tempo real.
 
----
+### Feedback e Sugestões
 
-## Atualizações e Suporte
-
-Mantenha-se informado sobre as últimas melhorias e atualizações do sistema.  
-Em caso de dúvidas ou para suporte, entre em contato pelo e-mail: [suporte@femar.org.br](mailto:suporte@femar.org.br).
+Sua opinião é fundamental para aprimorarmos continuamente o Rationalis. Envie suas sugestões e feedback para nossa equipe de suporte e ajude-nos a tornar o sistema ainda melhor.
 
 ---
+
 
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: DD/MM/AAAA</em>
