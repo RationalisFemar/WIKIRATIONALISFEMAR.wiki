@@ -1,6 +1,6 @@
 <div style="text-align:center; margin-top:20px;">
   <!-- Banner ilustrativo - substitua pela URL da sua imagem -->
-  <img src="https://via.placeholder.com/800x200.png?text=Portal+Rationalis" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/RATIONALIS/logo%20manual.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 # Bem-vindo à Wiki do Rationalis
