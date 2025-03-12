@@ -12,6 +12,10 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 1. Acesse o [Portal da FEMAR](https://fundacaofemar.org.br/portalwordpress).
 2. No canto direito da tela, clique em **Área do Coordenador**.
 3. Na nova tela, selecione o botão **RATIONALIS - Módulo Externo** para ser redirecionado ao sistema.
+<div style="text-align:center; margin-top:20px;">
+  <!-- Banner ilustrativo para Acesso - substitua a URL conforme necessário -->
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/RATIONALIS/Moduloexternoclick.gif" alt="Acesso Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+</div>
 
 ## 2. Login no Rationalis
 
