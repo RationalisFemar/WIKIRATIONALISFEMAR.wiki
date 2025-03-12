@@ -32,15 +32,8 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 - Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
 - Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
 
-## Contato para Suporte
 
-Em caso de dúvidas ou problemas com o acesso, utilize os seguintes canais:
-
-- **Telefone:** (21) 3237-9500  
-- **E-mail:** [suporte@femar.org.br](mailto:suporte@femar.org.br)
-
----
 
 <div style="text-align:center; margin-top:30px;">
-  <em>Última atualização: DD/MM/AAAA</em>
+  <em>Última atualização: 12/03/2025</em>
 </div>
