@@ -3,7 +3,7 @@
   <img src="https://github.com/booletech/projetowikifemar/blob/master/assets/imagens/1-apresentacao.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
-# Apresentação
+# ACESSO
 
 Bem-vindo à documentação do **Rationalis**, o sistema ERP interno da FEMAR que integra e simplifica a gestão dos setores de Projetos, RH, Financeiro, Aquisições, e demais áreas.
 
