@@ -1,7 +1,7 @@
 * [1-Apresentação](Apresentacao)
 * [2-Acesso](Acesso)
 * [3-Projeto](Projeto)
-  * [3.1 Detalhar Projeto](Projeto/Detalhar_Projeto)
+* [3.1 Detalhar Projeto](Projeto/Detalhar_Projeto)
   * [3.2 Resumo do Projeto](Projeto/Resumo_do_Projeto)
   * [3.3 Cronograma Desembolso](Projeto/Cronograma_Desembolso)
 * [4-Aquisições](Aquisicoes)
