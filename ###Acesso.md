@@ -1,9 +1,4 @@
-<div style="text-align:center; margin-top:20px;">
-  <!-- Banner ilustrativo para Acesso - substitua a URL conforme necessário -->
-  <img src="https://via.placeholder.com/800x200.png?text=Acesso+Rationalis" alt="Acesso Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
-</div>
-
-# Acesso
+## Acesso
 
 Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 
