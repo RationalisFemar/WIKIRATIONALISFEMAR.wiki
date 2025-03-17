@@ -1,44 +1,55 @@
 <div style="text-align:center; margin:20px 0;">
-  <!-- Banner ilustrativo - substitua pela URL da sua imagem -->
-  <img src="https://github.com/booletech/projetowikifemar/blob/master/assets/imagens/1-apresentacao.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+  <!-- Banner ilustrativo para Projeto - substitua a URL conforme necessário -->
+  <img src="https://via.placeholder.com/800x200.png?text=Modulo+Projeto" alt="Banner Projeto" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
-### PROJETO
+# Projeto
 
-Bem-vindo à documentação do **Rationalis**, o sistema ERP interno da FEMAR que integra e simplifica a gestão dos setores de Projetos, RH, Financeiro, Aquisições, e demais áreas.
+Esta seção oferece uma visão geral dos projetos gerenciados pela FEMAR através do **Rationalis**. Aqui você poderá acompanhar detalhes, resumos e cronogramas dos projetos, facilitando o monitoramento e a tomada de decisões.
 
 <div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
-  <h2 style="text-align:center; margin-bottom:10px;">Sobre o Rationalis</h2>
+  <h2 style="text-align:center; margin-bottom:10px;">Sobre o Módulo Projeto</h2>
   <p style="font-size:16px; text-align:justify;">
-    Desenvolvido pela equipe de TI interna, o Rationalis foi criado para proporcionar uma visão integrada e em tempo real dos processos institucionais. A ferramenta reúne dados cadastrais, informações financeiras, solicitações de aquisição, atividades de RH e muito mais, facilitando o acesso e a tomada de decisões.
+    No módulo Projeto, o Rationalis permite que você acesse informações detalhadas dos projetos, tais como dados contratuais, informações do coordenador, equipe executora e indicadores financeiros. Além disso, é possível visualizar resumos e cronogramas de desembolso, que auxiliam no planejamento e na análise do andamento dos projetos.
   </p>
   <ul style="font-size:16px; margin-left:20px;">
-    <li><strong>Dados Cadastrais:</strong> Informações completas sobre projetos, coordenadores e equipes.</li>
-    <li><strong>Informações Financeiras:</strong> Controle de desembolsos, saldos e demonstrativos de recursos.</li>
-    <li><strong>Aquisições:</strong> Gerenciamento de solicitações de bens/serviços, diárias, passagens e contratações.</li>
-    <li><strong>Recursos Humanos:</strong> Processos de progressão, desligamento, e relatórios de funcionários.</li>
+    <li><strong>Detalhar Projeto:</strong> Acesse informações completas e atualizadas sobre cada projeto.</li>
+    <li><strong>Resumo do Projeto:</strong> Obtenha uma visão consolidada com os principais indicadores.</li>
+    <li><strong>Cronograma Desembolso:</strong> Confira as datas e valores previstos para os desembolsos.</li>
   </ul>
 </div>
 
 <div style="text-align:center; margin:30px 0;">
-  <h3 style="margin-bottom:10px;">Objetivos da Wiki</h3>
-  <p style="font-size:16px;">
-    Esta documentação foi elaborada para orientar os usuários do módulo Coordenador do Rationalis, oferecendo um guia completo e interativo para acessar, entender e utilizar as diversas funcionalidades do sistema.
-  </p>
+  <h3 style="margin-bottom:10px;">Navegue pelos Submódulos do Projeto</h3>
 </div>
 
-<div style="background-color:#e9ecef; padding:15px; border-radius:5px; margin:20px 0;">
-  <h4 style="text-align:center; margin-bottom:10px;">Destaques do Sistema</h4>
-  <ul style="font-size:16px; margin-left:20px;">
-    <li>Interface intuitiva e de fácil navegação.</li>
-    <li>Integração completa entre os setores da FEMAR.</li>
-    <li>Atualizações constantes para melhor desempenho.</li>
-  </ul>
-</div>
+### 3.1 Detalhar Projeto
+Clique para ver todos os detalhes de cada projeto, incluindo dados cadastrais, informações contratuais e indicadores financeiros.
+- [3.1 Detalhar Projeto](Projeto/Detalhar_Projeto)
 
-<div style="text-align:center; margin:30px 0;">
-  <p style="font-size:14px; color:#555;">
-    Última atualização: <em>12/03/2025</em>
-  </p>
-</div>
+---
 
+### 3.2 Resumo do Projeto
+Visualize um resumo consolidado dos principais dados e resultados do projeto, com a opção de gerar relatórios.
+- [3.2 Resumo do Projeto](Projeto/Resumo_do_Projeto)
+
+---
+
+### 3.3 Cronograma Desembolso
+Consulte os cronogramas de desembolso, com datas, valores previstos e histórico de recebimentos.
+- [3.3 Cronograma Desembolso](Projeto/Cronograma_Desembolso)
+
+---
+
+## Informações Gerais
+
+O módulo Projeto do Rationalis integra todas as etapas do gerenciamento de projetos, proporcionando:
+- **Controle Total:** Monitoramento desde a criação até a finalização dos projetos.
+- **Informações Atualizadas:** Dados em tempo real para apoiar decisões estratégicas.
+- **Integração com Outros Setores:** Conexão com módulos de Aquisições, Financeiro e RH para uma gestão completa.
+
+---
+
+<div style="text-align:center; margin-top:30px;">
+  <em>Última atualização: DD/MM/AAAA</em>
+</div>
