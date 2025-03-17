@@ -25,19 +25,19 @@ Esta seção oferece uma visão geral dos projetos gerenciados pela FEMAR atrav�
 
 ### 3.1 Detalhar Projeto
 Clique para ver todos os detalhes de cada projeto, incluindo dados cadastrais, informações contratuais e indicadores financeiros.
-- [3.1 Detalhar Projeto](Projeto/Detalhar_Projeto)
+- [3.1 Detalhar Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto#31-detalhar-projeto)
 
 ---
 
 ### 3.2 Resumo do Projeto
 Visualize um resumo consolidado dos principais dados e resultados do projeto, com a opção de gerar relatórios.
-- [3.2 Resumo do Projeto](Projeto/Resumo_do_Projeto)
+- [3.2 Resumo do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto#32-resumo-do-projeto)
 
 ---
 
 ### 3.3 Cronograma Desembolso
 Consulte os cronogramas de desembolso, com datas, valores previstos e histórico de recebimentos.
-- [3.3 Cronograma Desembolso](Projeto/Cronograma_Desembolso)
+- [3.3 Cronograma Desembolso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto#33-cronograma-desembolso)
 
 ---
 
