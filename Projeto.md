@@ -1,5 +1,5 @@
 <div style="text-align:center; margin:20px 0;">
-  <!-- Banner ilustrativo para Projeto - substitua a URL conforme necessário -->
+  <!-- Banner ilustrativo para Projeto - substitua pela URL da sua imagem -->
   <img src="https://via.placeholder.com/800x200.png?text=M%C3%B3dulo+Projeto" alt="Banner Projeto" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
@@ -23,10 +23,14 @@ Esta seção reúne todas as funcionalidades do módulo **Projeto** do Rationali
   <h3 style="margin-bottom:10px;">Submódulos do Módulo Projeto</h3>
 </div>
 
-<!-- Seção 3.1 -->
-<h3 id="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto">3.1 Detalhar Projeto</h3>
+<!-- Seção 3.1 com link para a página específica -->
+<h3>
+  <a href="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto" target="_blank" style="color:inherit; text-decoration:none;">
+    3.1 Detalhar Projeto
+  </a>
+</h3>
 <p style="font-size:16px;">
-  Nesta seção, são apresentadas todas as informações detalhadas de cada projeto, incluindo dados contratuais, informações dos coordenadores, equipe executora e indicadores financeiros.
+  Clique no título acima para acessar a página com todas as informações detalhadas de cada projeto, incluindo dados contratuais, informações dos coordenadores, equipe executora e indicadores financeiros.
 </p>
 
 ---
