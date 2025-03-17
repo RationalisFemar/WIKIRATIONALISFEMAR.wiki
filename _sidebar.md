@@ -10,7 +10,7 @@
   * [4.3 Solicitação de Bolsista](Aquisicoes#43-solicita%C3%A7%C3%A3o-de-bolsista)
   * [4.4 Solicitação de Bens/Serviços](Aquisicoes#44-solicita%C3%A7%C3%A3o-de-bens-servi%C3%A7os)
   * [4.5 Solicitar Diária](Aquisicoes#45-solicitar-di%C3%A1ria)
-      * [4.5.1 Regras de Meia Diária](Aquisicoes#451-regras-de-meia-di%C3%A1ria)
+    * [4.5.1 Regras de Meia Diária](Aquisicoes#451-regras-de-meia-di%C3%A1ria)
   * [4.6 Comprovação de Diária](Aquisicoes#46-comprova%C3%A7%C3%A3o-de-di%C3%A1ria)
   * [4.7 Solicitar Passagem](Aquisicoes#47-solicitar-passagem)
   * [4.8 Consultar Ordem de Fornecimento](Aquisicoes#48-consultar-ordem-de-fornecimento)
