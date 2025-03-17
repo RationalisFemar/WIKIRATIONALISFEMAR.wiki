@@ -1,6 +1,6 @@
 <div style="text-align:center; margin:20px 0;">
-  <!-- Banner ilustrativo para Financeiro - substitua pela URL da sua imagem -->
-  <img src="https://via.placeholder.com/800x200.png?text=M%C3%B3dulo+Financeiro" alt="Banner Financeiro" style="max-width:100%; height:auto; border-radius:8px;">
+  <!-- Banner ilustrativo para Financeiro -->
+  <img src="https://raw.githubusercontent.com/RationalisFemar/WIKIRATIONALISFEMAR/main/assets/imagens/financeiro-banner.png" alt="Banner Financeiro" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 # Financeiro
@@ -32,8 +32,8 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Nesta seção, você pode consultar os pagamentos efetuados para cada projeto, aplicando filtros por data, valor e status.
 </p>
-<p style="font-style:italic; color:#555;">
-  [(Financeiro/1-Consulta de Pag. do Projeto/3 - Dados do pgto.png](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/Financeiro/1-Consulta%20de%20Pag.%20do%20Projeto/1%20-%20Cons.%20pgto.png)]
+<p style="text-align:center;">
+  <img src="https://raw.githubusercontent.com/RationalisFemar/WIKIRATIONALISFEMAR/Prints-telaswiki/Financeiro/1-Consulta%20de%20Pag.%20do%20Projeto/1%20-%20Cons.%20pgto.png" alt="Consulta de Pagamentos" style="max-width:100%; height:auto; border-radius:8px;">
 </p>
 
 ---
@@ -43,7 +43,7 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Visualize um demonstrativo detalhado dos recursos disponíveis e utilizados em cada projeto, com opções para exportação e análise aprofundada.
 </p>
-<p style="font-style:italic; color:#555;">
+<p style="text-align:center; font-style:italic; color:#555;">
   [Inserir imagem ilustrativa do demonstrativo de recursos aqui]
 </p>
 
@@ -54,7 +54,7 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Acompanhe os valores comprometidos para os projetos, facilitando o controle dos desembolsos e a previsão de custos.
 </p>
-<p style="font-style:italic; color:#555;">
+<p style="text-align:center; font-style:italic; color:#555;">
   [Inserir imagem ilustrativa do demonstrativo do comprometido aqui]
 </p>
 
@@ -65,7 +65,7 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Consulte as ordens de pagamento referentes aos bolsistas, com detalhes sobre os filtros aplicados e os resultados apresentados.
 </p>
-<p style="font-style:italic; color:#555;">
+<p style="text-align:center; font-style:italic; color:#555;">
   [Inserir imagem ilustrativa da consulta de ordem de pagamento de bolsista aqui]
 </p>
 
@@ -76,7 +76,7 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Acompanhe o processo de prestação de contas dos projetos, visualizando documentos e relatórios que evidenciam a aplicação dos recursos financeiros.
 </p>
-<p style="font-style:italic; color:#555;">
+<p style="text-align:center; font-style:italic; color:#555;">
   [Inserir imagem ilustrativa da prestação de contas aqui]
 </p>
 
@@ -87,7 +87,7 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Obtenha uma visão gerencial completa dos indicadores financeiros dos projetos, permitindo uma análise integrada e estratégica dos dados.
 </p>
-<p style="font-style:italic; color:#555;">
+<p style="text-align:center; font-style:italic; color:#555;">
   [Inserir imagem ilustrativa da consulta gerencial aqui]
 </p>
 
@@ -98,7 +98,7 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Verifique os saldos e as movimentações bancárias associadas aos projetos para um controle financeiro preciso.
 </p>
-<p style="font-style:italic; color:#555;">
+<p style="text-align:center; font-style:italic; color:#555;">
   [Inserir imagem ilustrativa da consulta bancária aqui]
 </p>
 
