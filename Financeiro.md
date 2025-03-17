@@ -1,52 +1,11 @@
-<!-- Bloco de estilos para Lightbox -->
-<style>
-/* Estilos para o Lightbox */
-.lightbox {
-  display: none;
-  position: fixed;
-  z-index: 9999;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0,0,0,0.8);
-  text-align: center;
-  padding-top: 60px;
-  transition: opacity 0.5s ease;
-}
-.lightbox:target {
-  display: block;
-}
-.lightbox-content {
-  max-width: 90%;
-  max-height: 90%;
-  border-radius: 8px;
-}
-.lightbox-close {
-  position: absolute;
-  top: 20px;
-  right: 35px;
-  color: #f1f1f1;
-  font-size: 40px;
-  font-weight: bold;
-  text-decoration: none;
-}
-.lightbox-close:hover,
-.lightbox-close:focus {
-  color: #bbb;
-  text-decoration: none;
-  cursor: pointer;
-}
-</style>
-
 <div style="text-align:center; margin:20px 0;">
-  <!-- Banner ilustrativo para Financeiro - substitua pela URL da sua imagem -->
+  <!-- Banner ilustrativo para Financeiro -->
   <img src="https://raw.githubusercontent.com/RationalisFemar/WIKIRATIONALISFEMAR/main/assets/imagens/financeiro-banner.png" alt="Banner Financeiro" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 # Financeiro
 
-Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Rationalis, permitindo o controle e a análise dos fluxos financeiros dos projetos. Aqui, você poderá consultar pagamentos, visualizar demonstrativos, acompanhar compromissos financeiros e monitorar as movimentações bancárias.
+Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Rationalis, permitindo o controle e a análise dos fluxos financeiros dos projetos. Aqui, você poderá consultar pagamentos, visualizar demonstrativos e acompanhar os compromissos financeiros, além de monitorar as movimentações bancárias.
 
 <div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
   <h2 style="text-align:center; margin-bottom:10px;">Sobre o Módulo Financeiro</h2>
@@ -73,18 +32,9 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <p style="font-size:16px;">
   Nesta seção, você pode consultar os pagamentos efetuados para cada projeto, aplicando filtros por data, valor e status.
 </p>
-<div style="text-align:center; margin:20px 0;">
-  <!-- Miniatura com Lightbox -->
-  <a href="#lightbox-5-1">
-    <img src="https://raw.githubusercontent.com/RationalisFemar/WIKIRATIONALISFEMAR/Prints-telaswiki/Financeiro/1-Consulta%20de%20Pag.%20do%20Projeto/1-%20Cons.%20pgto.png" alt="Consulta de Pagamentos" style="max-width:80%; height:auto; border:1px solid #ccc;">
-  </a>
-  <p style="font-size:14px; color:#555;">Clique na imagem para ampliá-la</p>
-</div>
-<!-- Lightbox Modal para 5.1 -->
-<div id="lightbox-5-1" class="lightbox">
-  <a href="#" class="lightbox-close">&times;</a>
-  <img class="lightbox-content" src="https://raw.githubusercontent.com/RationalisFemar/WIKIRATIONALISFEMAR/Prints-telaswiki/Financeiro/1-Consulta%20de%20Pag.%20do%20Projeto/1-%20Cons.%20pgto.png" alt="Consulta de Pagamentos Ampliada">
-</div>
+<p style="text-align:center;">
+  <img src="https://raw.githubusercontent.com/RationalisFemar/WIKIRATIONALISFEMAR/Prints-telaswiki/Financeiro/1-Consulta%20de%20Pag.%20do%20Projeto/1%20-%20Cons.%20pgto.png" alt="Consulta de Pagamentos" style="max-width:100%; height:auto; border-radius:8px;">
+</p>
 
 ---
 
@@ -157,3 +107,8 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: DD/MM/AAAA</em>
 </div>
+
+
+
+
+
