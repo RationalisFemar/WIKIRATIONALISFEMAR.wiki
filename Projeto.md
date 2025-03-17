@@ -1,6 +1,6 @@
 <div style="text-align:center; margin:20px 0;">
   <!-- Banner ilustrativo para Projeto - substitua pela URL da sua imagem -->
-  <img src="https://via.placeholder.com/800x200.png?text=M%C3%B3dulo+Projeto" alt="Banner Projeto" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro3.1_Detalhar-Projeto" alt="Banner Projeto" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 # Projeto
