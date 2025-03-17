@@ -1,6 +1,3 @@
-Segue um exemplo de página "RH" em Markdown, estruturada com seções e links para as subseções específicas do módulo, além de placeholders para futuras inserções de imagens:
-
-```markdown
 <div style="text-align:center; margin:20px 0;">
   <!-- Banner ilustrativo para RH - substitua a URL conforme necessário -->
   <img src="https://via.placeholder.com/800x200.png?text=Módulo+RH" alt="Banner RH" style="max-width:100%; height:auto; border-radius:8px;">
@@ -65,17 +62,3 @@ Gere relatórios detalhados com informações dos colaboradores envolvidos em ca
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: DD/MM/AAAA</em>
 </div>
-```
-
-### Orientações:
-
-- **Links Relativos:**  
-  Certifique-se de que os links (por exemplo, `RH/Progressao_Promocao`) correspondam exatamente aos nomes das páginas criadas na sua Wiki. Se houver espaços ou caracteres especiais, ajuste a codificação conforme necessário.
-
-- **Placeholders para Imagens:**  
-  As notas entre colchetes servem como sinalização para que, futuramente, você inclua as imagens ilustrativas correspondentes ao conteúdo de cada submódulo.
-
-- **Data de Atualização:**  
-  Atualize "Última atualização: DD/MM/AAAA" com a data real da última modificação.
-
-Essa estrutura organiza de forma clara as funcionalidades do módulo de RH, permitindo que os usuários acessem facilmente cada submódulo e visualizem as informações relevantes. Se precisar de mais ajustes ou tiver dúvidas, estou à disposição para ajudar!
