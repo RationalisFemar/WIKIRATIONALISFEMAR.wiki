@@ -18,7 +18,6 @@ Esta seção reúne todas as funcionalidades do módulo **Projeto** do Rationali
     <li><strong>Cronograma Desembolso:</strong> Consulta de datas e valores previstos para os desembolsos.</li>
   </ul>
   <p style="text-align:center; font-style:italic; color:#555;">
-    [Inserir imagem ilustrativa do módulo Projeto aqui]
   </p>
 </div>
 
