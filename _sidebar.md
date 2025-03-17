@@ -5,7 +5,7 @@
   * [3.2 Resumo do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto#32-resumo-do-projeto)
   * [3.3 Cronograma Desembolso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto#33-cronograma-desembolso)
 * [4-Aquisições](Aquisicoes)
-  * [4.1 Consultar Solicitações de Aquisição](Aquisicoes/Consultar_Solicitacoes)
+  * [4.1 Consultar Solicitações de Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes#41-consultar-solicita%C3%A7%C3%B5es-de-aquisi%C3%A7%C3%A3o)
   * [4.2 Solicitação de Serviço de Autônomo](Aquisicoes/Servico_Autonomo)
   * [4.3 Solicitação de Bolsista](Aquisicoes/Solicitacao_de_Bolsista)
   * [4.4 Solicitação de Bens/Serviços](Aquisicoes/Solicitacao_de_Bens_Servicos)
