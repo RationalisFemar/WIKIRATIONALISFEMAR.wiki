@@ -20,7 +20,7 @@ Esta seção reúne todas as funcionalidades do módulo **Projeto** do Rationali
 </div>
 
 <div style="text-align:center; margin:30px 0;">
-  <h3 style="margin-bottom:10px;">Submódulos do Módulo Projeto</h3>
+  <h3 style="margin-bottom:10px;">Funcionalidades do Módulo Projeto</h3>
 </div>
 
 <!-- Seção 3.1 com link para a página específica -->
