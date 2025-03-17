@@ -1,8 +1,3 @@
-<div style="text-align:center; margin:20px 0;">
-  <!-- Banner ilustrativo para Detalhar Projeto - substitua a URL conforme necessário -->
-  <img src="https://via.placeholder.com/800x200.png?text=Detalhar+Projeto" alt="Banner Detalhar Projeto" style="max-width:100%; height:auto; border-radius:8px;">
-</div>
-
 # Detalhar Projeto
 
 Nesta página, você encontrará informações completas e detalhadas de cada projeto gerenciado pelo Rationalis. O objetivo é fornecer uma visão integrada que abrange dados contratuais, informações do coordenador, equipe executora e indicadores financeiros para facilitar a gestão e o acompanhamento dos projetos.
