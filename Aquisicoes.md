@@ -1,92 +1,149 @@
 <div style="text-align:center; margin:20px 0;">
-  <!-- Banner ilustrativo para Aquisições - substitua a URL conforme necessário -->
-  <img src="https://via.placeholder.com/800x200.png?text=Módulo+Aquisi%C3%A7%C3%B5es" alt="Banner Aquisições" style="max-width:100%; height:auto; border-radius:8px;">
+  <!-- Banner ilustrativo para Aquisições - substitua pela URL da sua imagem -->
+  <img src="https://via.placeholder.com/800x200.png?text=M%C3%B3dulo+Aquisi%C3%A7%C3%B5es" alt="Banner Aquisições" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 # Aquisições
 
-Esta seção abrange todas as funcionalidades relacionadas ao módulo de **Aquisições** do Rationalis, permitindo o gerenciamento de solicitações de bens, serviços, diárias, passagens, requisições de pessoal e o controle de transferências de material permanente.
+Esta seção reúne todas as funcionalidades do módulo **Aquisições** do Rationalis, que integra os processos de solicitação, acompanhamento e gerenciamento de bens, serviços, diárias, passagens, contratações e o controle de transferências de material permanente.
 
 <div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
   <h2 style="text-align:center; margin-bottom:10px;">Sobre o Módulo de Aquisições</h2>
   <p style="font-size:16px; text-align:justify;">
-    No módulo de Aquisições, o Rationalis integra os processos de solicitação e acompanhamento de bens e serviços, incluindo:
+    No módulo de Aquisições, o sistema Rationalis facilita a realização e o monitoramento de solicitações, desde a consulta inicial até o recebimento final dos bens e serviços. Este módulo é essencial para garantir processos organizados e transparentes, contribuindo para uma gestão eficiente dos recursos.
   </p>
   <ul style="font-size:16px; margin-left:20px;">
-    <li><strong>Consultas:</strong> Visualize e filtre as solicitações de aquisição existentes.</li>
-    <li><strong>Serviços e Bolsistas:</strong> Solicite serviços de autônomos ou a contratação de bolsistas.</li>
-    <li><strong>Bens e Diárias:</strong> Registre solicitações para aquisição de bens, diárias e passagens.</li>
-    <li><strong>Requisições e Transferências:</strong> Controle a contratação de pessoal e o recebimento de material permanente.</li>
+    <li><strong>Consultas:</strong> Permite filtrar e visualizar as solicitações de aquisição.</li>
+    <li><strong>Solicitações:</strong> Abrange a contratação de serviços autônomos, solicitação de bolsistas, bens, diárias e passagens.</li>
+    <li><strong>Controle de Transferências:</strong> Garante o acompanhamento do recebimento dos materiais adquiridos.</li>
   </ul>
+  <p style="text-align:center; font-style:italic; color:#555;">
+    [Inserir imagem ilustrativa do módulo Aquisições aqui]
+  </p>
 </div>
 
 <div style="text-align:center; margin:30px 0;">
-  <h3 style="margin-bottom:10px;">Navegue pelos Submódulos de Aquisições</h3>
+  <h3 style="margin-bottom:10px;">Submódulos do Módulo de Aquisições</h3>
 </div>
 
-### 4.1 Consultar Solicitações de Aquisição
-Visualize todas as solicitações de aquisição com filtros para facilitar a busca e o acompanhamento.
-- [4.1 Consultar Solicitações de Aquisição](Aquisicoes/Consultar_Solicitacoes)
+<!-- Seção 4.1 -->
+<h3 id="41-consultar-solicitacoes-de-aquisicoes">4.1 Consultar Solicitações de Aquisição</h3>
+<p style="font-size:16px;">
+  Visualize e filtre as solicitações de aquisição, facilitando o acompanhamento e a gestão dos pedidos.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da consulta de solicitações de aquisição aqui]
+</p>
 
 ---
 
-### 4.2 Solicitação de Serviço de Autônomo
-Inclua uma solicitação para a contratação de serviços autônomos, com dados preenchidos automaticamente.
-- [4.2 Solicitação de Serviço de Autônomo](Aquisicoes/Servico_Autonomo)
+<!-- Seção 4.2 -->
+<h3 id="42-solicitacao-de-servico-de-autonomo">4.2 Solicitação de Serviço de Autônomo</h3>
+<p style="font-size:16px;">
+  Registre solicitações para a contratação de serviços autônomos, com os dados do projeto preenchidos automaticamente.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da solicitação de serviço de autônomo aqui]
+</p>
 
 ---
 
-### 4.3 Solicitação de Bolsista
-Cadastre solicitações para a contratação de bolsistas, informando os detalhes do projeto e do bolsista.
-- [4.3 Solicitação de Bolsista](Aquisicoes/Solicitacao_de_Bolsista)
+<!-- Seção 4.3 -->
+<h3 id="43-solicitacao-de-bolsista">4.3 Solicitação de Bolsista</h3>
+<p style="font-size:16px;">
+  Cadastre solicitações para a contratação de bolsistas, incluindo os dados do projeto e do bolsista.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da solicitação de bolsista aqui]
+</p>
 
 ---
 
-### 4.4 Solicitação de Bens/Serviços
-Registre solicitações para a aquisição de bens ou serviços, com especificações de item, quantidade e prazo.
-- [4.4 Solicitação de Bens/Serviços](Aquisicoes/Solicitacao_de_Bens_Servicos)
+<!-- Seção 4.4 -->
+<h3 id="44-solicitacao-de-bens-servicos">4.4 Solicitação de Bens/Serviços</h3>
+<p style="font-size:16px;">
+  Registre solicitações para aquisição de bens ou contratação de serviços, especificando itens, quantidades e prazos.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da solicitação de bens/serviços aqui]
+</p>
 
 ---
 
-### 4.5 Solicitar Diária
-Realize solicitações de diárias para colaboradores, com preenchimento automático dos dados do projeto.
-- [4.5 Solicitar Diária](Aquisicoes/Solicitar_Diaria)
+<!-- Seção 4.5 -->
+<h3 id="45-solicitar-diaria">4.5 Solicitar Diária</h3>
+<p style="font-size:16px;">
+  Efetue solicitações de diárias para colaboradores, integrando os dados do projeto automaticamente.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da solicitação de diária aqui]
+</p>
 
 ---
 
-### 4.5.1 Regras de Meia Diária
-Consulte as regras para o cálculo de meia diária, essenciais para a correta solicitação e aprovação.
-- [4.5.1 Regras de Meia Diária](Aquisicoes/Regras_Meia_Diaria)
+<!-- Seção 4.5.1 -->
+<h3 id="451-regras-de-meia-diaria">4.5.1 Regras de Meia Diária</h3>
+<p style="font-size:16px;">
+  Consulte as regras para o cálculo de meia diária, fundamentais para a correta solicitação e aprovação.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa das regras de meia diária aqui]
+</p>
 
 ---
 
-### 4.6 Comprovação de Diária
-Acompanhe o processo de comprovação das diárias solicitadas, com envio e verificação de documentos.
-- [4.6 Comprovação de Diária](Aquisicoes/Comprovacao_de_Diaria)
+<!-- Seção 4.6 -->
+<h3 id="46-comprovacao-de-diaria">4.6 Comprovação de Diária</h3>
+<p style="font-size:16px;">
+  Acompanhe a comprovação das diárias solicitadas, com verificação e envio dos documentos necessários.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da comprovação de diária aqui]
+</p>
 
 ---
 
-### 4.7 Solicitar Passagem
-Efetue solicitações de passagens (aéreas ou rodoviárias) inserindo os dados do projeto e do favorecido.
-- [4.7 Solicitar Passagem](Aquisicoes/Solicitar_Passagem)
+<!-- Seção 4.7 -->
+<h3 id="47-solicitar-passagem">4.7 Solicitar Passagem</h3>
+<p style="font-size:16px;">
+  Registre solicitações de passagens (aéreas ou rodoviárias), informando os dados do projeto e do colaborador.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da solicitação de passagem aqui]
+</p>
 
 ---
 
-### 4.8 Consultar Ordem de Fornecimento
-Consulte as ordens de fornecimento para monitorar o andamento e os detalhes das solicitações.
-- [4.8 Consultar Ordem de Fornecimento](Aquisicoes/Ordem_de_Fornecimento)
+<!-- Seção 4.8 -->
+<h3 id="48-consultar-ordem-de-fornecimento">4.8 Consultar Ordem de Fornecimento</h3>
+<p style="font-size:16px;">
+  Visualize as ordens de fornecimento para monitorar o andamento e os detalhes dos pedidos.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da consulta de ordem de fornecimento aqui]
+</p>
 
 ---
 
-### 4.9 Requisição de Pessoal
-Gerencie as solicitações de contratação de pessoal, registrando as informações necessárias para o processo.
-- [4.9 Requisição de Pessoal](Aquisicoes/Requisicao_de_Pessoal)
+<!-- Seção 4.9 -->
+<h3 id="49-requisicao-de-pessoal">4.9 Requisição de Pessoal</h3>
+<p style="font-size:16px;">
+  Gerencie as solicitações de contratação de pessoal, registrando todas as informações necessárias para o processo.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa da requisição de pessoal aqui]
+</p>
 
 ---
 
-### 4.10 Recebimento de Transferência de Material Permanente
-Controle o recebimento de material permanente, verificando os itens e o cumprimento dos procedimentos.
-- [4.10 Recebimento de Transferência de Material Permanente](Aquisicoes/Transferencia_Material_Permanente)
+<!-- Seção 4.10 -->
+<h3 id="410-recebimento-de-transferencia-de-material-permanente">4.10 Recebimento de Transferência de Material Permanente</h3>
+<p style="font-size:16px;">
+  Controle o recebimento de material permanente, verificando os itens e garantindo o cumprimento dos procedimentos.
+</p>
+<p style="font-style:italic; color:#555;">
+  [Inserir imagem ilustrativa do recebimento de transferência de material permanente aqui]
+</p>
 
 ---
 
