@@ -17,8 +17,6 @@ Esta seção reúne todas as funcionalidades do módulo **Projeto** do Rationali
     <li><strong>Resumo do Projeto:</strong> Visão consolidada com os principais indicadores.</li>
     <li><strong>Cronograma Desembolso:</strong> Consulta de datas e valores previstos para os desembolsos.</li>
   </ul>
-  <p style="text-align:center; font-style:italic; color:#555;">
-  </p>
 </div>
 
 <div style="text-align:center; margin:30px 0;">
@@ -30,9 +28,6 @@ Esta seção reúne todas as funcionalidades do módulo **Projeto** do Rationali
 <p style="font-size:16px;">
   Nesta seção, são apresentadas todas as informações detalhadas de cada projeto, incluindo dados contratuais, informações dos coordenadores, equipe executora e indicadores financeiros.
 </p>
-<p style="font-style:italic; color:#555;">
-  [Inserir imagem ilustrativa do detalhamento de projeto aqui]
-</p>
 
 ---
 
@@ -41,9 +36,6 @@ Esta seção reúne todas as funcionalidades do módulo **Projeto** do Rationali
 <p style="font-size:16px;">
   Aqui você encontra um resumo consolidado dos principais indicadores e dados de cada projeto, facilitando uma visão geral rápida e objetiva.
 </p>
-<p style="font-style:italic; color:#555;">
-  [Inserir imagem ilustrativa do resumo do projeto aqui]
-</p>
 
 ---
 
@@ -51,9 +43,6 @@ Esta seção reúne todas as funcionalidades do módulo **Projeto** do Rationali
 <h3 id="33-cronograma-desembolso">3.3 Cronograma Desembolso</h3>
 <p style="font-size:16px;">
   Nesta seção, os cronogramas de desembolso são apresentados com informações sobre datas, valores previstos e históricos de recebimentos, auxiliando no controle financeiro e na gestão dos recursos.
-</p>
-<p style="font-style:italic; color:#555;">
-  [Inserir imagem ilustrativa do cronograma de desembolso aqui]
 </p>
 
 ---
