@@ -1,5 +1,8 @@
 # Detalhar Projeto
 
+![Banner Financeiro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/Consultar%20Ordem%20de%20Fornecimento/1%20-%20Consulta%20ordem%20de%20fornecimento.png)
+
+
 Nesta página, você encontrará instruções detalhadas sobre como visualizar e interpretar as informações exibidas ao **detalhar um projeto** no Rationalis. Após fazer login no sistema e selecionar o projeto desejado, a tela de **Dados do Projeto** será exibida, contendo diversas abas que agrupam informações específicas.
 
 ---
