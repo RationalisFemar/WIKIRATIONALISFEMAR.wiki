@@ -26,7 +26,7 @@ Esta seção reúne todas as funcionalidades do módulo **Aquisições** do Rati
 ---
 
 ## 4.1 Consultar Solicitações de Aquisição
-- 📄 [Consultar Solicitações](Aquisicoes/Solicitacoes/Consultar)
+- 📄 [Consultar Solicitações](www.google.com)
 - 📄 [Detalhar Solicitações](Aquisicoes/Solicitacoes/Detalhar)
 - 📄 [Incluir/Alterar Solicitação](Aquisicoes/Solicitacoes/Incluir_Alterar)
 
