@@ -6,7 +6,7 @@ As opções estão divididas em três páginas específicas:
 
 ---
 
-## 🔍 [Consultar](Consultar_Solicitacoes/Consultar)
+## 🔍 [Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_consultar)
 
 Saiba como visualizar e filtrar solicitações de aquisição registradas no sistema, com base em diferentes critérios como tipo, projeto, status e data.
 
