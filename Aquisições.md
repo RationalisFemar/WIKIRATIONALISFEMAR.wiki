@@ -25,7 +25,7 @@ Esta seção reúne todas as funcionalidades do módulo **Aquisições** do Rati
 
 ---
 
-## [4.1 Consultar Solicitações de Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
+## [4.1 Consultar Solicitações de Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1%E2%80%90Aquisicoes_Consultar_Solicitacoes)
 
 ## [4.2 Solicitação de Serviço de Autônomo](Aquisicoes/Servico_Autonomo)
 
