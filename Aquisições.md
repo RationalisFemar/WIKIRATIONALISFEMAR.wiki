@@ -25,60 +25,27 @@ Esta seção reúne todas as funcionalidades do módulo **Aquisições** do Rati
 
 ---
 
-## 4.1 Consultar Solicitações de Aquisição
-- 📄 [Consultar Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar-Solicita%C3%A7%C3%B5es)
-- 📄 [Detalhar Solicitações](Aquisicoes/Solicitacoes/Detalhar)
-- 📄 [Incluir/Alterar Solicitação](Aquisicoes/Solicitacoes/Incluir_Alterar)
+## [4.1 Consultar Solicitações de Aquisição](Aquisicoes/Consultar_Solicitacoes)
 
-## 4.2 Solicitação de Serviço de Autônomo
-- 📄 [Consultar Serviço Autônomo](Aquisicoes/Servico_Autonomo/Consultar)
-- 📄 [Detalhar Serviço Autônomo](Aquisicoes/Servico_Autonomo/Detalhar)
-- 📄 [Incluir/Alterar Serviço Autônomo](Aquisicoes/Servico_Autonomo/Incluir_Alterar)
+## [4.2 Solicitação de Serviço de Autônomo](Aquisicoes/Servico_Autonomo)
 
-## 4.3 Solicitação de Bolsista
-- 📄 [Consultar Bolsista](Aquisicoes/Solicitacao_de_Bolsista/Consultar)
-- 📄 [Detalhar Bolsista](Aquisicoes/Solicitacao_de_Bolsista/Detalhar)
-- 📄 [Incluir/Alterar Bolsista](Aquisicoes/Solicitacao_de_Bolsista/Incluir_Alterar)
+## [4.3 Solicitação de Bolsista](Aquisicoes/Solicitacao_de_Bolsista)
 
-## 4.4 Solicitação de Bens/Serviços
-- 📄 [Consultar Bens/Serviços](Aquisicoes/Solicitacao_de_Bens_Servicos/Consultar)
-- 📄 [Detalhar Bens/Serviços](Aquisicoes/Solicitacao_de_Bens_Servicos/Detalhar)
-- 📄 [Incluir/Alterar Bens/Serviços](Aquisicoes/Solicitacao_de_Bens_Servicos/Incluir_Alterar)
+## [4.4 Solicitação de Bens/Serviços](Aquisicoes/Solicitacao_de_Bens_Servicos)
 
-## 4.5 Solicitação de Diária
-- 📄 [Consultar Diária](Aquisicoes/Solicitar_Diaria/Consultar)
-- 📄 [Detalhar Diária](Aquisicoes/Solicitar_Diaria/Detalhar)
-- 📄 [Incluir/Alterar Diária](Aquisicoes/Solicitar_Diaria/Incluir_Alterar)
+## [4.5 Solicitação de Diária](Aquisicoes/Solicitar_Diaria)
 
-## 4.5.1 Regras de Meia Diária
-- 📄 [Consultar Regras](Aquisicoes/Regras_Meia_Diaria/Consultar)
-- 📄 [Detalhar Regras](Aquisicoes/Regras_Meia_Diaria/Detalhar)
-- 📄 [Incluir/Alterar Regras](Aquisicoes/Regras_Meia_Diaria/Incluir_Alterar)
+## [4.5.1 Regras de Meia Diária](Aquisicoes/Regras_Meia_Diaria)
 
-## 4.6 Comprovação de Diária
-- 📄 [Consultar Comprovação](Aquisicoes/Comprovacao_de_Diaria/Consultar)
-- 📄 [Detalhar Comprovação](Aquisicoes/Comprovacao_de_Diaria/Detalhar)
-- 📄 [Incluir/Alterar Comprovação](Aquisicoes/Comprovacao_de_Diaria/Incluir_Alterar)
+## [4.6 Comprovação de Diária](Aquisicoes/Comprovacao_de_Diaria)
 
-## 4.7 Solicitação de Passagem
-- 📄 [Consultar Passagem](Aquisicoes/Solicitar_Passagem/Consultar)
-- 📄 [Detalhar Passagem](Aquisicoes/Solicitar_Passagem/Detalhar)
-- 📄 [Incluir/Alterar Passagem](Aquisicoes/Solicitar_Passagem/Incluir_Alterar)
+## [4.7 Solicitação de Passagem](Aquisicoes/Solicitar_Passagem)
 
-## 4.8 Consultar Ordem de Fornecimento
-- 📄 [Consultar Ordem](Aquisicoes/Ordem_de_Fornecimento/Consultar)
-- 📄 [Detalhar Ordem](Aquisicoes/Ordem_de_Fornecimento/Detalhar)
-- 📄 [Incluir/Alterar Ordem](Aquisicoes/Ordem_de_Fornecimento/Incluir_Alterar)
+## [4.8 Consultar Ordem de Fornecimento](Aquisicoes/Ordem_de_Fornecimento)
 
-## 4.9 Requisição de Pessoal
-- 📄 [Consultar Pessoal](Aquisicoes/Requisicao_de_Pessoal/Consultar)
-- 📄 [Detalhar Pessoal](Aquisicoes/Requisicao_de_Pessoal/Detalhar)
-- 📄 [Incluir/Alterar Pessoal](Aquisicoes/Requisicao_de_Pessoal/Incluir_Alterar)
+## [4.9 Requisição de Pessoal](Aquisicoes/Requisicao_de_Pessoal)
 
-## 4.10 Transferência de Material Permanente
-- 📄 [Consultar Transferência](Aquisicoes/Transferencia_Material_Permanente/Consultar)
-- 📄 [Detalhar Transferência](Aquisicoes/Transferencia_Material_Permanente/Detalhar)
-- 📄 [Incluir/Alterar Transferência](Aquisicoes/Transferencia_Material_Permanente/Incluir_Alterar)
+## [4.10 Transferência de Material Permanente](Aquisicoes/Transferencia_Material_Permanente)
 
 ---
 
