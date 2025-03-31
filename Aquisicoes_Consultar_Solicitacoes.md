@@ -1,56 +1,26 @@
 # Consultar Solicitações de Aquisição
 
-Esta página apresenta como utilizar a funcionalidade de **consulta de solicitações de aquisição** dentro do módulo de Aquisições do sistema Rationalis.
+Esta página apresenta a visão geral da funcionalidade de **Solicitações de Aquisição** do módulo de Aquisições no sistema Rationalis.
+
+As opções estão divididas em três páginas específicas:
 
 ---
 
-## 🔍 Consultar
+## 🔍 [Consultar](Consultar_Solicitacoes/Consultar)
 
-### Objetivo
-Permitir ao usuário visualizar todas as solicitações de aquisição registradas no sistema, com filtros avançados por projeto, data, tipo de solicitação, status e outros critérios relevantes.
-
-### Caminho no sistema
-**Módulo Aquisições > Consultar Solicitações de Aquisição**
-
-### Instruções
-
-1. Acesse o menu **Aquisições** no painel lateral do sistema.
-2. Clique em **Consultar Solicitações**.
-3. Utilize os campos de filtro para refinar a pesquisa:
-   - Tipo de solicitação (bens, serviço, bolsista, diária, etc.)
-   - Projeto vinculado
-   - Período de solicitação
-   - Status (pendente, aprovado, concluído, etc.)
-4. Clique em **Buscar** para exibir os resultados.
-
-> 💡 Dica: Você pode clicar em qualquer linha da tabela para visualizar mais detalhes sobre a solicitação selecionada.
+Saiba como visualizar e filtrar solicitações de aquisição registradas no sistema, com base em diferentes critérios como tipo, projeto, status e data.
 
 ---
 
-## 📝 Detalhar
+## 📝 [Detalhar](Consultar_Solicitacoes/Detalhar)
 
-A partir da listagem de solicitações, clique sobre uma linha para abrir a tela com os **detalhes completos da solicitação**, incluindo:
-- Itens solicitados
-- Justificativa
-- Situação atual
-- Histórico de movimentações
-- Anexos e observações
+Veja como acessar os detalhes completos de cada solicitação, incluindo justificativas, itens, histórico e status.
 
 ---
 
-## ➕ Incluir/Alterar
+## ➕ [Incluir/Alterar](Consultar_Solicitacoes/Incluir_Alterar)
 
-Nesta tela de consulta **não é possível incluir ou alterar solicitações** diretamente.
-
-Para isso, acesse o menu correspondente à solicitação que deseja incluir (por exemplo, **Solicitação de Bens/Serviços**, **Solicitação de Bolsista**, etc).
-
----
-
-## 📌 Observações
-
-- Os filtros aplicados são mantidos enquanto você navega dentro do módulo.
-- É possível exportar os resultados em PDF ou Excel (se ativado).
-- Apenas usuários com permissão adequada podem visualizar solicitações de outros setores.
+Aprenda como cadastrar uma nova solicitação de aquisição ou editar uma já existente, seguindo as etapas do formulário interativo.
 
 ---
 
