@@ -6,19 +6,19 @@ As opções estão divididas em três páginas específicas:
 
 ---
 
-## 🔍 [Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_consultar)
+## 🔍 [4.1.1-Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_consultar)
 
 Saiba como visualizar e filtrar solicitações de aquisição registradas no sistema, com base em diferentes critérios como tipo, projeto, status e data.
 
 ---
 
-## 📝 [Detalhar](Consultar_Solicitacoes/Detalhar)
+## 📝 [4.1.2-Detalhar](Consultar_Solicitacoes/Detalhar)
 
 Veja como acessar os detalhes completos de cada solicitação, incluindo justificativas, itens, histórico e status.
 
 ---
 
-## ➕ [Incluir/Alterar](Consultar_Solicitacoes/Incluir_Alterar)
+## ➕ [4.1.3-Incluir/Alterar](Consultar_Solicitacoes/Incluir_Alterar)
 
 Aprenda como cadastrar uma nova solicitação de aquisição ou editar uma já existente, seguindo as etapas do formulário interativo.
 
