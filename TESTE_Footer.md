@@ -1,1 +1,0 @@
-TESTE (https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)
