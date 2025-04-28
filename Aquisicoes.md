@@ -2,65 +2,65 @@
 
 ## Visão Geral
 
-A funcionalidade **Aquisição** do sistema **Rationalis** foi desenvolvida para gerenciar as solicitações de bens, serviços e recursos humanos necessários para a execução dos projetos apoiados pela FEMAR.
+A funcionalidade **Aquisição** do sistema **Rationalis** permite gerenciar solicitações de bens, serviços, pessoal e recursos necessários para a execução dos projetos apoiados pela FEMAR.
 
-Essa funcionalidade proporciona aos usuários uma plataforma centralizada para solicitar, acompanhar e consultar processos de aquisição, garantindo maior controle, transparência e rastreabilidade em cada etapa.
+O módulo centraliza operações essenciais, oferecendo controle, transparência e rastreabilidade em todas as etapas do processo.
 
 ---
 
 ## Operações Disponíveis
 
-### Consultar Solicitações de Aquisição
-- Permite visualizar todas as solicitações já realizadas.
-- Oferece filtros para localizar pedidos específicos.
-- Possibilita o detalhamento de cada solicitação.
+### Consultar Solicitações
+- Visualizar solicitações realizadas.
+- Aplicar filtros de pesquisa.
+- Consultar detalhes e status.
 
-### Solicitar Serviço de Autônomo
-- Contratação de prestadores de serviços autônomos.
-- Informações necessárias:
-  - Descrição do serviço.
-  - Local de execução.
-  - Período de execução.
-  - Valor estimado.
+### Serviço de Autônomo
+- Solicitar contratação de prestadores de serviço autônomos.
+- Informar descrição do serviço, período e valor.
 
 ### Solicitar Bolsista
-- Cadastro de solicitações de bolsa para membros da equipe de projeto.
-- Informações necessárias:
-  - Dados pessoais do bolsista.
-  - Valor mensal da bolsa.
-  - Período de vigência.
+- Solicitar cadastro de bolsistas para projetos.
+- Definir valor mensal e período de vigência.
 
 ### Solicitar Bens/Serviços
-- Requisição de bens ou serviços.
-- Informações necessárias:
-  - Rubrica e item.
-  - Descrição complementar.
-  - Valor unitário e quantidade.
-  - Sugestão de fornecedores.
+- Requisitar aquisição de materiais ou serviços diversos.
+- Preencher detalhes como item, quantidade e valor.
 
 ### Solicitar Diária
-- Solicitação de diárias para viagens a trabalho.
-- Cálculo automático dos valores conforme destino e nível funcional.
+- Solicitar pagamento de diárias para deslocamentos a trabalho.
+- Informar destino, período e tipo de diária.
+
+### Comprovação de Diária
+- Realizar a prestação de contas das diárias utilizadas.
+- Anexar comprovantes e justificar despesas.
 
 ### Solicitar Passagem
-- Solicitação de passagens nacionais ou internacionais.
-- Registro de trechos, destino e motivo da viagem.
+- Solicitar passagens nacionais ou internacionais.
+- Definir origem, destino, trechos e motivo da viagem.
 
 ### Consultar Ordem de Fornecimento
-- Acompanhamento de ordens de fornecimento geradas a partir das solicitações.
-- Visualização de itens adquiridos e documentos financeiros associados.
+- Acompanhar ordens de fornecimento emitidas.
+- Visualizar detalhes de itens e documentos relacionados.
+
+### Requisição de Pessoal
+- Solicitar contratação de novos colaboradores para o projeto.
+- Informar perfil da vaga e requisitos necessários.
+
+### Recebimento de Transferência de Material Permanente
+- Registrar o recebimento de materiais permanentes adquiridos.
+- Confirmar entrega e arquivar termo de transferência.
 
 ---
 
 ## Fluxo de Aprovação
 
-Todas as solicitações realizadas na funcionalidade **Aquisição** passam por um fluxo interno de análise e aprovação, assegurando:
+Todas as solicitações passam por um fluxo interno de validação, assegurando:
 
-- Conformidade com regulamentos institucionais e contratuais.
-- Controle financeiro e orçamentário em tempo real.
-- Segurança, transparência e integridade nas operações.
+- Conformidade com normas institucionais.
+- Aprovação pela Gerência de Projetos.
+- Controle financeiro integrado.
 
 ---
 
-> **Observação**: O acesso ao módulo de Aquisição é realizado através do portal da FEMAR e pode requerer autorização prévia conforme o perfil de acesso do usuário.
-
+> **Observação**: O acesso ao módulo de Aquisição é realizado pelo Portal da FEMAR. Algumas operações podem exigir perfis específicos de autorização.
