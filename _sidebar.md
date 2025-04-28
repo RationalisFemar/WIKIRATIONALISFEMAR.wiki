@@ -15,7 +15,7 @@
   * [Solicitar Passagem](Aquisicoes/Solicitar_Passagem)
   * [Consultar Ordem de Fornecimento](Aquisicoes/Ordem_de_Fornecimento)
   * [Requisição de Pessoal](Aquisicoes/Requisicao_de_Pessoal)
-  * [recebimento de Transferência de Material Permanente](Aquisicoes/Transferencia_Material_Permanente)
+  * [Recebimento de Transferência de Material Permanente](Aquisicoes/Transferencia_Material_Permanente)
 
 * [FINANCEIRO](Financeiro)
   * [Consulta de Pagamentos do Projeto](Financeiro/Consulta_Pagamentos)
