@@ -1,6 +1,6 @@
 * [MANUAL RATIONALIS](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)
 * [ACESSO](Acesso)
-* [Cadastro](Projeto)
+* [CADASTRO](Projeto)
   * [Detalhar Projeto](Projeto/Detalhar_Projeto)
   * [Resumo do Projeto](Projeto/Resumo_do_Projeto)
   * [Cronograma de Desembolso](Projeto/Cronograma_Desembolso)
