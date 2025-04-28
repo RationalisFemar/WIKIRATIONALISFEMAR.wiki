@@ -1,7 +1,7 @@
 * [RATIONALIS](Apresentacao)
 * [Acesso](Acesso)
 
-* [Projeto](Projeto)
+* [Cadastro](Projeto)
   * [Detalhar Projeto](Projeto/Detalhar_Projeto)
   * [Resumo do Projeto](Projeto/Resumo_do_Projeto)
   * [Cronograma de Desembolso](Projeto/Cronograma_Desembolso)
