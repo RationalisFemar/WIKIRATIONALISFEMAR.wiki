@@ -1,4 +1,4 @@
-# 🛒 Funcionalidade: Aquisição
+# Funcionalidade: Aquisição
 
 ## Visão Geral
 
@@ -10,12 +10,12 @@ Essa funcionalidade proporciona aos usuários uma plataforma centralizada para s
 
 ## Operações Disponíveis
 
-### 📄 Consultar Solicitações de Aquisição
+### Consultar Solicitações de Aquisição
 - Permite visualizar todas as solicitações já realizadas.
 - Oferece filtros para localizar pedidos específicos.
 - Possibilita o detalhamento de cada solicitação.
 
-### 👷‍♂️ Solicitar Serviço de Autônomo
+### Solicitar Serviço de Autônomo
 - Contratação de prestadores de serviços autônomos.
 - Informações necessárias:
   - Descrição do serviço.
@@ -23,14 +23,14 @@ Essa funcionalidade proporciona aos usuários uma plataforma centralizada para s
   - Período de execução.
   - Valor estimado.
 
-### 🎓 Solicitar Bolsista
+### Solicitar Bolsista
 - Cadastro de solicitações de bolsa para membros da equipe de projeto.
 - Informações necessárias:
   - Dados pessoais do bolsista.
   - Valor mensal da bolsa.
   - Período de vigência.
 
-### 🛠️ Solicitar Bens/Serviços
+### Solicitar Bens/Serviços
 - Requisição de bens ou serviços.
 - Informações necessárias:
   - Rubrica e item.
@@ -38,21 +38,21 @@ Essa funcionalidade proporciona aos usuários uma plataforma centralizada para s
   - Valor unitário e quantidade.
   - Sugestão de fornecedores.
 
-### 🧳 Solicitar Diária
+### Solicitar Diária
 - Solicitação de diárias para viagens a trabalho.
 - Cálculo automático dos valores conforme destino e nível funcional.
 
-### ✈️ Solicitar Passagem
+### Solicitar Passagem
 - Solicitação de passagens nacionais ou internacionais.
 - Registro de trechos, destino e motivo da viagem.
 
-### 📦 Consultar Ordem de Fornecimento
+### Consultar Ordem de Fornecimento
 - Acompanhamento de ordens de fornecimento geradas a partir das solicitações.
 - Visualização de itens adquiridos e documentos financeiros associados.
 
 ---
 
-## 🛡️ Fluxo de Aprovação
+## Fluxo de Aprovação
 
 Todas as solicitações realizadas na funcionalidade **Aquisição** passam por um fluxo interno de análise e aprovação, assegurando:
 
