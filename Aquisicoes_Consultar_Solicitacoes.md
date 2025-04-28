@@ -38,19 +38,10 @@ Permite visualizar informações completas de uma solicitação, como:
 
 ---
 
-## ➕ [Incluir/Alterar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_incluir)
+## ➕ [Alterar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_incluir)
 
-Permite o registro de novas solicitações ou a alteração de solicitações existentes, conforme permissões de acesso.
+Permite a alteração de solicitações existentes, conforme permissões de acesso.
 
-O formulário de inclusão/alteração contempla:
-
-- Seleção do projeto.
-- Escolha do tipo de solicitação.
-- Preenchimento dos campos obrigatórios.
-- Anexos de documentos, se necessário.
-- Submissão para aprovação, quando aplicável.
-
----
 
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: DD/MM/AAAA</em>
