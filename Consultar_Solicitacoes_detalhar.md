@@ -1,4 +1,4 @@
-# 4.1.2 - Detalhar Solicitação de Aquisição
+# Detalhar Solicitação de Aquisição
 
 Esta funcionalidade permite ao usuário acessar todas as informações relevantes de uma solicitação de aquisição registrada no Rationalis.
 
