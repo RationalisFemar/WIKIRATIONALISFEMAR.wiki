@@ -38,7 +38,7 @@ Permite visualizar informações completas de uma solicitação, como:
 
 ---
 
-## ➕ [4.1.3-Incluir/Alterar](Consultar_Solicitacoes/Incluir_Alterar)
+## ➕ [4.1.3-Incluir/Alterar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_incluir)
 
 Permite o registro de novas solicitações ou a alteração de solicitações existentes, conforme permissões de acesso.
 
