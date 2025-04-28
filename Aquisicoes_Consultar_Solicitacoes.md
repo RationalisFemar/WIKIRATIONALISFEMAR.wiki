@@ -26,7 +26,7 @@ Permite a busca e visualização de solicitações de aquisição registradas no
 
 ---
 
-## 📝 [4.1.2-Detalhar](Consultar_Solicitacoes/Detalhar)
+## 📝 [4.1.2-Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
 
 Permite visualizar informações completas de uma solicitação, como:
 
