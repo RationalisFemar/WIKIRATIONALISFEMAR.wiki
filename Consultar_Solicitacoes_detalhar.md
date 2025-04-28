@@ -10,7 +10,7 @@ Permitir a análise completa de uma solicitação individual, visualizando seus 
 
 ---
 
-🧩 **Seções da Tela de Detalhamento**
+🧩 **Detalhamentos das solicitações**
 
 ---
 
