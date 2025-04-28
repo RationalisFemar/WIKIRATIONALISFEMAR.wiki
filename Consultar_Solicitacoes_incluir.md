@@ -1,4 +1,4 @@
-# 4.1.3 - Incluir/Alterar Solicitação de Aquisição
+# Incluir/Alterar Solicitação de Aquisição
 
 A funcionalidade de **Incluir/Alterar Solicitação de Aquisição** permite cadastrar novas solicitações ou modificar solicitações existentes no sistema Rationalis.
 
