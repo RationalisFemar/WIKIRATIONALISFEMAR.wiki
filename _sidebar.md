@@ -1,12 +1,12 @@
 * [RATIONALIS](Apresentacao)
 * [Acesso](Acesso)
 
-* [3 - Projeto](Projeto)
-  * [3.1 Detalhar Projeto](Projeto/Detalhar_Projeto)
-  * [3.2 Resumo do Projeto](Projeto/Resumo_do_Projeto)
-  * [3.3 Cronograma de Desembolso](Projeto/Cronograma_Desembolso)
+* [Projeto](Projeto)
+  * [Detalhar Projeto](Projeto/Detalhar_Projeto)
+  * [Resumo do Projeto](Projeto/Resumo_do_Projeto)
+  * [Cronograma de Desembolso](Projeto/Cronograma_Desembolso)
 
-* [4 - Aquisições](Aquisicoes)
+* [Aquisições](Aquisicoes)
   * [4.1 Consultar Solicitações de Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1%E2%80%90Aquisicoes_Consultar_Solicitacoes)
   * [4.2 Solicitação de Serviço de Autônomo](Aquisicoes/Servico_Autonomo)
   * [4.3 Solicitação de Bolsista](Aquisicoes/Solicitacao_de_Bolsista)
