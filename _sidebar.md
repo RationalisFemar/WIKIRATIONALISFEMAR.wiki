@@ -1,4 +1,4 @@
-* [RATIONALIS](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)
+* [MANUAL RATIONALIS](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)
 * [Acesso](Acesso)
 * [Cadastro](Projeto)
   * [Detalhar Projeto](Projeto/Detalhar_Projeto)
