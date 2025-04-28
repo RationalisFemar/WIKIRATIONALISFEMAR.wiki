@@ -18,7 +18,7 @@
   * [4.10 Requisição de Pessoal](Aquisicoes/Requisicao_de_Pessoal)
   * [4.11 Transferência de Material Permanente](Aquisicoes/Transferencia_Material_Permanente)
 
-* [5 - Financeiro](Financeiro)
+* [FINANCEIRO](Financeiro)
   * [5.1 Consulta de Pagamentos do Projeto](Financeiro/Consulta_Pagamentos)
   * [5.2 Demonstrativo de Recursos do Projeto](Financeiro/Demonstrativo_Recursos)
   * [5.3 Demonstrativo do Comprometido](Financeiro/Demonstrativo_Comprometido)
