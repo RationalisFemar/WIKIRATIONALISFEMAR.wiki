@@ -27,7 +27,7 @@
   * [5.6 Consulta Gerencial](Financeiro/Consulta_Gerencial)
   * [5.7 Consultar Banco](Financeiro/Consultar_Banco)
 
-* [6 - Recursos Humanos (RH)](RH)
+* [RECURSOS HUMANOS](RH)
   * [6.1 Solicitação de Progressão/Promoção](RH/Progressao_Promocao)
   * [6.2 Solicitação de Desligamento](RH/Desligamento)
   * [6.3 Consultar Solicitações de RH](RH/Consultar_Solicitacoes)
