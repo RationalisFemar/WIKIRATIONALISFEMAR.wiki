@@ -2,7 +2,7 @@
 
 Esta página apresenta a visão geral da funcionalidade de **Consultar Solicitações** do Módulo Externo no sistema Rationalis.
 
-A funcionalidade está organizada em três páginas específicas:
+A funcionalidade está organizada :
 
 ---
 
