@@ -6,7 +6,7 @@ A funcionalidade está organizada em três páginas específicas:
 
 ---
 
-## 🔍 [4.1.1-Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1.1%E2%80%90Consultar_Solicitacoes_consultar)
+## 🔍 [Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1.1%E2%80%90Consultar_Solicitacoes_consultar)
 
 Permite a busca e visualização de solicitações de aquisição registradas no sistema, oferecendo:
 
@@ -26,7 +26,7 @@ Permite a busca e visualização de solicitações de aquisição registradas no
 
 ---
 
-## 📝 [4.1.2-Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
+## 📝 [Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
 
 Permite visualizar informações completas de uma solicitação, como:
 
@@ -38,7 +38,7 @@ Permite visualizar informações completas de uma solicitação, como:
 
 ---
 
-## ➕ [4.1.3-Incluir/Alterar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_incluir)
+## ➕ [Incluir/Alterar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_incluir)
 
 Permite o registro de novas solicitações ou a alteração de solicitações existentes, conforme permissões de acesso.
 
