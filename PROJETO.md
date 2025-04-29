@@ -2,12 +2,12 @@
 
 # Cadastro
 
-Esta seção reúne todas as funcionalidades do módulo **Cadastro** do Rationalis, permitindo o gerenciamento dos projetos – desde informações detalhadas até resumos e cronogramas de desembolso.
+Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis, permitindo o gerenciamento dos projetos – desde informações detalhadas até resumos e cronogramas de desembolso.
 
 <div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
   <h2 style="text-align:center; margin-bottom:10px;">Sobre o Módulo Projeto</h2>
   <p style="font-size:16px; text-align:justify;">
-    O módulo Projeto integra informações essenciais dos projetos, como dados contratuais, informações do coordenador, equipe executora e indicadores financeiros. Além disso, possibilita a visualização de resumos consolidados e o acompanhamento dos cronogramas de desembolso, fornecendo uma visão completa e atualizada do andamento dos projetos.
+    O  grupo CADASTRO integra informações essenciais dos projetos, como dados contratuais, informações do coordenador, equipe executora e indicadores financeiros. Além disso, possibilita a visualização de resumos consolidados e o acompanhamento dos cronogramas de desembolso, fornecendo uma visão completa e atualizada do andamento dos projetos.
   </p>
   <ul style="font-size:16px; margin-left:20px;">
     <li><strong>Detalhar Projeto:</strong> Informações completas e detalhadas de cada projeto.</li>
@@ -17,7 +17,7 @@ Esta seção reúne todas as funcionalidades do módulo **Cadastro** do Rational
 </div>
 
 <div style="text-align:center; margin:30px 0;">
-  <h3 style="margin-bottom:10px;">Funcionalidades do Módulo Projeto</h3>
+  <h3 style="margin-bottom:10px;">Funcionalidades do grupo CADASTRO</h3>
 </div>
 
 <!-- Seção 3.1 com link para a página específica -->
