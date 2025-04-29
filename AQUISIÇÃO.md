@@ -1,8 +1,6 @@
-# Funcionalidade: Aquisição
-
 ## Visão Geral
 
-A funcionalidade **Aquisição** do sistema **Rationalis** permite gerenciar solicitações de bens, serviços, pessoal e recursos necessários para a execução dos projetos apoiados pela FEMAR.
+O grupo **Aquisição** do sistema **Rationalis** possui funcionalidades que permitem gerenciar solicitações de bens, serviços, pessoal e recursos necessários para a execução dos projetos apoiados pela FEMAR.
 
 O módulo centraliza operações essenciais, oferecendo controle, transparência e rastreabilidade em todas as etapas do processo.
 
@@ -63,4 +61,4 @@ Todas as solicitações passam por um fluxo interno de validação, assegurando:
 
 ---
 
-> **Observação**: O acesso ao módulo de Aquisição é realizado pelo Portal da FEMAR. Algumas operações podem exigir perfis específicos de autorização.
+> **Observação**: O acesso ao grupo Aquisição é realizado pelo Portal da FEMAR. Algumas operações podem exigir perfis específicos de autorização.
