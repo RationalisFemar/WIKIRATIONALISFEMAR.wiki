@@ -12,10 +12,10 @@ Esta é a documentação oficial do **Rationalis**, o sistema ERP desenvolvido p
 ## Navegue e Explore
 
 Utilize o menu lateral (_Sidebar_) para acessar as principais seções:
-- **Apresentação:** Visão geral do sistema e seus objetivos.
+- **Manual Rationalis:** Visão geral do sistema e seus objetivos.
 - **Acesso:** Instruções para login e utilização do portal.
-- **Projeto:** Informações detalhadas sobre a gestão de projetos.
-- **Aquisições:** Procedimentos para solicitações de bens, serviços, diárias, passagens e contratações.
+- **Cadastro:** Informações detalhadas sobre a gestão de projetos.
+- **Aquisição:** Procedimentos para solicitações de bens, serviços, diárias, passagens e contratações.
 - **Financeiro:** Controle de pagamentos, demonstrativos e recursos.
 - **RH:** Processos relacionados a progressão, desligamento e relatórios de funcionários.
 - **Anexo:** Documentos complementares e relatórios adicionais.
