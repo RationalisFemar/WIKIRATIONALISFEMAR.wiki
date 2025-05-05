@@ -8,22 +8,19 @@ A funcionalidade está organizada :
 
 ## 🔍 [Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1.1%E2%80%90Consultar_Solicitacoes_consultar)
 
-Permite a busca e visualização de solicitações de aquisição registradas no sistema, oferecendo:
+A funcionalidade de Consultar Solicitações de Aquisição permite ao usuário buscar, filtrar e visualizar todas as solicitações registradas no sistema Rationalis.
 
-- Filtro por **Projeto**, **Tipo de Solicitação**, **Situação**, **Número**, **Ano** e **Intervalo de Datas**.
-- Resultados exibidos em tabela contendo:
-  - Número do pedido
-  - Projeto
-  - Número da Ordem de Pedido
-  - Prazo
-  - Situação
-  - Solicitante
-  - Tipo de solicitação
-  - Item/Peça
-  - Situação do pedido
-- Opção de **Exportação** dos resultados em **Excel** ou **PDF**.
-- Acesso aos detalhes clicando sobre o número da solicitação.
-
+Funcionalidades Disponíveis
+Filtro por:
+Projeto
+Tipo de Solicitação (Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha, Bolsista)
+Situação da solicitação
+Número
+Ano
+Período de Data
+Visualização dos resultados em tabela dinâmica.
+Opção de exportação para Excel ou PDF.
+Acesso direto aos detalhes clicando sobre o número da solicitação.
 ---
 
 ## 📝 [Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
