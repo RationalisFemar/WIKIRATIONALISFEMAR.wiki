@@ -18,20 +18,26 @@ Situação da solicitação
 Número
 Ano
 Período de Data
-Visualização dos resultados em tabela dinâmica.
+
+Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize informações gerais das solicitações, como:
+
+- Número da solicitação
+- A qual projeto ela se refere
+- Número do pedido
+- Prazo, situação, solicitante e tipo (Bens e serviços, Férias, Passagem, Diária, Serviço de autônomo e Alteração de folha)
+- item/pessoa
+
+
+
 Opção de exportação para Excel ou PDF.
 Acesso direto aos detalhes clicando sobre o número da solicitação.
 ---
 
 ## 📝 [Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
 
-Permite visualizar informações completas de uma solicitação, como:
 
-- Dados gerais do projeto e do solicitante.
-- Itens/serviços solicitados.
-- Justificativas.
-- Histórico de movimentações e mudanças de status.
-- Documentos e anexos relacionados à solicitação.
+
+
 
 ---
 
