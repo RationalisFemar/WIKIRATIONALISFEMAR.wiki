@@ -43,7 +43,7 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 - [**Cronograma Desembolso**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Unidades): Consulta às unidades organizacionais.
 
 ### 📦 AQUISIÇÃO
-- [**Consultar Solicitações**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1%E2%80%90Aquisicoes_Consultar_Solicitacoes): Consultar, detalhar ou registrar novas solicitações.
+- [**Consultar Solicitações**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes): Consultar, detalhar ou registrar novas solicitações.
 - [**Serviço de Autônomo**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.2%E2%80%90Servico_Autonomo): Registro de contratação de prestadores de serviço.
 - [**Solicitar Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.3%E2%80%90Solicitacao_de_Bolsista): Inclusão e consulta de bolsistas vinculados ao projeto.
 - [**Solicitação de Bens/Serviços**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.4%E2%80%90Solicitacao_de_Bens_Servicos): Solicitação de compra de materiais ou contratação de serviços.
