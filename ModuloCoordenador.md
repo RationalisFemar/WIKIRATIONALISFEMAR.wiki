@@ -12,7 +12,7 @@ Para acessar o  sistema **Rationalis**, siga as instruções abaixo:
 </video>
 </div>
 
-## 2. LOGIN
+## 2. Login
 
 - **Página de Login:**  
   Você será direcionado para a página de login do Rationalis.
