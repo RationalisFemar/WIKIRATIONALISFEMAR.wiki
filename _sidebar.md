@@ -1,5 +1,5 @@
 * [MANUAL RATIONALIS](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)
-* [ACESSO AO MÓDULO COORDENADOR](Acesso)
+* [MÓDULO COORDENADOR](Acesso)
 * [CADASTRO](Projeto)
   * [Detalhar Projeto](Projeto/Detalhar_Projeto)
   * [Resumo Projeto](Projeto/Resumo_do_Projeto)
