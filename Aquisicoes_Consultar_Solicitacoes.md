@@ -29,10 +29,62 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 ---
 
 ## 📝 [Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
+Ao clicar sobre o número de uma solicitação na tabela de resultados, será exibida a **tela de detalhamento da solicitação**, com todos os dados registrados no sistema.
 
-O detalhes serão exibidos após a seleção ao clicar sobre o número da solicitação.
+Serão apresentados os seguintes elementos:
 
-- Opção de exportação para Excel ou PDF.
+---
+
+**Linha de Progresso da Solicitação**
+
+Um fluxo gráfico informa o estágio atual da solicitação no processo de aquisição, com marcações como:
+
+- Aguardando Autorização
+- Enviado para Aquisições
+- Em Cotação
+- Ordem de Fornecimento Emitida
+- Pago
+
+---
+
+**Informações Detalhadas**
+
+- **Data de Criação**
+- **Número da Solicitação e do Pedido**
+- **Situação Atual** (ex: Atendido)
+- **Projeto vinculado**
+- **Solicitante**
+- **Rubrica e SED** (quando aplicável)
+- **Descrição do Item** e **Descrição Complementar**
+- **Valor Unitário**, **Quantidade** e **Valor Total**
+- **Prazo de Atendimento**
+- **Sugestão de Fornecedores**
+- **Local de Entrega**
+- **Última Observação do Fluxo**
+
+---
+
+**Anexos**
+
+- Arquivos vinculados à solicitação são exibidos com:
+  - Descrição
+  - Data de envio
+  - Autor do envio
+- Opções de exportação em **Excel** ou **PDF** também são oferecidas.
+
+---
+
+**Histórico da Solicitação**
+
+- Lista de todas as movimentações realizadas:
+  - Situação atingida
+  - Usuário responsável
+  - Data e observações, quando disponíveis
+
+---
+
+Essas informações permitem rastrear o ciclo completo da solicitação, desde a criação até a sua conclusão, promovendo **transparência e controle** dentro do sistema.
+
 
 ---
 
