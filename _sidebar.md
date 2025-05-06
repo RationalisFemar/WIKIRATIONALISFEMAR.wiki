@@ -30,3 +30,6 @@
   * [Desligamento de Pessoal](RH/Desligamento)
   * [Consultar Solicitações RH](RH/Consultar_Solicitacoes)
   * [Relatório de Funcionários por Projeto](RH/Relatorio_Funcionarios)
+
+* [SOLICITAÇÃO](RH)
+  * [Aprovar solicitação](RH/Progressao_Promocao)
