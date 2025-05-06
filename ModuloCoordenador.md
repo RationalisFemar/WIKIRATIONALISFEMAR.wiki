@@ -37,19 +37,22 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 
 Após realizar o login, você terá acesso ao menu principal com os seguintes grupos de funcionalidades:
 
-### 🗂️ Cadastro
+### 🗂️ CADASTRO
 - [**Detalhar Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/3%E2%80%90Projeto): Visualização dos projetos vinculados ao coordenador.
 - [**Resumo do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Equipe_Executora): Cadastro e manutenção da equipe envolvida nos projetos.
 - [**Cronograma Desembolso**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Unidades): Consulta às unidades organizacionais.
 
-### 📦 Aquisições
-- [**Solicitações de Aquisição**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1%E2%80%90Aquisicoes_Consultar_Solicitacoes): Consultar, detalhar ou registrar novas solicitações.
+### 📦 AQUISIÇÃO
+- [**Consultar Solicitações**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1%E2%80%90Aquisicoes_Consultar_Solicitacoes): Consultar, detalhar ou registrar novas solicitações.
 - [**Serviço de Autônomo**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.2%E2%80%90Servico_Autonomo): Registro de contratação de prestadores de serviço.
-- [**Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.3%E2%80%90Solicitacao_de_Bolsista): Inclusão e consulta de bolsistas vinculados ao projeto.
-- [**Bens/Serviços**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.4%E2%80%90Solicitacao_de_Bens_Servicos): Solicitação de compra de materiais ou contratação de serviços.
-- [**Diárias e Passagens**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.5%E2%80%90Solicitar_Diaria): Requisição de apoio logístico para deslocamento.
-- [**Comprovação de Diárias**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.6%E2%80%90Comprovacao_de_Diaria): Envio de documentos comprobatórios.
-- [**Ordem de Fornecimento**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
+- [**Solicitar Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.3%E2%80%90Solicitacao_de_Bolsista): Inclusão e consulta de bolsistas vinculados ao projeto.
+- [**Solicitação de Bens/Serviços**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.4%E2%80%90Solicitacao_de_Bens_Servicos): Solicitação de compra de materiais ou contratação de serviços.
+- [**Solicitar Diária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.5%E2%80%90Solicitar_Diaria): Requisição de apoio logístico para deslocamento.
+- [**Comprovação de Diária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.6%E2%80%90Comprovacao_de_Diaria): Envio de documentos comprobatórios.
+- [**Solicitar Passagem**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
+- [**Consultar Ordem de Fornecimento**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
+- [**Requisição de Pessoal**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
+- [**Recebimento de transferência de material permanente**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
 
 ### 💰 Financeiro
 - [**Pagamentos do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.1%E2%80%90Consulta_Pagamentos): Consultar valores pagos e pendentes.
