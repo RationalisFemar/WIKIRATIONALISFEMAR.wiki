@@ -1,4 +1,4 @@
-# Consultar Solicitações de Aquisição
+# Consultar Solicitações
 
 Esta página apresenta a visão geral da funcionalidade de **Consultar Solicitações** do Módulo Externo no sistema Rationalis.
 
