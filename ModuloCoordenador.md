@@ -1,6 +1,6 @@
-Para acessar o  sistema **Rationalis**, siga as instruções abaixo:
+Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 
-## 1. Acesso ao Módulo Coordenador
+## 1. Acesso ao Portal da FEMAR
 
 1. Acesse o [Portal da FEMAR](https://fundacaofemar.org.br/portalwordpress).
 2. No canto direito da tela, clique em **Área do Coordenador**.
@@ -12,7 +12,7 @@ Para acessar o  sistema **Rationalis**, siga as instruções abaixo:
 </video>
 </div>
 
-## 2. Login
+## 2. Login no Rationalis
 
 - **Página de Login:**  
   Você será direcionado para a página de login do Rationalis.
@@ -30,6 +30,40 @@ Para acessar o  sistema **Rationalis**, siga as instruções abaixo:
 
 - Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
 - Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
+
+---
+
+## Funcionalidades Disponíveis na Tela Inicial
+
+Após realizar o login, você terá acesso ao menu principal com os seguintes grupos de funcionalidades:
+
+### 🗂️ Cadastro
+- [**Projetos**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/3%E2%80%90Projeto): Visualização dos projetos vinculados ao coordenador.
+- [**Equipe Executora**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Equipe_Executora): Cadastro e manutenção da equipe envolvida nos projetos.
+- [**Unidades da FEMAR**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Unidades): Consulta às unidades organizacionais.
+
+### 📦 Aquisições
+- [**Solicitações de Aquisição**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1%E2%80%90Aquisicoes_Consultar_Solicitacoes): Consultar, detalhar ou registrar novas solicitações.
+- [**Serviço de Autônomo**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.2%E2%80%90Servico_Autonomo): Registro de contratação de prestadores de serviço.
+- [**Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.3%E2%80%90Solicitacao_de_Bolsista): Inclusão e consulta de bolsistas vinculados ao projeto.
+- [**Bens/Serviços**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.4%E2%80%90Solicitacao_de_Bens_Servicos): Solicitação de compra de materiais ou contratação de serviços.
+- [**Diárias e Passagens**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.5%E2%80%90Solicitar_Diaria): Requisição de apoio logístico para deslocamento.
+- [**Comprovação de Diárias**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.6%E2%80%90Comprovacao_de_Diaria): Envio de documentos comprobatórios.
+- [**Ordem de Fornecimento**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
+
+### 💰 Financeiro
+- [**Pagamentos do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.1%E2%80%90Consulta_Pagamentos): Consultar valores pagos e pendentes.
+- [**Demonstrativos de Recursos**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.2%E2%80%90Demonstrativo_Recursos): Acompanhamento da movimentação financeira.
+- [**Ordem de Pagamento de Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.4%E2%80%90Ordem_Pagamento_Bolsista): Verificar ordens emitidas para bolsistas.
+- [**Prestação de Contas**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.5%E2%80%90Prestacao_de_Contas): Submissão de relatórios e documentos contábeis.
+- [**Consulta Gerencial e Bancária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.6%E2%80%90Consulta_Gerencial): Visão analítica dos dados financeiros.
+
+### 👥 Recursos Humanos (RH)
+- [**Progressão/Promoção**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.1%E2%80%90Progressao_Promocao): Solicitar evolução funcional.
+- [**Desligamento**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.2%E2%80%90Desligamento): Envio de solicitação de desligamento de membros da equipe.
+- [**Relatórios de RH**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
+
+---
 
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: 12/03/2025</em>
