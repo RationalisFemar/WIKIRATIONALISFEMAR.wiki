@@ -68,6 +68,9 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 - [**Consultar solicitações RH**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
 - [**Relatório de Funcionários por projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
 
+### ✅ Solicitação (RH)
+- [**Aprovar Solicitação**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.1%E2%80%90Progressao_Promocao): Solicitar evolução funcional.
+
 ---
 
 <div style="text-align:center; margin-top:30px;">
