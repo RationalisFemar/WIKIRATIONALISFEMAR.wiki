@@ -77,9 +77,10 @@ Um fluxo gráfico informa o estágio atual da solicitação no processo de aquis
 **Histórico da Solicitação**
 
 - Lista de todas as movimentações realizadas:
-  - Situação atingida
-  - Usuário responsável
-  - Data e observações, quando disponíveis
+  - Situação criada
+  - Situação gerada
+  - Situação enviada
+  - Situação atendida
 
 ---
 
