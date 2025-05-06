@@ -64,8 +64,9 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 
 ### 👥 Recursos Humanos (RH)
 - [**Progressão/Promoção**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.1%E2%80%90Progressao_Promocao): Solicitar evolução funcional.
-- [**Desligamento**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.2%E2%80%90Desligamento): Envio de solicitação de desligamento de membros da equipe.
-- [**Relatórios de RH**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
+- [**Desligamento de Pessoal**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.2%E2%80%90Desligamento): Envio de solicitação de desligamento de membros da equipe.
+- [**Consultar solicitações RH**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
+- [**Relatório de Funcionários por projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
 
 ---
 
