@@ -54,10 +54,11 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 - [**Requisição de Pessoal**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
 - [**Recebimento de transferência de material permanente**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
 
-### 💰 Financeiro
-- [**Pagamentos do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.1%E2%80%90Consulta_Pagamentos): Consultar valores pagos e pendentes.
-- [**Demonstrativos de Recursos**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.2%E2%80%90Demonstrativo_Recursos): Acompanhamento da movimentação financeira.
-- [**Ordem de Pagamento de Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.4%E2%80%90Ordem_Pagamento_Bolsista): Verificar ordens emitidas para bolsistas.
+### 💰 FINANCEIRO
+- [**Consulta de Pagamentos do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.1%E2%80%90Consulta_Pagamentos): Consultar valores pagos e pendentes.
+- [**Demonstrativos de Recursos do projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.2%E2%80%90Demonstrativo_Recursos): Acompanhamento da movimentação financeira.
+- [**Demostrativo do Comprometido**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.4%E2%80%90Ordem_Pagamento_Bolsista): Verificar ordens emitidas para bolsistas.
+- [**Consulta de Ordem de Pagamento de Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.4%E2%80%90Ordem_Pagamento_Bolsista): Verificar ordens emitidas para bolsistas.
 - [**Prestação de Contas**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.5%E2%80%90Prestacao_de_Contas): Submissão de relatórios e documentos contábeis.
 - [**Consulta Gerencial e Bancária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.6%E2%80%90Consulta_Gerencial): Visão analítica dos dados financeiros.
 
