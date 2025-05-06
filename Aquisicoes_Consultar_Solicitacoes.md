@@ -28,7 +28,7 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 - item/pessoa
 
 
-- Acesso direto aos detalhes clicando sobre o número da solicitação.
+Acesso direto aos detalhes clicando sobre o número da solicitação.
 
 
 - Opção de exportação para Excel ou PDF.
