@@ -8,7 +8,7 @@ A funcionalidade está organizada :
 
 ## 🔍 [Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1.1%E2%80%90Consultar_Solicitacoes_consultar)
 
-A funcionalidade de Consultar Solicitações de Aquisição permite ao usuário buscar, filtrar e visualizar todas as solicitações registradas no sistema Rationalis.
+A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, filtrar e visualizar detalhes de todas as solicitações registradas no sistema Rationalis.
 
 Funcionalidades Disponíveis
 Filtro por:
