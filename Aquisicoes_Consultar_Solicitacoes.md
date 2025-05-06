@@ -25,21 +25,12 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 - A qual projeto ela se refere
 - Número do pedido
 - Prazo, situação, solicitante e tipo (Bens e serviços, Férias, Passagem, Diária, Serviço de autônomo e Alteração de folha)
-- item/pessoa
-
-
-
-
-
-
-
+- Item/pessoa
 ---
 
 ## 📝 [Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
 
 O detalhes serão exibidos após a seleção ao clicar sobre o número da solicitação.
-
-
 
 - Opção de exportação para Excel ou PDF.
 
