@@ -1,4 +1,4 @@
-Para acessar o sistema **Rationalis**, siga as instruções abaixo:
+Para acessar o  sistema **Rationalis**, siga as instruções abaixo:
 
 ## 1. Acesso ao Portal da FEMAR
 
