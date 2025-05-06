@@ -28,18 +28,20 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 - item/pessoa
 
 
-Acesso direto aos detalhes clicando sobre o número da solicitação.
 
 
-- Opção de exportação para Excel ou PDF.
+
+
 
 ---
 
 ## 📝 [Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
 
+O detalhes serão exibidos após a seleção ao clicar sobre o número da solicitação.
 
 
 
+- Opção de exportação para Excel ou PDF.
 
 ---
 
