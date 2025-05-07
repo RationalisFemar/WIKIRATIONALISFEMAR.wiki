@@ -1,16 +1,8 @@
 # Consultar Solicitações
 
-Esta página apresenta a visão geral da funcionalidade de **Consultar Solicitações** do Módulo Externo no sistema Rationalis.
-
-A funcionalidade está organizada :
-
----
-
-## 🔍 [Consultar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.1.1%E2%80%90Consultar_Solicitacoes_consultar)
-
 A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, filtrar e visualizar detalhes de todas as solicitações registradas no sistema Rationalis.
 
-Funcionalidades Disponíveis
+# Funcionalidades Disponíveis
 Filtro por:
 Projeto
 Tipo de Solicitação (Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha, Bolsista)
