@@ -2,8 +2,8 @@
 
 A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, filtrar e visualizar detalhes de todas as solicitações registradas no sistema Rationalis.
 
-### Funcionalidades Disponíveis
-Filtro por:
+Os Filtros de busca são:
+
 Projeto
 Tipo de Solicitação (Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha, Bolsista)
 Situação da solicitação
@@ -11,7 +11,7 @@ Número
 Ano
 Período de Data
 
-Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize informações gerais das solicitações, como:
+Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize uma tabela informações gerais das solicitações, como:
 
 - Número da solicitação
 - A qual projeto ela se refere
