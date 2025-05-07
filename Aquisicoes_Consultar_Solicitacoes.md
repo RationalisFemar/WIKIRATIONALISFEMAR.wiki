@@ -93,7 +93,7 @@ Essas informações permitem rastrear o ciclo completo da solicitação, desde a
 
 ## ➕ [Alterar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_incluir)
 
-Permite a alteração de solicitações existentes, conforme permissões de acesso.
+Permite a alteração de solicitações existentes quando a situação estiver **Em emissão**, conforme permissões de acesso.
 
 
 <div style="text-align:center; margin-top:30px;">
