@@ -11,7 +11,7 @@ A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, fil
 - Ano
 - Período de Data
 
-Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize uma tabela informações gerais das solicitações, como:
+Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize uma tabela com informações gerais das solicitações, como:
 
 - Número da solicitação
 - A qual projeto ela se refere
@@ -26,29 +26,23 @@ Ao clicar sobre o número de uma solicitação na tabela de resultados, será ex
 
 Serão apresentados os seguintes elementos:
 
+Data de Criação
+Número da Solicitação e do Pedido
+Situação Atual (ex: Atendido)
+Projeto vinculado
+Solicitante
+Rubrica e SED (quando aplicável)
+Descrição do Item e Descrição Complementar
+Valor Unitário, Quantidade e Valor Total
+Prazo de Atendimento
+Sugestão de Fornecedores
+Local de Entrega
+Última Observação do Fluxo
 
 
----
-
-
----
-
-**Informações Detalhadas**
-
-- **Data de Criação**
-- **Número da Solicitação e do Pedido**
-- **Situação Atual** (ex: Atendido)
-- **Projeto vinculado**
-- **Solicitante**
-- **Rubrica e SED** (quando aplicável)
-- **Descrição do Item** e **Descrição Complementar**
-- **Valor Unitário**, **Quantidade** e **Valor Total**
-- **Prazo de Atendimento**
-- **Sugestão de Fornecedores**
-- **Local de Entrega**
-- **Última Observação do Fluxo**
 
 ---
+
 
 **Linha de Progresso da Solicitação**
 
