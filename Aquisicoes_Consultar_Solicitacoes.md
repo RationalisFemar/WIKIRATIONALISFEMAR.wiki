@@ -31,15 +31,6 @@ Serão apresentados os seguintes elementos:
 
 ---
 
-**Linha de Progresso da Solicitação**
-
-Um fluxo gráfico informa o estágio atual da solicitação no processo de aquisição, com marcações como:
-
-- Aguardando Autorização
-- Enviado para Aquisições
-- Em Cotação
-- Ordem de Fornecimento Emitida
-- Pago
 
 ---
 
@@ -59,6 +50,17 @@ Um fluxo gráfico informa o estágio atual da solicitação no processo de aquis
 - **Última Observação do Fluxo**
 
 ---
+
+**Linha de Progresso da Solicitação**
+
+Um fluxo gráfico informa o estágio atual da solicitação no processo de aquisição, com marcações como:
+
+- Aguardando Autorização
+- Enviado para Aquisições
+- Em Cotação
+- Ordem de Fornecimento Emitida
+- Pago
+
 
 **Anexos**
 
