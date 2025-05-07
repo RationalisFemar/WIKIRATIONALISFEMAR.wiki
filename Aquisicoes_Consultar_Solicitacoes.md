@@ -9,7 +9,7 @@ A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, fil
 - Pago
 
 
-### Os filtros de busca para acessar as solicitações são:
+## Os filtros de busca para acessar as solicitações são:
 
 - Projeto (nome do projeto)
 - Tipo de Solicitação (Bens/Serviços; Férias; Passagem; Diária; Serviço de Autônomo; Alteração de Folha; Bolsista)
@@ -60,7 +60,7 @@ Ao clicar sobre o número de uma solicitação na tabela de resultados, será ex
 
 ### **Anexos**
 
-- Arquivos vinculados à solicitação são exibidos com:
+Os Arquivos vinculados à solicitação são exibidos com:
   - Descrição
   - Data de envio
   - Autor do envio
