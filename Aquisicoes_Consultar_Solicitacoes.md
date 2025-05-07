@@ -73,8 +73,8 @@ Os Arquivos vinculados à solicitação são exibidos com:
 
 Exibição das informações:
 - Data (Data de emissão da solicitação)
-- Situação  
-- Úsuário
+- Situação (Em emissão, aguardando autorização, pedido gerado e atendido)
+- Úsuario
 
 
 
