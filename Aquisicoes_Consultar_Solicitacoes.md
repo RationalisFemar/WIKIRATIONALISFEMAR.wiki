@@ -1,8 +1,15 @@
-# Consultar Solicitações
+## 🔍 Consultar Solicitações
 
-A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, filtrar e visualizar detalhes de todas as solicitações registradas no sistema Rationalis.
+A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, filtrar e visualizar detalhes de todas as solicitações registradas no sistema Rationalis. No topo da tela temos um fluxo gráfico que informa o estágio atual da solicitação no processo de aquisição, com marcações como:
 
-#### Os filtros de busca para acessar as solicitações são:
+- Aguardando Autorização
+- Enviado para Aquisições
+- Em Cotação
+- Ordem de Fornecimento Emitida
+- Pago
+
+
+### Os filtros de busca para acessar as solicitações são:
 
 - Projeto (nome do projeto)
 - Tipo de Solicitação (Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha, Bolsista)
@@ -27,39 +34,29 @@ quando a situação estiver **Em emissão**, conforme permissões de acesso.
 
 ---
 
-## 📝 Detalhamento das solicitações
+## 📝 Detalhar solicitações
+
 Ao clicar sobre o número de uma solicitação na tabela de resultados, será exibida a **tela de detalhamento da solicitação**, com todos os dados registrados no sistema.
 
-Serão apresentados os seguintes elementos:
+### Serão apresentados os seguintes elementos:
 
-Data de Criação
-Número da Solicitação e do Pedido
-Situação Atual (ex: Atendido)
-Projeto vinculado
-Solicitante
-Rubrica e SED (quando aplicável)
-Descrição do Item e Descrição Complementar
-Valor Unitário, Quantidade e Valor Total
-Prazo de Atendimento
-Sugestão de Fornecedores
-Local de Entrega
-Última Observação do Fluxo
+- Data de Criação
+- Número da Solicitação e do Pedido
+- Situação Atual (ex: Atendido)
+- Projeto vinculado
+- Solicitante
+- Rubrica e SED (quando aplicável)
+- Descrição do Item e Descrição Complementar
+- Valor Unitário, Quantidade e Valor Total
+- Prazo de Atendimento
+- Sugestão de Fornecedores
+- Local de Entrega
+- Última Observação do Fluxo
 
 ---
 
 
-**Linha de Progresso da Solicitação**
-
-Um fluxo gráfico informa o estágio atual da solicitação no processo de aquisição, com marcações como:
-
-- Aguardando Autorização
-- Enviado para Aquisições
-- Em Cotação
-- Ordem de Fornecimento Emitida
-- Pago
-
-
-**Anexos**
+### **Anexos**
 
 - Arquivos vinculados à solicitação são exibidos com:
   - Descrição
@@ -69,7 +66,7 @@ Um fluxo gráfico informa o estágio atual da solicitação no processo de aquis
 
 ---
 
-**Histórico da Solicitação**
+### **Histórico da Solicitação**
 
 - Lista de todas as movimentações realizadas:
   - Situação criada
@@ -78,12 +75,6 @@ Um fluxo gráfico informa o estágio atual da solicitação no processo de aquis
   - Situação atendida
 
 ---
-
-Essas informações permitem rastrear o ciclo completo da solicitação, desde a criação até a sua conclusão, promovendo **transparência e controle** dentro do sistema.
-
-
----
-
 
 
 <div style="text-align:center; margin-top:30px;">
