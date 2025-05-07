@@ -40,7 +40,7 @@ Quando a situação da solicitação estiver **Em emissão**, será Permitido a 
 
 Ao clicar sobre o número de uma solicitação na tabela de resultados, será exibida a **tela de detalhamento da solicitação**, com todos os dados registrados no sistema.
 
-### Serão apresentados os seguintes elementos:
+### Elementos apresentados:
 
 - Data de Criação
 - Número da Solicitação e do Pedido
@@ -71,11 +71,12 @@ Os Arquivos vinculados à solicitação são exibidos com:
 
 ### **Histórico da Solicitação**
 
-- Lista de todas as movimentações realizadas:
-  - Situação criada
-  - Situação gerada
-  - Situação enviada
-  - Situação atendida
+Exibição das informações:
+- Data (Data de emissão da solicitação)
+- Situação  
+- Úsuário
+
+
 
 ---
 
