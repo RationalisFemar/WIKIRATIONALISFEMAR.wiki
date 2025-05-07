@@ -33,6 +33,8 @@ Ao clicar sobre o número de uma solicitação na tabela de resultados, será ex
 
 Serão apresentados os seguintes elementos:
 
+
+
 ---
 
 **Linha de Progresso da Solicitação**
