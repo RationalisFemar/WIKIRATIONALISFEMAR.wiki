@@ -21,7 +21,7 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 
 ---
 
-## 📝 [Detalhar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_detalhar)
+## 📝 Detalhamento das solicitações
 Ao clicar sobre o número de uma solicitação na tabela de resultados, será exibida a **tela de detalhamento da solicitação**, com todos os dados registrados no sistema.
 
 Serão apresentados os seguintes elementos:
