@@ -4,12 +4,12 @@ A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, fil
 
 #### Os filtros de busca para acessar as solicitações são:
 
-Projeto (nome do projeto)
-Tipo de Solicitação (Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha, Bolsista)
-Situação da solicitação
-Número
-Ano
-Período de Data
+- Projeto (nome do projeto)
+- Tipo de Solicitação (Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha, Bolsista)
+- Situação da solicitação
+- Número
+- Ano
+- Período de Data
 
 Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize uma tabela informações gerais das solicitações, como:
 
