@@ -30,7 +30,7 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 
 Quando a situação da solicitação estiver **Em emissão**, será Permitido a alteração de solicitações ao clicar em um botão no canto direito da tabela exibida após consultar.
 
-ATENÇÃO: APÓS O ENVIO NÃO SERÁ MAIS POSSÍVEL REALIZAR ALTERAÇÕES!
+**ATENÇÃO: APÓS O ENVIO NÃO SERÁ MAIS POSSÍVEL REALIZAR ALTERAÇÕES!**
 
 
 
