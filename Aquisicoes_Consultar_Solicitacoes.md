@@ -12,8 +12,8 @@ A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, fil
 ### Os filtros de busca para acessar as solicitações são:
 
 - Projeto (nome do projeto)
-- Tipo de Solicitação (Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha, Bolsista)
-- Situação da solicitação
+- Tipo de Solicitação (Bens/Serviços; Férias; Passagem; Diária; Serviço de Autônomo; Alteração de Folha; Bolsista)
+- Situação da solicitação (Em emissão; Aguardando solicitação; 
 - Número
 - Ano
 - Período de Data
@@ -28,8 +28,10 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 
 ## ➕ Alterar as solicitações
 
-Permite a alteração de solicitações existentes ao clicar em um botão no canto direito da tabela exibida 
-quando a situação estiver **Em emissão**, conforme permissões de acesso.
+Quando a situação da solicitação estiver **Em emissão**, será Permitido a alteração de solicitações ao clicar em um botão no canto direito da tabela exibida após consultar.
+
+ATENÇÃO: APÓS O ENVIO NÃO SERÁ MAIS POSSÍVEL REALIZAR ALTERAÇÕES!
+
 
 
 ---
@@ -62,6 +64,7 @@ Ao clicar sobre o número de uma solicitação na tabela de resultados, será ex
   - Descrição
   - Data de envio
   - Autor do envio
+
 - Opções de exportação em **Excel** ou **PDF** também são oferecidas.
 
 ---
