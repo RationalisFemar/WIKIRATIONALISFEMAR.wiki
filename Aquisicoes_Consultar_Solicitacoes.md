@@ -19,6 +19,12 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 - Prazo, situação, solicitante e tipo (Bens e serviços, Férias, Passagem, Diária, Serviço de autônomo e Alteração de folha)
 - Item/pessoa
 
+## ➕ Alterar as solicitações
+
+Permite a alteração de solicitações existentes ao clicar em um botão no canto direito da tabela exibida 
+quando a situação estiver **Em emissão**, conforme permissões de acesso.
+
+
 ---
 
 ## 📝 Detalhamento das solicitações
@@ -38,8 +44,6 @@ Prazo de Atendimento
 Sugestão de Fornecedores
 Local de Entrega
 Última Observação do Fluxo
-
-
 
 ---
 
@@ -80,10 +84,6 @@ Essas informações permitem rastrear o ciclo completo da solicitação, desde a
 
 ---
 
-## ➕ [Alterar](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Consultar_Solicitacoes_incluir)
-
-Permite a alteração de solicitações existentes ao clicar em um botão no canto direito da tabela exibida 
-quando a situação estiver **Em emissão**, conforme permissões de acesso.
 
 
 <div style="text-align:center; margin-top:30px;">
