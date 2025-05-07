@@ -32,10 +32,6 @@ Quando a situação da solicitação estiver **Em emissão**, será Permitido a 
 
 **ATENÇÃO: APÓS O ENVIO NÃO SERÁ MAIS POSSÍVEL REALIZAR ALTERAÇÕES!**
 
-
-
----
-
 ## 📝 Detalhar solicitações
 
 Ao clicar sobre o número de uma solicitação na tabela de resultados, será exibida a **tela de detalhamento da solicitação**, com todos os dados registrados no sistema.
@@ -55,9 +51,6 @@ Ao clicar sobre o número de uma solicitação na tabela de resultados, será ex
 - Local de Entrega
 - Última Observação do Fluxo
 
----
-
-
 ### **Anexos**
 
 Os Arquivos vinculados à solicitação são exibidos com:
@@ -66,8 +59,6 @@ Os Arquivos vinculados à solicitação são exibidos com:
   - Autor do envio
 
 - Opções de exportação em **Excel** ou **PDF** também são oferecidas.
-
----
 
 ### **Histórico da Solicitação**
 
