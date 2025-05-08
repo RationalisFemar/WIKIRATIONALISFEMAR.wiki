@@ -26,7 +26,11 @@ Serão apresentados os seguintes elementos:
 - **Última Observação do Fluxo:** Comentário mais recente registrado durante o andamento da solicitação.
 ---
 
-### Controles e Restrições
+### Anexos
+
+
+### Histórico
+
 
 
 ---
