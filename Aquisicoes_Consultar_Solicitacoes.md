@@ -32,6 +32,41 @@ Quando a situação da solicitação estiver **Em emissão**, será permitido re
 
 **ATENÇÃO: APÓS O ENVIO NÃO SERÁ MAIS POSSÍVEL REALIZAR ALTERAÇÕES!**
 
+## 📝 Detalhar solicitações
+
+Ao clicar sobre o número de uma solicitação na tabela de resultados, será exibida a **tela de detalhamento da solicitação**, com todos os dados registrados no sistema.
+
+### Elementos apresentados:
+
+- Data de Criação
+- Número da Solicitação e do Pedido
+- Situação Atual (ex: Atendido)
+- Projeto vinculado
+- Solicitante
+- Rubrica e SED (quando aplicável)
+- Descrição do Item e Descrição Complementar
+- Valor Unitário, Quantidade e Valor Total
+- Prazo de Atendimento
+- Sugestão de Fornecedores
+- Local de Entrega
+- Última Observação do Fluxo
+
+### **Anexos**
+
+Os Arquivos vinculados à solicitação são exibidos com:
+  - Descrição
+  - Data de envio
+  - Autor do envio
+
+- Opções de exportação em **Excel** ou **PDF** também são oferecidas.
+
+### **Histórico da Solicitação**
+
+Exibição das informações:
+- Data (Data de emissão da solicitação)
+- Situação (Em emissão, aguardando autorização, pedido gerado e atendido)
+- Úsuario
+
 
 
 ---
