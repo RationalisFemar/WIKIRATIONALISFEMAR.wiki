@@ -6,7 +6,7 @@ Serão apresentados os seguintes elementos:
 
 ---
 
-### _Informações do Projeto_
+### Informações do Projeto
 
 - **Projeto Vinculado:** Exibe o nome completo do projeto ao qual a solicitação pertence.
 - **Número do Pedido:** Número único associado à solicitação, usado como referência interna.
@@ -15,7 +15,7 @@ Serão apresentados os seguintes elementos:
 
 ---
 
-### _Dados da Solicitação_
+### Dados da Solicitação
 
 - **Solicitante:** Nome do responsável que realizou a solicitação.
 - **Tipo de Solicitação:** Classificação da natureza da demanda (Ex: Diária, Passagem, Bens e Serviços, etc.).
@@ -26,7 +26,7 @@ Serão apresentados os seguintes elementos:
 
 ---
 
-### _Informações Adicionais_
+### Informações Adicionais
 
 - **Sugestão de Fornecedores:** Quando fornecido, apresenta os nomes e contatos de fornecedores sugeridos pelo solicitante.
 - **Local de Entrega:** Endereço ou local para recebimento dos bens/serviços solicitados.
@@ -34,7 +34,7 @@ Serão apresentados os seguintes elementos:
 
 ---
 
-### _Controles e Restrições_
+### Controles e Restrições
 
 - Informações como valores, fornecedores e descrições técnicas podem ser exibidas ou ocultadas de acordo com o perfil de acesso do usuário.
 
