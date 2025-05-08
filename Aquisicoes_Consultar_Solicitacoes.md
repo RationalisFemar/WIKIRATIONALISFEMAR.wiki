@@ -26,6 +26,8 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 - Prazo, situação, solicitante e tipo (Bens e serviços, Férias, Passagem, Diária, Serviço de autônomo e Alteração de folha)
 - Item/pessoa
 
+Após clicar no número da solicitação será possível visualizar mais detalhes. Consulte o link "Detalhar solicitações" no final desta página para saber mais.
+
 ## ➕ Alterar as solicitações
 
 Quando a situação da solicitação estiver **Em emissão**, será permitido realizar alterações de solicitações ao clicar em um botão no canto direito da tabela exibida após consultar.
