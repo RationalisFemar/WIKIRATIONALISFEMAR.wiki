@@ -32,7 +32,7 @@ Quando a situação da solicitação estiver **Em emissão**, será permitido re
 
 **ATENÇÃO: APÓS O ENVIO NÃO SERÁ MAIS POSSÍVEL REALIZAR ALTERAÇÕES!**
 
-## 📝 [Detalhar solicitações]()
+## 📝 [Detalhar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar)
 
 
 
