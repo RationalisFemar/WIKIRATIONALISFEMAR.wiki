@@ -8,9 +8,9 @@ Serão apresentados os seguintes elementos:
 
 ### Informações do Projeto
 
-- **Projeto Vinculado:** Exibe o nome completo do projeto ao qual a solicitação pertence.
 - **Número do Pedido:** Número único associado à solicitação, usado como referência interna.
 - **Data de Criação:** Indica a data em que a solicitação foi registrada no sistema.
+- **Projeto Vinculado:** Exibe o nome completo do projeto ao qual a solicitação pertence.
 - **Prazo de Atendimento:** Informa o prazo limite para atendimento da demanda.
 
 ---
