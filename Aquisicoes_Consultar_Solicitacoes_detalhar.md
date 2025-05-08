@@ -8,8 +8,8 @@ Serão apresentados os seguintes elementos:
 
 ### Dados da Solicitação
 
-- **Formulário A5 (status da solicitação):** Status em que se encontra a solicitação (ex: Em Cotação, Aguardando Autorização, Pago...).
-- **Situação Atual:** Status em que se encontra o processo (ex: Em Cotação, Aguardando Autorização, Pago...).
+- **Formulário A5 (Status da aquisição):** Status em que se encontra a solicitação (ex: Em Cotação, Aguardando Autorização, Pago...).
+- **Situação da solicitação:** Status em que se encontra o processo (ex: Em Cotação, Aguardando Autorização, Pago...).
 - **Número do Pedido:** Número único associado à solicitação, usado como referência interna.
 - **Data de Criação:** Indica a data em que a solicitação foi registrada no sistema.
 - **Número do Pedido:** 
