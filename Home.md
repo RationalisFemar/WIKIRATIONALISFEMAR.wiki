@@ -18,7 +18,7 @@ Utilize o menu lateral (_Sidebar_) para acessar as principais seções:
 - **Aquisição:** Procedimentos para solicitações de bens, serviços, diárias, passagens e contratações.
 - **Financeiro:** Controle de pagamentos, demonstrativos e recursos.
 - **RH:** Processos relacionados a progressão, desligamento e relatórios de funcionários.
-
+- **Solicitação:** Aprovação de solicitação.
 ---
 
 ## Objetivos da Wiki
