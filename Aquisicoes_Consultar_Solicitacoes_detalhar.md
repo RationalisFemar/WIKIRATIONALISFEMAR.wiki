@@ -28,9 +28,18 @@ Serão apresentados os seguintes elementos:
 
 ### Anexos
 
+- Documentos enviados junto à solicitação.
+- Exibição de nome, data de envio e autor do arquivo.
+- Opções de visualização ou download em formato PDF/Excel (quando disponíveis).
 
 ### Histórico
 
+- Registro completo das movimentações da solicitação.
+- Cada linha indica:
+  - **Data da movimentação**
+  - **Situação alcançada:** Em emissão, aguardando autorização, pedido gerado e atendido 
+  - **Responsável pela ação** Usuário solicitante 
+  - **Observação incluída (quando houver)**
 
 
 ---
