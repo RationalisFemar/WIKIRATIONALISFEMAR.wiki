@@ -1,12 +1,5 @@
 ## 🔍 Consultar Solicitações
 
-A funcionalidade de **Consultar Solicitações** permite ao usuário buscar, filtrar e visualizar detalhes de todas as solicitações registradas no sistema Rationalis. No topo da tela temos um fluxo gráfico que informa o estágio atual da solicitação no processo de aquisição, com marcações como:
-
-- Aguardando Autorização
-- Enviado para Aquisições
-- Em Cotação
-- Ordem de Fornecimento Emitida
-- Pago
 
 
 ### Os filtros de busca para acessar as solicitações são:
