@@ -6,6 +6,14 @@ Serão apresentados os seguintes elementos:
 
 ---
 
+
+## Detalhamento de Solicitação de Bens e Serviços
+
+## Detalhamento de Solicitação de Diária
+
+## Detalhamento de solicitação de passagem
+
+
 ### Dados da Solicitação
 
 - **Status da aquisição:** Status em que se encontra a solicitação (ex: Em Cotação, Aguardando Autorização, Pago...).
