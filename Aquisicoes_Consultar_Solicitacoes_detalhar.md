@@ -8,7 +8,7 @@ Selecione abaixo o tipo de solicitação para mais detalhes
 
 ## [Detalhamento de Solicitação de Bens e Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bens-e-Servi%C3%A7os)
 
-## [Detalhamento de Solicitação de Diária]()
+## [Detalhamento de Solicitação de Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Di%C3%A1ria)
 
 ## [Detalhamento de Solicitação de Passagem]()
 
