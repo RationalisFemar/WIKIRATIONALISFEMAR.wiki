@@ -8,10 +8,15 @@ Serão apresentados os seguintes elementos:
 
 
 ## Detalhamento de Solicitação de Bens e Serviços
-
 ## Detalhamento de Solicitação de Diária
+## Detalhamento de solicitação de Passagem
+## Detalhamento de solicitação de Férias
+## Detalhamento de solicitação de Passagem
+## Detalhamento de solicitação de Serviços de Autônomo
+## Detalhamento de solicitação de Alteração de Folha
+## Detalhamento de solicitação de Bolsista
 
-## Detalhamento de solicitação de passagem
+
 
 
 ### Dados da Solicitação
