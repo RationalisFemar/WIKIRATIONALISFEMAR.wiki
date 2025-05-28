@@ -31,9 +31,9 @@
 
 - Registro completo das movimentações da solicitação.
 - Cada linha indica:
-  - **Data da movimentação**
+  - **Data da última movimentação**
   - **Situação alcançada:** Em emissão, aguardando autorização, pedido gerado e atendido 
-  - **Responsável pela ação** Usuário solicitante 
+  - **Responsável pela ação:** Usuário solicitante 
   - **Observação incluída (quando houver)**
 
 
