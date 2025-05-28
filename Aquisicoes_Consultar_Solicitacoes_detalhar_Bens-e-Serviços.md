@@ -21,7 +21,7 @@
 - **Última Observação do Fluxo:** Comentário mais recente registrado durante o andamento da solicitação.
 ---
 
-### Anexos ![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/Consultar%20Solicita%C3%A7%C3%B5es/anexo%20clique.png)
+### Anexos ![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/Consultar%20Solicita%C3%A7%C3%B5es/anexo_clique-removebg-preview.png)
 
 - Documentos enviados junto à solicitação.
 - Exibição de nome, data de envio e autor do arquivo.
