@@ -1,6 +1,9 @@
 ### Dados da Solicitação
 
 - **Situação da solicitação:** Status em que se encontra o processo (Aguardando Autorização, enviado para Aquisições, Em Cotação, OF Emitida e Pago).
+
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/RATIONALIS/logo%20manual.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+
 - **Situação do Pedido RATIONALIS:** Status em que se encontra o pedido.
 - **Número do Pedido:** Número único associado à solicitação, usado como referência interna.
 - **Data de Criação:** Indica a data em que a solicitação foi registrada no sistema.
