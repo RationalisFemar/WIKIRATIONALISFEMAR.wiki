@@ -5,7 +5,7 @@
 ![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/6b103f9cb76e5341362c1f062b7dd877095fc10c/Consultar%20Solicita%C3%A7%C3%B5es/status%20da%20solicita%C3%A7%C3%A3o.png)
 
 - **Situação do Pedido RATIONALIS:** Status em que se encontra o pedido.
-- **Número do Pedido:** Número único associado à solicitação, usado como referência interna.
+- **Número do Pedido Rationalis:** Número único associado à solicitação, usado como referência interna.
 - **Data de Criação:** Indica a data em que a solicitação foi registrada no sistema.
 - **Número do Pedido:** Número específico do pedido feito.
 - **Rubrica:**: Registro referente a linha de orçamento e classificação de despesas.
