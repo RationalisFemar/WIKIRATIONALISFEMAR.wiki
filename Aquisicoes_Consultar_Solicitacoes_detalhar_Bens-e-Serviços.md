@@ -22,6 +22,7 @@
 ---
 
 ### Anexos
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/Consultar%20Solicita%C3%A7%C3%B5es/anexo%20clique.png)
 
 - Documentos enviados junto à solicitação.
 - Exibição de nome, data de envio e autor do arquivo.
