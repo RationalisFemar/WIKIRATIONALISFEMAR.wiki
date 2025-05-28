@@ -2,7 +2,7 @@
 
 - **Situação da solicitação:** Status em que se encontra o processo (Aguardando Autorização, enviado para Aquisições, Em Cotação, OF Emitida e Pago).
 
-  <img src="[Consultar Solicitações/status da solicitação.png](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/6b103f9cb76e5341362c1f062b7dd877095fc10c/Consultar%20Solicita%C3%A7%C3%B5es/status%20da%20solicita%C3%A7%C3%A3o.png)" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/6b103f9cb76e5341362c1f062b7dd877095fc10c/Consultar%20Solicita%C3%A7%C3%B5es/status%20da%20solicita%C3%A7%C3%A3o.png)
 
 - **Situação do Pedido RATIONALIS:** Status em que se encontra o pedido.
 - **Número do Pedido:** Número único associado à solicitação, usado como referência interna.
