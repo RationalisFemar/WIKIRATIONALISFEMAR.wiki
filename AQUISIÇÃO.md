@@ -8,7 +8,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 
 ## Operações Disponíveis
 
-### [Consultar Solicitações]( )
+### [Consultar Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
 - Visualizar solicitações realizadas.
 - Aplicar filtros de pesquisa.
 - Consultar detalhes e status.
