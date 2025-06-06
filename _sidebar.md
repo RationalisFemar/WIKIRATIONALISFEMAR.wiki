@@ -11,7 +11,7 @@
   * [Solicitar Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao-solicitar-bolsista)
   * [Solicitar de Bens/Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90bens%E2%80%90servicos)
   * [Solicitar Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90diaria)
-  * [Comprovação de Diária](Aquisicoes/Comprovacao_de_Diaria)
+  * [Comprovação de Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90comprovacao%E2%80%90de%E2%80%90diaria)
   * [Solicitar Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90passagem)
   * [Consultar Ordem de Fornecimento](Aquisicoes/Ordem_de_Fornecimento)
   * [Requisição de Pessoal](Aquisicoes/Requisicao_de_Pessoal)
