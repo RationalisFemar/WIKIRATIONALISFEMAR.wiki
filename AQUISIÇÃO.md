@@ -13,7 +13,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Aplicar filtros de pesquisa.
 - Consultar detalhes e status.
 
-### [Serviço de Autônomo]( )
+### [Serviço de Autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90servico%E2%80%90de%E2%80%90autonomo )
 - Solicitar contratação de prestadores de serviço autônomos.
 - Informar descrição do serviço, período e valor.
 
