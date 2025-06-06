@@ -24,7 +24,6 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 </div>
 
 <div style="text-align:center; margin:30px 0;">
-  <h3 style="margin-bottom:10px;">Submódulos do Módulo Financeiro</h3>
 </div>
 
 ---
