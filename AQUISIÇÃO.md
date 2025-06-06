@@ -25,7 +25,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Requisitar aquisição de materiais ou serviços diversos.
 - Preencher detalhes como item, quantidade e valor.
 
-### [Solicitar Diária]( )
+### [Solicitar Diária]( https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90diaria)
 - Solicitar pagamento de diárias para deslocamentos a trabalho.
 - Informar destino, período e tipo de diária.
 
