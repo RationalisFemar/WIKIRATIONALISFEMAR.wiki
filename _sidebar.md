@@ -15,7 +15,7 @@
   * [Solicitar Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90passagem)
   * [Consultar Ordem de Fornecimento](Aquisicoes/Ordem_de_Fornecimento)
   * [Requisição de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90requisicao%E2%80%90de%E2%80%90pessoal)
-  * [Recebimento de Transferência de Material Permanente](Aquisicoes/Transferencia_Material_Permanente)
+  * [Recebimento de Transferência de Material Permanente](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90recebimento%E2%80%90de%E2%80%90transferencia%E2%80%90de%E2%80%90material%E2%80%90permanente)
 
 * [FINANCEIRO](Financeiro)
   * [Consulta de Pagamentos do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto)
