@@ -29,7 +29,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Solicitar pagamento de diárias para deslocamentos a trabalho.
 - Informar destino, período e tipo de diária.
 
-### [Comprovação de Diária]( )
+### [Comprovação de Diária]( https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90comprovacao%E2%80%90de%E2%80%90diaria)
 - Realizar a prestação de contas das diárias utilizadas.
 - Anexar comprovantes e justificar despesas.
 
