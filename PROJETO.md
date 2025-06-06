@@ -34,7 +34,7 @@ Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis
 
 <!-- Seção 3.2 -->
 <h3>
-  <a href=" " target="_blank" style="color:inherit; text-decoration:none;">
+  <a href="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Resumo%E2%80%90do%E2%80%90Projeto" target="_blank" style="color:inherit; text-decoration:none;">
     3.2 Resumo do Projeto
   </a>
 </h3>
