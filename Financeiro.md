@@ -28,7 +28,7 @@ Esta seção reúne todas as funcionalidades do módulo **Financeiro** do Ration
 
 ---
 
-### [Consulta de Pagamentos do Projeto]( )
+### [Consulta de Pagamentos do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto )
 Nesta seção, você pode consultar os pagamentos efetuados para cada projeto, aplicando filtros por data, valor e status.
 
 ---
