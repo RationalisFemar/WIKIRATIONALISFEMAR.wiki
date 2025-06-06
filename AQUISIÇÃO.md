@@ -1,4 +1,4 @@
-## Visão Geral
+## Visão Geral 
 
 O grupo **Aquisição** do sistema **Rationalis** possui funcionalidades que permitem gerenciar solicitações de bens, serviços, pessoal e recursos necessários para a execução dos projetos apoiados pela FEMAR.
 
@@ -8,44 +8,44 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 
 ## Operações Disponíveis
 
-### [Consultar Solicitações de Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
+### [Consultar Solicitações de Aquisição]( )
 - Visualizar solicitações realizadas.
 - Aplicar filtros de pesquisa.
 - Consultar detalhes e status.
 
-### Serviço de Autônomo
+### [Serviço de Autônomo]( )
 - Solicitar contratação de prestadores de serviço autônomos.
 - Informar descrição do serviço, período e valor.
 
-### Solicitar Bolsista
+### [Solicitar Bolsista]( )
 - Solicitar cadastro de bolsistas para projetos.
 - Definir valor mensal e período de vigência.
 
-### Solicitar Bens/Serviços
+### [Solicitar Bens/Serviços]( )
 - Requisitar aquisição de materiais ou serviços diversos.
 - Preencher detalhes como item, quantidade e valor.
 
-### Solicitar Diária
+### [Solicitar Diária]( )
 - Solicitar pagamento de diárias para deslocamentos a trabalho.
 - Informar destino, período e tipo de diária.
 
-### Comprovação de Diária
+### [Comprovação de Diária]( )
 - Realizar a prestação de contas das diárias utilizadas.
 - Anexar comprovantes e justificar despesas.
 
-### Solicitar Passagem
+### [Solicitar Passagem]( )
 - Solicitar passagens nacionais ou internacionais.
 - Definir origem, destino, trechos e motivo da viagem.
 
-### Consultar Ordem de Fornecimento
+### [Consultar Ordem de Fornecimento]( )
 - Acompanhar ordens de fornecimento emitidas.
 - Visualizar detalhes de itens e documentos relacionados.
 
-### Requisição de Pessoal
+### [Requisição de Pessoal]( )
 - Solicitar contratação de novos colaboradores para o projeto.
 - Informar perfil da vaga e requisitos necessários.
 
-### Recebimento de Transferência de Material Permanente
+### [Recebimento de Transferência de Material Permanente]( )
 - Registrar o recebimento de materiais permanentes adquiridos.
 - Confirmar entrega e arquivar termo de transferência.
 
