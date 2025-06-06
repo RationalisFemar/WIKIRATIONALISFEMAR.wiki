@@ -8,7 +8,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 
 ## Operações Disponíveis
 
-### [Consultar Solicitações de Aquisição]( )
+### [Consultar Solicitações]( )
 - Visualizar solicitações realizadas.
 - Aplicar filtros de pesquisa.
 - Consultar detalhes e status.
