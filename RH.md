@@ -29,7 +29,7 @@ Esta seção abrange todas as funcionalidades relacionadas ao **Recursos Humanos
 
 ---
 
-### [Solicitação de Progressão/Promoção]( )
+### [Progressão/Promoção]( )
 Nesta seção, você pode registrar e acompanhar as solicitações de progressão ou promoção dos colaboradores. Os dados dos funcionários e os critérios de avaliação são integrados para facilitar a análise.
 
 <p style="font-style:italic; color:#555;">
