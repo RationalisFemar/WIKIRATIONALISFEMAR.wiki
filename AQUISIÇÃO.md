@@ -41,7 +41,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Acompanhar ordens de fornecimento emitidas.
 - Visualizar detalhes de itens e documentos relacionados.
 
-### [Requisição de Pessoal]( )
+### [Requisição de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90requisicao%E2%80%90de%E2%80%90pessoal )
 - Solicitar contratação de novos colaboradores para o projeto.
 - Informar perfil da vaga e requisitos necessários.
 
