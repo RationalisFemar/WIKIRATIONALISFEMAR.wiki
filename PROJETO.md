@@ -33,8 +33,11 @@ Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis
 ---
 
 <!-- Seção 3.2 -->
-<h3 id="32-resumo-do-projeto">3.2 Resumo do Projeto</h3>
-<p style="font-size:16px;">
+<h3>
+  <a href=" " target="_blank" style="color:inherit; text-decoration:none;">
+    3.2 Resumo do Projeto
+  </a>
+</h3>
   Aqui você encontra um resumo consolidado dos principais indicadores e dados de cada projeto, facilitando uma visão geral rápida e objetiva.
 </p>
 
