@@ -27,44 +27,38 @@ Esta seção abrange todas as funcionalidades relacionadas ao **Recursos Humanos
   <h3 style="margin-bottom:10px;">Submódulos do Módulo de RH</h3>
 </div>
 
-<!-- Seção 6.1 -->
-<h3 id="61-solicitacao-de-progressao-promocao">6.1 Solicitação de Progressão/Promoção</h3>
-<p style="font-size:16px;">
-  Nesta seção, você pode registrar e acompanhar as solicitações de progressão ou promoção dos colaboradores. Os dados dos funcionários e os critérios de avaliação são integrados para facilitar a análise.
-</p>
+---
+
+### [Solicitação de Progressão/Promoção]( )
+Nesta seção, você pode registrar e acompanhar as solicitações de progressão ou promoção dos colaboradores. Os dados dos funcionários e os critérios de avaliação são integrados para facilitar a análise.
+
 <p style="font-style:italic; color:#555;">
   [Inserir imagem ilustrativa do processo de progressão/promoção aqui]
 </p>
 
 ---
 
-<!-- Seção 6.2 -->
-<h3 id="62-solicitacao-de-desligamento">6.2 Solicitação de Desligamento</h3>
-<p style="font-size:16px;">
-  Gerencie o processo de desligamento dos colaboradores, registrando as informações necessárias para formalizar e acompanhar o procedimento.
-</p>
+### [Solicitação de Desligamento]( )
+Gerencie o processo de desligamento dos colaboradores, registrando as informações necessárias para formalizar e acompanhar o procedimento.
+
 <p style="font-style:italic; color:#555;">
   [Inserir imagem ilustrativa do processo de desligamento aqui]
 </p>
 
 ---
 
-<!-- Seção 6.3 -->
-<h3 id="63-consultar-solicitacoes-de-rh">6.3 Consultar Solicitações de RH</h3>
-<p style="font-size:16px;">
-  Visualize e filtre as solicitações relacionadas a Recursos Humanos, facilitando o monitoramento dos processos e a resolução de demandas.
-</p>
+### [Consultar Solicitações de RH]( )
+Visualize e filtre as solicitações relacionadas a Recursos Humanos, facilitando o monitoramento dos processos e a resolução de demandas.
+
 <p style="font-style:italic; color:#555;">
   [Inserir imagem ilustrativa da consulta de solicitações de RH aqui]
 </p>
 
 ---
 
-<!-- Seção 6.4 -->
-<h3 id="64-relatorio-de-funcionarios-por-projeto">6.4 Relatório de Funcionários por Projeto</h3>
-<p style="font-size:16px;">
-  Gere relatórios detalhados dos colaboradores alocados em cada projeto, permitindo uma análise abrangente dos recursos humanos e auxiliando na tomada de decisões.
-</p>
+### [Relatório de Funcionários por Projeto]( )
+Gere relatórios detalhados dos colaboradores alocados em cada projeto, permitindo uma análise abrangente dos recursos humanos e auxiliando na tomada de decisões.
+
 <p style="font-style:italic; color:#555;">
   [Inserir imagem ilustrativa do relatório de funcionários por projeto aqui]
 </p>
