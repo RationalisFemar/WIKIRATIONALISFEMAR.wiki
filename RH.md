@@ -38,7 +38,7 @@ Nesta seção, você pode registrar e acompanhar as solicitações de progressã
 
 ---
 
-### [Solicitação de Desligamento]( )
+### [Desligamento de Pessoal]( )
 Gerencie o processo de desligamento dos colaboradores, registrando as informações necessárias para formalizar e acompanhar o procedimento.
 
 <p style="font-style:italic; color:#555;">
