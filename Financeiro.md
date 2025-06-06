@@ -33,7 +33,7 @@ Nesta seção, você pode consultar os pagamentos efetuados para cada projeto, a
 
 ---
 
-### [Demonstrativo de Recursos do Projeto]( )
+### [Demonstrativo de Recursos do Projeto]( https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90de%E2%80%90recursos%E2%80%90do%E2%80%90projeto )
 Visualize um demonstrativo detalhado dos recursos disponíveis e utilizados em cada projeto, com opções para exportação e análise aprofundada.
 
 ---
