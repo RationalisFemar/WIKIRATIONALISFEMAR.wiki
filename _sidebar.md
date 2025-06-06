@@ -14,7 +14,7 @@
   * [Comprovação de Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90comprovacao%E2%80%90de%E2%80%90diaria)
   * [Solicitar Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90passagem)
   * [Consultar Ordem de Fornecimento](Aquisicoes/Ordem_de_Fornecimento)
-  * [Requisição de Pessoal](Aquisicoes/Requisicao_de_Pessoal)
+  * [Requisição de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90requisicao%E2%80%90de%E2%80%90pessoal)
   * [Recebimento de Transferência de Material Permanente](Aquisicoes/Transferencia_Material_Permanente)
 
 * [FINANCEIRO](Financeiro)
