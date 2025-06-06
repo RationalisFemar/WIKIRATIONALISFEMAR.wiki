@@ -44,7 +44,11 @@ Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis
 ---
 
 <!-- Seção 3.3 -->
-<h3 id="33-cronograma-desembolso">3.3 Cronograma Desembolso</h3>
+<h3>
+  <a href=" " target="_blank" style="color:inherit; text-decoration:none;">
+    3.3 Cronograma desembolso
+  </a>
+</h3>
 <p style="font-size:16px;">
   Nesta seção, os cronogramas de desembolso são apresentados com informações sobre datas, valores previstos e históricos de recebimentos, auxiliando no controle financeiro e na gestão dos recursos.
 </p>
