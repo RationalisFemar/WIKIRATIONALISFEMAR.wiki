@@ -17,7 +17,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Solicitar contratação de prestadores de serviço autônomos.
 - Informar descrição do serviço, período e valor.
 
-### [Solicitar Bolsista]( )
+### [Solicitar Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao-solicitar-bolsista)
 - Solicitar cadastro de bolsistas para projetos.
 - Definir valor mensal e período de vigência.
 
