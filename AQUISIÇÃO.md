@@ -45,7 +45,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Solicitar contratação de novos colaboradores para o projeto.
 - Informar perfil da vaga e requisitos necessários.
 
-### [Recebimento de Transferência de Material Permanente]( )
+### [Recebimento de Transferência de Material Permanente](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90recebimento%E2%80%90de%E2%80%90transferencia%E2%80%90de%E2%80%90material%E2%80%90permanente)
 - Registrar o recebimento de materiais permanentes adquiridos.
 - Confirmar entrega e arquivar termo de transferência.
 
