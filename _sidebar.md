@@ -19,7 +19,7 @@
 
 * [FINANCEIRO](Financeiro)
   * [Consulta de Pagamentos do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto)
-  * [Demonstrativo de Recursos do Projeto](Financeiro/Demonstrativo_Recursos)
+  * [Demonstrativo de Recursos do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90de%E2%80%90recursos%E2%80%90do%E2%80%90projeto)
   * [Demonstrativo do Comprometido](Financeiro/Demonstrativo_Comprometido)
   * [Consulta de Ordem de Pagamento de Bolsista](Financeiro/Ordem_Pagamento_Bolsista)
   * [Prestação de Contas](Financeiro/Prestacao_de_Contas)
