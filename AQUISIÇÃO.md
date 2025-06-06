@@ -21,7 +21,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Solicitar cadastro de bolsistas para projetos.
 - Definir valor mensal e período de vigência.
 
-### [Solicitar Bens/Serviços]( )
+### [Solicitar Bens/Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90bens%E2%80%90servicos )
 - Requisitar aquisição de materiais ou serviços diversos.
 - Preencher detalhes como item, quantidade e valor.
 
