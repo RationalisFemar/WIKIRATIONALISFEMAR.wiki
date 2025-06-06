@@ -59,11 +59,6 @@ Obtenha uma visão gerencial completa dos indicadores financeiros dos projetos, 
 
 ---
 
-### [Consultar Banco]( )
-Verifique os saldos e as movimentações bancárias associadas aos projetos para um controle financeiro preciso.
-
----
-
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: DD/MM/AAAA</em>
 </div>
