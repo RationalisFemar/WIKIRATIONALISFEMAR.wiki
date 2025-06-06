@@ -7,7 +7,7 @@
 
 * [AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
   * [Consultar Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
-  * [Serviço de Autônomo](Aquisicoes/Servico_Autonomo)
+  * [Serviço de Autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90servico%E2%80%90de%E2%80%90autonomo)
   * [Solicitar Bolsista](Aquisicoes/Solicitacao_de_Bolsista)
   * [Solicitar de Bens/Serviços](Aquisicoes/Solicitacao_de_Bens_Servicos)
   * [Solicitar Diária](Aquisicoes/Solicitar_Diaria)
