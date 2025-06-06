@@ -2,7 +2,7 @@
 * [MÓDULO COORDENADOR](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/ModuloCoordenador)
 * [CADASTRO](Projeto)
   * [Detalhar Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto)
-  * [Resumo Projeto](Projeto/Resumo_do_Projeto)
+  * [Resumo Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Resumo%E2%80%90do%E2%80%90Projeto)
   * [Cronograma Desembolso](Projeto/Cronograma_Desembolso)
 
 * [AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
