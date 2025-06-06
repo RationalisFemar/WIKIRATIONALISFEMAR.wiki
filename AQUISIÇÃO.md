@@ -33,7 +33,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Realizar a prestação de contas das diárias utilizadas.
 - Anexar comprovantes e justificar despesas.
 
-### [Solicitar Passagem]( )
+### [Solicitar Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90passagem )
 - Solicitar passagens nacionais ou internacionais.
 - Definir origem, destino, trechos e motivo da viagem.
 
