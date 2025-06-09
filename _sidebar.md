@@ -23,7 +23,7 @@
   * [Demonstrativo do Comprometido](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90do%E2%80%90comprometido)
   * [Consulta de Ordem de Pagamento de Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90ordem%E2%80%90de%E2%80%90pagamento%E2%80%90de%E2%80%90bolsista)
   * [Prestação de Contas](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90prestacao%E2%80%90de%E2%80%90contas)
-  * [Consulta Gerencial](Financeiro/Consulta_Gerencial)
+  * [Consulta Gerencial](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90gerencial)
 
 * [RECURSOS HUMANOS](RH)
   * [Progressão/Promoção](RH/Progressao_Promocao)
