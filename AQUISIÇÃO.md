@@ -37,7 +37,7 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
 - Solicitar passagens nacionais ou internacionais.
 - Definir origem, destino, trechos e motivo da viagem.
 
-### [Consultar Ordem de Fornecimento]( )
+### [Consultar Ordem de Fornecimento](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90consultar%E2%80%90ordem%E2%80%90de%E2%80%90fornecimento )
 - Acompanhar ordens de fornecimento emitidas.
 - Visualizar detalhes de itens e documentos relacionados.
 
