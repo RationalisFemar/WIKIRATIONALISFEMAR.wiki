@@ -32,4 +32,4 @@
   * [Relatório de Funcionários por Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90relatorio%E2%80%90de%E2%80%90funcionarios%E2%80%90por%E2%80%90projeto)
 
 * [SOLICITAÇÃO](RH)
-  * [Aprovar solicitação](RH/Progressao_Promocao)
+  * [Aprovar solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/solicitacao%E2%80%90aprovar%E2%80%90solicitacao)
