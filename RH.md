@@ -29,7 +29,7 @@ Esta seção abrange todas as funcionalidades relacionadas ao **Recursos Humanos
 
 ---
 
-### [Progressão/Promoção]( )
+### [Progressão/Promoção](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao )
 Nesta seção, você pode registrar e acompanhar as solicitações de progressão ou promoção dos colaboradores. Os dados dos funcionários e os critérios de avaliação são integrados para facilitar a análise.
 
 <p style="font-style:italic; color:#555;">
