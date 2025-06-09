@@ -13,7 +13,7 @@
   * [Solicitar Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90diaria)
   * [Comprovação de Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90comprovacao%E2%80%90de%E2%80%90diaria)
   * [Solicitar Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90passagem)
-  * [Consultar Ordem de Fornecimento](Aquisicoes/Ordem_de_Fornecimento)
+  * [Consultar Ordem de Fornecimento](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90consultar%E2%80%90ordem%E2%80%90de%E2%80%90fornecimento)
   * [Requisição de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90requisicao%E2%80%90de%E2%80%90pessoal)
   * [Recebimento de Transferência de Material Permanente](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90recebimento%E2%80%90de%E2%80%90transferencia%E2%80%90de%E2%80%90material%E2%80%90permanente)
 
