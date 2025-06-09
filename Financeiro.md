@@ -38,7 +38,7 @@ Visualize um demonstrativo detalhado dos recursos disponíveis e utilizados em c
 
 ---
 
-### [Demonstrativo do Comprometido]( )
+### [Demonstrativo do Comprometido](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90do%E2%80%90comprometido )
 Acompanhe os valores comprometidos para os projetos, facilitando o controle dos desembolsos e a previsão de custos.
 
 ---
