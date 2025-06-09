@@ -47,7 +47,7 @@ Gerencie o processo de desligamento dos colaboradores, registrando as informaç�
 
 ---
 
-### [Consultar Solicitações de RH]( )
+### [Consultar Solicitações de RH]( https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90consultar%E2%80%90solicitacoes%E2%80%90rh)
 Visualize e filtre as solicitações relacionadas a Recursos Humanos, facilitando o monitoramento dos processos e a resolução de demandas.
 
 <p style="font-style:italic; color:#555;">
