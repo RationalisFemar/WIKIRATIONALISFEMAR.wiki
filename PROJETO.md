@@ -1,5 +1,10 @@
 # Cadastro
 
+
+Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis, permitindo o gerenciamento dos projetos – desde informações detalhadas até resumos e cronogramas de desembolso.
+
+
+
 <div style="text-align:center; margin:25px 0;">
   <!-- Imagem ilustrativa da página completa -->
   <img src="[LINK_DA_IMAGEM]" alt="Página Cadastro Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
@@ -7,7 +12,7 @@
   <span style="color:#555; font-style:italic; font-size:15px;">Imagem ilustrativa da tela completa do grupo Cadastro</span>
 </div>
 
-Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis, permitindo o gerenciamento dos projetos – desde informações detalhadas até resumos e cronogramas de desembolso.
+
 
 <div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
   <h2 style="text-align:center; margin-bottom:10px;">Sobre o grupo CADASTRO</h2>
