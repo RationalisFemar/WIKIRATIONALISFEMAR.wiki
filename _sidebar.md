@@ -26,7 +26,7 @@
   * [Consulta Gerencial](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90gerencial)
 
 * [RECURSOS HUMANOS](RH)
-  * [Progressão/Promoção](RH/Progressao_Promocao)
+  * [Progressão/Promoção](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao)
   * [Desligamento de Pessoal](RH/Desligamento)
   * [Consultar Solicitações RH](RH/Consultar_Solicitacoes)
   * [Relatório de Funcionários por Projeto](RH/Relatorio_Funcionarios)
