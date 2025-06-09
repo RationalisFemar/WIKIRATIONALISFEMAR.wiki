@@ -53,7 +53,7 @@ Acompanhe o processo de prestação de contas dos projetos, visualizando documen
 
 ---
 
-### [Consulta Gerencial]( )
+### [Consulta Gerencial]( https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90gerencial)
 Obtenha uma visão gerencial completa dos indicadores financeiros dos projetos, permitindo uma análise integrada e estratégica dos dados.
 
 ---
