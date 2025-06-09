@@ -27,7 +27,7 @@
 
 * [RECURSOS HUMANOS](RH)
   * [Progressão/Promoção](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao)
-  * [Desligamento de Pessoal](RH/Desligamento)
+  * [Desligamento de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90desligamento%E2%80%90de%E2%80%90pessoal)
   * [Consultar Solicitações RH](RH/Consultar_Solicitacoes)
   * [Relatório de Funcionários por Projeto](RH/Relatorio_Funcionarios)
 
