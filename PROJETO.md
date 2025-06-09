@@ -1,8 +1,18 @@
-
-
 # Cadastro
 
-    O  grupo CADASTRO integra informações essenciais dos projetos, como dados contratuais, informações do coordenador, equipe executora e indicadores financeiros. Além disso, possibilita a visualização de resumos consolidados e o acompanhamento dos cronogramas de desembolso, fornecendo uma visão completa e atualizada do andamento dos projetos.
+<div style="text-align:center; margin:25px 0;">
+  <!-- Imagem ilustrativa da página completa -->
+  <img src="[LINK_DA_IMAGEM]" alt="Página Cadastro Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+  <br>
+  <span style="color:#555; font-style:italic; font-size:15px;">Imagem ilustrativa da tela completa do grupo Cadastro</span>
+</div>
+
+Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis, permitindo o gerenciamento dos projetos – desde informações detalhadas até resumos e cronogramas de desembolso.
+
+<div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
+  <h2 style="text-align:center; margin-bottom:10px;">Sobre o grupo CADASTRO</h2>
+  <p style="font-size:16px; text-align:justify;">
+    O grupo CADASTRO integra informações essenciais dos projetos, como dados contratuais, informações do coordenador, equipe executora e indicadores financeiros. Além disso, possibilita a visualização de resumos consolidados e o acompanhamento dos cronogramas de desembolso, fornecendo uma visão completa e atualizada do andamento dos projetos.
   </p>
   <ul style="font-size:16px; margin-left:20px;">
     <li><strong>Detalhar Projeto:</strong> Informações completas e detalhadas de cada projeto.</li>
@@ -33,6 +43,7 @@
     3.2 Resumo do Projeto
   </a>
 </h3>
+<p style="font-size:16px;">
   Aqui você encontra um resumo consolidado dos principais indicadores e dados de cada projeto, facilitando uma visão geral rápida e objetiva.
 </p>
 
