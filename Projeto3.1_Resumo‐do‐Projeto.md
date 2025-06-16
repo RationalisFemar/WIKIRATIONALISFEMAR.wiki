@@ -10,9 +10,7 @@ A tela **Resumo do Projeto** do sistema Rationalis exibe os principais indicador
 
 ---
 
-## Blocos Informativos
-
-A tela está organizada em quatro grandes blocos de informação:
+## Blocos Informativos:
 
 ### 1. **SALDO**
 
