@@ -1,17 +1,13 @@
-# RH
+## Visão Geral
 
-Esta seção abrange todas as funcionalidades relacionadas ao **Recursos Humanos** do Rationalis, permitindo o gerenciamento de processos internos, desde progressões e desligamentos até consultas e relatórios dos colaboradores.
-
-O módulo de Recursos Humanos foi desenvolvido para facilitar a administração dos processos internos, integrando informações dos colaboradores e promovendo uma gestão eficiente. Nele, você pode registrar solicitações de progressão ou promoção, gerenciar desligamentos, consultar demandas de RH e gerar relatórios dos funcionários alocados em cada projeto.
+O grupo **Recursos Humanos** do sistema **Rationalis** foi desenvolvido para facilitar a administração dos processos internos, integrando informações dos colaboradores e promovendo uma gestão eficiente. Nele, você pode registrar solicitações de progressão ou promoção, gerenciar desligamentos, consultar demandas de RH e gerar relatórios dos funcionários alocados em cada projeto.
 
 ---
 
-<div style="text-align:center; margin:25px 0;">
-  <!-- Imagem ilustrativa da página completa do módulo RH -->
-  <img src="[LINK_DA_IMAGEM]" alt="Página Completa - RH" style="max-width:100%; height:auto; border-radius:8px;">
-  <br>
-  <span style="color:#555; font-style:italic; font-size:15px;">Imagem ilustrativa da tela principal do módulo RH</span>
+<div style="text-align:center; margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/6-Recursos%20Humanos/MENU%20RH.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
+
 
 ---
 
