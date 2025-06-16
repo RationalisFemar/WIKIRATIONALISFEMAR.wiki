@@ -40,36 +40,36 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 ### 🗂️ CADASTRO
 - [**Detalhar Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto): Visualização dos projetos vinculados ao coordenador.
 - [**Resumo do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Resumo%E2%80%90do%E2%80%90Projeto): Cadastro e manutenção da equipe envolvida nos projetos.
-- [**Cronograma Desembolso**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Unidades): Consulta às unidades organizacionais.
+- [**Cronograma Desembolso**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Cronograma%E2%80%90Desembolso): Consulta às unidades organizacionais.
 
 ### 📦 AQUISIÇÃO
 - [**Consultar Solicitações**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes): Consultar, detalhar ou registrar novas solicitações.
-- [**Serviço de Autônomo**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.2%E2%80%90Servico_Autonomo): Registro de contratação de prestadores de serviço.
-- [**Solicitar Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.3%E2%80%90Solicitacao_de_Bolsista): Inclusão e consulta de bolsistas vinculados ao projeto.
-- [**Solicitação de Bens/Serviços**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.4%E2%80%90Solicitacao_de_Bens_Servicos): Solicitação de compra de materiais ou contratação de serviços.
+- [**Serviço de Autônomo**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90servico%E2%80%90de%E2%80%90autonomo): Registro de contratação de prestadores de serviço.
+- [**Solicitar Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao-solicitar-bolsista): Inclusão e consulta de bolsistas vinculados ao projeto.
+- [**Solicitação de Bens/Serviços**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90bens%E2%80%90servicos): Solicitação de compra de materiais ou contratação de serviços.
 - [**Solicitar Diária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.5%E2%80%90Solicitar_Diaria): Requisição de apoio logístico para deslocamento.
-- [**Comprovação de Diária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.6%E2%80%90Comprovacao_de_Diaria): Envio de documentos comprobatórios.
-- [**Solicitar Passagem**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
-- [**Consultar Ordem de Fornecimento**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
-- [**Requisição de Pessoal**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
-- [**Recebimento de transferência de material permanente**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/4.8%E2%80%90Ordem_de_Fornecimento): Acompanhamento das ordens emitidas.
+- [**Comprovação de Diária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90diaria): Envio de documentos comprobatórios.
+- [**Solicitar Passagem**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90passagem): Acompanhamento das ordens emitidas.
+- [**Consultar Ordem de Fornecimento**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90consultar%E2%80%90ordem%E2%80%90de%E2%80%90fornecimento): Acompanhamento das ordens emitidas.
+- [**Requisição de Pessoal**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90requisicao%E2%80%90de%E2%80%90pessoal): Acompanhamento das ordens emitidas.
+- [**Recebimento de transferência de material permanente**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90recebimento%E2%80%90de%E2%80%90transferencia%E2%80%90de%E2%80%90material%E2%80%90permanente): Acompanhamento das ordens emitidas.
 
 ### 💰 FINANCEIRO
-- [**Consulta de Pagamentos do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.1%E2%80%90Consulta_Pagamentos): Consultar valores pagos e pendentes.
-- [**Demonstrativos de Recursos do projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.2%E2%80%90Demonstrativo_Recursos): Acompanhamento da movimentação financeira.
-- [**Demostrativo do Comprometido**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.4%E2%80%90Ordem_Pagamento_Bolsista): Verificar ordens emitidas para bolsistas.
-- [**Consulta de Ordem de Pagamento de Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.4%E2%80%90Ordem_Pagamento_Bolsista): Verificar ordens emitidas para bolsistas.
-- [**Prestação de Contas**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.5%E2%80%90Prestacao_de_Contas): Submissão de relatórios e documentos contábeis.
-- [**Consulta Gerencial e Bancária**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/5.6%E2%80%90Consulta_Gerencial): Visão analítica dos dados financeiros.
+- [**Consulta de Pagamentos do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto): Consultar valores pagos e pendentes.
+- [**Demonstrativos de Recursos do projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90de%E2%80%90recursos%E2%80%90do%E2%80%90projeto): Acompanhamento da movimentação financeira.
+- [**Demostrativo do Comprometido**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90do%E2%80%90comprometido): Verificar ordens emitidas para bolsistas.
+- [**Consulta de Ordem de Pagamento de Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90ordem%E2%80%90de%E2%80%90pagamento%E2%80%90de%E2%80%90bolsista): Verificar ordens emitidas para bolsistas.
+- [**Prestação de Contas**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90prestacao%E2%80%90de%E2%80%90contas): Submissão de relatórios e documentos contábeis.
+- [**Consulta Gerencial**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90gerencial): Visão analítica dos dados financeiros.
 
 ### 👥 RECURSOS HUMANOS (RH)
-- [**Progressão/Promoção**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.1%E2%80%90Progressao_Promocao): Solicitar evolução funcional.
-- [**Desligamento de Pessoal**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.2%E2%80%90Desligamento): Envio de solicitação de desligamento de membros da equipe.
-- [**Consultar solicitações RH**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
-- [**Relatório de Funcionários por projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.4%E2%80%90Relatorio_Funcionarios): Acesso a informações de pessoal por projeto.
+- [**Progressão/Promoção**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao): Solicitar evolução funcional.
+- [**Desligamento de Pessoal**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90desligamento%E2%80%90de%E2%80%90pessoal): Envio de solicitação de desligamento de membros da equipe.
+- [**Consultar solicitações RH**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90consultar%E2%80%90solicitacoes%E2%80%90rh): Acesso a informações de pessoal por projeto.
+- [**Relatório de Funcionários por projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90relatorio%E2%80%90de%E2%80%90funcionarios%E2%80%90por%E2%80%90projeto): Acesso a informações de pessoal por projeto.
 
 ### ✅ SOLICITAÇÃO
-- [**Aprovar Solicitação**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/6.1%E2%80%90Progressao_Promocao): Solicitar evolução funcional.
+- [**Aprovar Solicitação**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/solicitacao%E2%80%90aprovar%E2%80%90solicitacao): Solicitar evolução funcional.
 
 ---
 
