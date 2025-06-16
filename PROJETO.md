@@ -1,11 +1,16 @@
+
+
+# Visão geral
+
+Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis, permitindo o gerenciamento dos projetos – desde informações detalhadas até resumos e cronogramas de desembolso.
+
+
+
 <div style="text-align:center; margin-top:20px;">
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/MENU%20CADASTRO.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
-# Cadastro
 
-
-Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis, permitindo o gerenciamento dos projetos – desde informações detalhadas até resumos e cronogramas de desembolso.
 
 <div style="background-color:#f7f7f7; padding:20px; border-radius:10px; margin:20px 0;">
   <h2 style="text-align:center; margin-bottom:10px;">Sobre o grupo CADASTRO</h2>
