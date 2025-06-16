@@ -11,6 +11,8 @@ O módulo centraliza operações essenciais, oferecendo controle, transparência
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/MENU%20AQUISI%C3%87%C3%83O.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
+---
+
 ## Operações Disponíveis
 
 ### [Consultar Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
