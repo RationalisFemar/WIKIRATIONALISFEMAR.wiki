@@ -38,7 +38,7 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 Após realizar o login, você terá acesso ao menu principal com os seguintes grupos de funcionalidades:
 
 ### 🗂️ CADASTRO
-- [**Detalhar Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/3%E2%80%90Projeto): Visualização dos projetos vinculados ao coordenador.
+- [**Detalhar Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto): Visualização dos projetos vinculados ao coordenador.
 - [**Resumo do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Equipe_Executora): Cadastro e manutenção da equipe envolvida nos projetos.
 - [**Cronograma Desembolso**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Unidades): Consulta às unidades organizacionais.
 
