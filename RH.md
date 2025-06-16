@@ -2,7 +2,6 @@
 
 O grupo **Recursos Humanos** do sistema **Rationalis** foi desenvolvido para facilitar a administração dos processos internos, integrando informações dos colaboradores e promovendo uma gestão eficiente. Nele, você pode registrar solicitações de progressão ou promoção, gerenciar desligamentos, consultar demandas de RH e gerar relatórios dos funcionários alocados em cada projeto.
 
----
 
 <div style="text-align:center; margin-top:20px;">
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/6-Recursos%20Humanos/MENU%20RH.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
