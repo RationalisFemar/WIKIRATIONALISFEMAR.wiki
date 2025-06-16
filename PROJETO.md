@@ -1,5 +1,5 @@
 <div style="text-align:center; margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/RATIONALIS/logo%20manual.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/MENU%20CADASTRO.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 # Cadastro
