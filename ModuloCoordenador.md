@@ -39,7 +39,7 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 
 ### 🗂️ CADASTRO
 - [**Detalhar Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto): Visualização dos projetos vinculados ao coordenador.
-- [**Resumo do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Equipe_Executora): Cadastro e manutenção da equipe envolvida nos projetos.
+- [**Resumo do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Resumo%E2%80%90do%E2%80%90Projeto): Cadastro e manutenção da equipe envolvida nos projetos.
 - [**Cronograma Desembolso**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Cadastro/Unidades): Consulta às unidades organizacionais.
 
 ### 📦 AQUISIÇÃO
