@@ -10,13 +10,8 @@ Permite visualizar, gerenciar e consultar todas as informações estratégicas d
 
 ## Visão Geral da Tela
 
-- **Finalidade:** Centralizar as principais informações administrativas, financeiras, contratuais e operacionais do projeto.
-- **Acesso:** Disponível após selecionar um projeto no menu principal do Rationalis.
-- **Navegação:** Os dados estão organizados em abas (DADOS, COORDENADOR, CLIENTE, etc.), cada uma exibindo um grupo específico de informações.
-
-<div style="text-align:center; margin:20px 0;">
-  <!-- Imagem geral da tela principal (coloque o link correto abaixo) -->
-  ![Tela principal do Detalhar Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/Editadas/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png)
+<div style="text-align:center; margin-top:20px;">
+  <img src="[https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/MENU%20CADASTRO.png" alt="Banner Rationalis](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/Editadas/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png)" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 ---
