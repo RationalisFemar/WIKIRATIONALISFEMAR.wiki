@@ -1,17 +1,13 @@
+<div style="text-align:center; margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/5-Financeiro/MENU%20FINANCEIRO.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+</div>
+
+
 ## Visão Geral
 
 O módulo **Financeiro** do Rationalis reúne todas as funcionalidades necessárias para o controle, acompanhamento e análise dos fluxos financeiros dos projetos. Permite consultar pagamentos, visualizar demonstrativos de recursos, monitorar compromissos financeiros e acompanhar as movimentações bancárias com precisão.
 
 O objetivo do módulo é consolidar informações essenciais para a gestão transparente dos projetos, promovendo controle rigoroso, previsibilidade e segurança no uso dos recursos.
-
----
-
-<div style="text-align:center; margin:25px 0;">
-  <!-- Imagem ilustrativa da página completa do módulo Financeiro -->
-  <img src="[LINK_DA_IMAGEM]" alt="Página Completa - Financeiro" style="max-width:100%; height:auto; border-radius:8px;">
-  <br>
-  <span style="color:#555; font-style:italic; font-size:15px;">Imagem ilustrativa da tela principal do módulo Financeiro</span>
-</div>
 
 ---
 
