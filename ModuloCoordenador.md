@@ -20,6 +20,10 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
   <p>As opções disponíveis na página inicial podem variar conforme as permissões associadas ao seu cargo. Se tiver dificuldades, verifique suas credenciais ou entre em contato com o suporte técnico.</p>
 </div>
 
+<div style="text-align:center; margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/FireShot%20Capture%20006%20-%20Tela%20Principal%20-%20%5B192.168.0.13%5D.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+</div>
+
 ## 3. Recuperação de Senha
 
 - Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
