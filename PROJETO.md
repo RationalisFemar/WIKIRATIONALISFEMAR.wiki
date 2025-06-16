@@ -11,16 +11,6 @@ O grupo **Cadastro** integra informações essenciais dos projetos, como dados c
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/MENU%20CADASTRO.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
-
-
-  </p>
-  <ul style="font-size:16px; margin-left:20px;">
-    <li><strong>Detalhar Projeto:</strong> Informações completas e detalhadas de cada projeto.</li>
-    <li><strong>Resumo do Projeto:</strong> Visão consolidada com os principais indicadores.</li>
-    <li><strong>Cronograma Desembolso:</strong> Consulta de datas e valores previstos para os desembolsos.</li>
-  </ul>
-</div>
-
 <div style="text-align:center; margin:30px 0;">
   <h3 style="margin-bottom:10px;">Funcionalidades do grupo CADASTRO</h3>
 </div>
