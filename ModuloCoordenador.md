@@ -6,10 +6,6 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 2. No canto direito da tela, clique em **Área do Coordenador**.
 3. Na nova tela, selecione o botão **RATIONALIS - Módulo Externo** para ser redirecionado ao sistema.
 
-<div style="text-align:center; margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/FireShot%20Capture%20006%20-%20Tela%20Principal%20-%20%5B192.168.0.13%5D.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
-</div>
-
 ## 2. Login no Rationalis
 
 - **Página de Login:**  
