@@ -5,7 +5,7 @@
 A tela **Resumo do Projeto** do sistema Rationalis exibe os principais indicadores de execução e gestão do projeto de forma consolidada. Com uma interface simples e objetiva, o usuário tem acesso rápido a informações de saldo, contrato, solicitações realizadas e cronograma financeiro do projeto, além da possibilidade de impressão dos dados.
 
 <div align="center" style="margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Resumo%20Projeto/01%20-%20Resumo%20do%20Projeto%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Resumo%20do%20projeto/FireShot%20Capture%20008%20-%20Resumo%20do%20Projeto%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 ---
