@@ -7,7 +7,7 @@ Esta seção reúne todas as funcionalidades do grupo **CADASTRO** do Rationalis
 
 <div style="text-align:center; margin:25px 0;">
   <!-- Imagem ilustrativa da página completa -->
-  <img src="[LINK_DA_IMAGEM]" alt="Página Cadastro Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="[[LINK_DA_IMAGEM](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/MENU%20CADASTRO.png)]" alt="Página Cadastro Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
   <br>
   <span style="color:#555; font-style:italic; font-size:15px;">Imagem ilustrativa da tela completa do grupo Cadastro</span>
 </div>
