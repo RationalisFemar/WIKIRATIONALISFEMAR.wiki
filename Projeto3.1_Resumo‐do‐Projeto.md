@@ -59,7 +59,7 @@ Informações sobre o faturamento e recebimento de recursos:
 A tela oferece um botão de impressão, que gera um documento PDF com as mesmas informações apresentadas na tela. Essa funcionalidade é ideal para prestação de contas e acompanhamento gerencial.
 
 <div align="center" style="margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Resumo%20Projeto/RESUMO%20DO%20PROJETO%20PDF_.png" style="max-width:70%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Resumo%20do%20projeto/RESUMO%20DO%20PROJETO%20PDF%20.png" style="max-width:70%; height:auto; border-radius:8px;">
 </div>
 
 ---
