@@ -14,6 +14,7 @@ Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 
 <div style="text-align:center; margin-top:50px;">
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/2-ACESSO/LOGIN.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+
 </div>
 
 - **Credenciais:**  
