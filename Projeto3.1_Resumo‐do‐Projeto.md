@@ -62,15 +62,6 @@ A tela oferece um botão de impressão, que gera um documento PDF com as mesmas 
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Resumo%20do%20projeto/RESUMO%20DO%20PROJETO%20PDF%20.png" style="max-width:70%; height:auto; border-radius:8px;">
 </div>
 
----
-
-## Relacionamento com Outras Telas
-
-Para entender mais detalhes do projeto, o usuário pode complementar a visualização com outras páginas:
-
-- [📄 Detalhar Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto)
-- [📅 Cronograma de Desembolso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Cronograma%E2%80%90Desembolso)
-- [📦 Tela de Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
 
 ---
 
