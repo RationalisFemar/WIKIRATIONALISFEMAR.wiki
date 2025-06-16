@@ -16,7 +16,7 @@ Permite visualizar, gerenciar e consultar todas as informações estratégicas d
 
 <div style="text-align:center; margin:20px 0;">
   <!-- Imagem geral da tela principal (coloque o link correto abaixo) -->
-  ![Tela principal do Detalhar Projeto](CAMINHO/IMAGEM/DETALHAR-PROJETO-GERAL.png)
+  ![Tela principal do Detalhar Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/Editadas/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png)
 </div>
 
 ---
