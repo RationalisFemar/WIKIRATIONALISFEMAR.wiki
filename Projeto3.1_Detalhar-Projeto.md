@@ -11,7 +11,7 @@ Permite visualizar, gerenciar e consultar todas as informações estratégicas d
 ## Visão Geral da Tela
 
 <div style="text-align:center; margin-top:20px;">
-  <img src="[https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/Editadas/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png]" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/Editadas/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 ---
