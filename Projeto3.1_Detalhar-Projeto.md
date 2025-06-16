@@ -1,6 +1,8 @@
 # Detalhar Projeto
 
-**Funcionalidade Central:**  
+
+
+# **Funcionalidade Central:**  
 Permite visualizar, gerenciar e consultar todas as informações estratégicas de um projeto cadastrado no sistema Rationalis. Essa tela é composta por múltiplas abas/tabs, cada uma focada em uma dimensão do projeto.
 
 ---
