@@ -1,17 +1,12 @@
+<div style="text-align:center; margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/MENU%20AQUISI%C3%87%C3%83O.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
+</div>
+
 ## Visão Geral
 
 O grupo **Aquisição** do sistema **Rationalis** possui funcionalidades que permitem gerenciar solicitações de bens, serviços, pessoal e recursos necessários para a execução dos projetos apoiados pela FEMAR.
 
 O módulo centraliza operações essenciais, oferecendo controle, transparência e rastreabilidade em todas as etapas do processo.
-
----
-
-<div style="text-align:center; margin:25px 0;">
-  <!-- Imagem ilustrativa da página completa do grupo Aquisição -->
-  <img src="[LINK_DA_IMAGEM]" alt="Página Completa - Aquisição" style="max-width:100%; height:auto; border-radius:8px;">
-  <br>
-  <span style="color:#555; font-style:italic; font-size:15px;">Imagem ilustrativa da tela principal do grupo Aquisição</span>
-</div>
 
 ---
 
