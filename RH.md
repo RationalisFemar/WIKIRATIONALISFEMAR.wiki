@@ -20,6 +20,10 @@ O grupo **Recursos Humanos** do sistema **Rationalis** foi desenvolvido para fac
 - Gerencie o processo de desligamento dos colaboradores.
 - Formalize e acompanhe cada etapa do procedimento.
 
+### [Requisição de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90desligamento%E2%80%90de%E2%80%90pessoal)
+- Gerencie o processo de desligamento dos colaboradores.
+- Formalize e acompanhe cada etapa do procedimento.
+
 ### [Consultar Solicitações de RH](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90consultar%E2%80%90solicitacoes%E2%80%90rh)
 - Visualize e filtre as solicitações relacionadas a Recursos Humanos.
 - Monitore os processos e resolva demandas com mais agilidade.
