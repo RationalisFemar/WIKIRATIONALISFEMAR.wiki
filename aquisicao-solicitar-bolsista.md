@@ -15,18 +15,29 @@ A funcionalidade "Solicitar Bolsista" permite o cadastro, acompanhamento e envio
 - **Situação da solicitação:** Status em que se encontra o processo (Aguardando Autorização, enviado para o RH, Aguardando RH, Em atendimento e Atendido).
 - **Número da solicitação:** Status em que se encontra o pedido.
 - **Data da solicitação:** Número único associado à solicitação, usado como referência interna.
-
-## Campos disponíveis
-
+- **Situação:**
 - **Projeto:** Projeto ao qual a solicitação será vinculada
 - **Rubrica:** Rubrica contábil do projeto
+- **Fase:** 
 - **SED:** Subelemento da despesa
+
+- **Instituição:** 
+- **Data de início:**
+- **Data de fim:**
 - **Prazo:** Período de atuação do bolsista
+' **Parcelas previstas:**
 - **Valor Mensal:** Valor da bolsa mensal
-- **Fase / Código CBO / Instituição:** Detalhamento técnico da vaga
-- **Nome do Bolsista, CPF, Data de Nascimento, Sexo, Nacionalidade**
-- **Banco, Agência, Conta e Tipo de Conta**
-- **Endereço completo, email e telefone**
+- **Valor total:**
+- **Descrição das atividades:** 
+- **Código CBO:** 
+
+- **Solicitante:** 
+- **Observação:** 
+
+
+- **Dados do Bolsista:** Nome do Bolsista, CPF, PIS, Identidade, UF, Orgão expedidor, Data de expedição, Data de Nascimento, Sexo, Nacionalidade, Endereço completo, email e telefone, etc
+- **Dados bancários:**Banco, Agência, Conta e Tipo de Conta
+- ****
 
 ---
 
