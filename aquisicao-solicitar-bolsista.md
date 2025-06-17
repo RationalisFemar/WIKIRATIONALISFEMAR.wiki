@@ -5,7 +5,7 @@
 A funcionalidade "Solicitar Bolsista" permite o cadastro, acompanhamento e envio das solicitações de bolsistas vinculados a um projeto. O formulário inclui dados do bolsista, sua vinculação ao projeto, tipo de conta para pagamento, prazos e os documentos exigidos.
 
 <div style="text-align:center; margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisicao/Solicitar%20Bolsista/01%20-%20Solicita%C3%A7%C3%A3o%20de%20Bolsista.png" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/02%20-%20Consultar%20Solicita%C3%A7%C3%B5es%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 ---
