@@ -1,7 +1,7 @@
 ## 📝 Detalhar
 
 Ao clicar sobre o número de uma solicitação na tabela de resultados, será exibida a **tela de detalhamento da solicitação**, com todos os dados registrados no sistema.
-Selecione abaixo o tipo de solicitação para mais detalhes
+Selecione abaixo o tipo de solicitação para mais detalhes.
 
 ---
 
