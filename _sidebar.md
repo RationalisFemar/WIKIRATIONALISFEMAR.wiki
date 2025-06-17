@@ -8,7 +8,15 @@
 * [AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
   * [Consultar Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
        * [Detalhar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar)
-           * [teste](teste)
+           * [Detalhar Sol. Bens e Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bens-e-Servi%C3%A7os)
+           * [Detalhar Sol. Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Di%C3%A1ria)
+           * [Detalhar Sol. Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Passagem)
+           * [Detalhar Sol. Férias](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_F%C3%A9rias)
+           * [Detalhar Sol. Serviço de autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Aut%C3%B4nomo)
+           * [DetalharSol. alteração de folha](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Folha)
+           * [Detalhar Sol. de bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bolsista)
+           
+            
   * [Serviço de Autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90servico%E2%80%90de%E2%80%90autonomo)
   * [Solicitar Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao-solicitar-bolsista)
   * [Solicitar Bens/Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90bens%E2%80%90servicos)
