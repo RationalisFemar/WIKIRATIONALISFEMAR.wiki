@@ -6,11 +6,9 @@ A funcionalidade **Cronograma de Desembolso** permite consultar o histórico e a
 
 A tela também apresenta uma tabela com os registros detalhados dos desembolsos, com possibilidade de exportação dos dados em Excel e PDF.
 
-<div align="center" style="margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Cronograma%20Desembolso/Editadas/01%20-%20Consulta%20de%20Cronograma%20de%20Desembolso%20-%20%20PREENCHIDO%20%20%5B192.168.0.13%5D.png
-" style="max-width:100%; height:auto; border-radius:8px;">
+<div style="text-align:center; margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Cronograma%20Desembolso/Editadas/01%20-%20Consulta%20de%20Cronograma%20de%20Desembolso%20-%20%20PREENCHIDO%20%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
-
 
 ---
 
