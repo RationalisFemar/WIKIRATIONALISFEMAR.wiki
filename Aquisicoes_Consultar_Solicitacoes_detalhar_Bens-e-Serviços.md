@@ -32,6 +32,8 @@
 - Exibição de nome, data de envio e autor do arquivo.
 - Opções de visualização ou download em formato PDF/Excel (quando disponíveis).
 
+---
+
 ### Histórico
 
 ![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bens%20e%20Servi%C3%A7os/Editadas/03%20-%20hist%C3%B3rico.png)
