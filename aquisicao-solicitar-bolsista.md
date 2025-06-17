@@ -56,14 +56,6 @@ Permite acompanhar todas as ações realizadas na solicitação:
 
 ---
 
-## Consulta de Solicitações de Bolsistas
-
-Permite filtrar e visualizar as solicitações feitas por projeto, tipo, situação e período:
-
-#### ![Consulta de Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisicao/Solicitar%20Bolsista/04%20-%20Consultar%20Solicita%C3%A7%C3%B5es.png)
-
----
-
 ## Situações possíveis
 
 - Em emissão
