@@ -1,9 +1,9 @@
 
-### Visão geral
+## Visão geral
 
 ![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bens%20e%20Servi%C3%A7os/Editadas/02%20-%20Solicita%C3%A7%C3%A3o%20de%20Bens%20e%20Servi%C3%A7os%20-%20%5B192.168.0.13%5D.png)
 
-### Dados da Solicitação
+### Dados exibidos da Solicitação de bens e serviços:
 
 - **Situação da solicitação:** Status em que se encontra o processo (Aguardando Autorização, enviado para Aquisições, Em Cotação, OF Emitida e Pago).
 - **Situação do Pedido RATIONALIS:** Status em que se encontra o pedido.
