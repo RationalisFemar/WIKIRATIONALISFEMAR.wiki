@@ -9,11 +9,11 @@
   * [Consultar Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
        * [Detalhar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar)
            * [Detalhar Sol. Bens e Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bens-e-Servi%C3%A7os)
-           * [Detalhar Sol. Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Di%C3%A1ria)
-           * [Detalhar Sol. Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Passagem)
-           * [Detalhar Sol. Férias](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_F%C3%A9rias)
-           * [Detalhar Sol. Serviço de autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Aut%C3%B4nomo)
-           * [DetalharSol. alteração de folha](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Folha)
+           * [Detalhar sol. Diária](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Di%C3%A1ria)
+           * [Detalhar sol. Passagem](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Passagem)
+           * [Detalhar sol. Férias](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_F%C3%A9rias)
+           * [Detalhar sol. Serviço de autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Aut%C3%B4nomo)
+           * [Detalhar sol. alteração de folha](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Folha)
            * [Detalhar Sol. de bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bolsista)
            
             
