@@ -10,6 +10,12 @@ A funcionalidade "Solicitar Bolsista" permite o cadastro, acompanhamento e envio
 
 ---
 
+### Dados exibidos da Solicitação de bolsista:
+
+- **Situação da solicitação:** Status em que se encontra o processo (Aguardando Autorização, enviado para o RH, Aguardando RH, Em atendimento e Atendido).
+- **Número da solicitação:** Status em que se encontra o pedido.
+- **Data da solicitação:** Número único associado à solicitação, usado como referência interna.
+
 ## Campos disponíveis
 
 - **Projeto:** Projeto ao qual a solicitação será vinculada
