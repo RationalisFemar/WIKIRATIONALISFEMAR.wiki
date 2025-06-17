@@ -22,6 +22,12 @@ Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visua
 - Prazo, situação, solicitante e tipo (Bens e serviços, Férias, Passagem, Diária, Serviço de autônomo e Alteração de folha)
 - Item/pessoa
 
+
+
+<div align="center" style="margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/FireShot%20Capture%20066%20-%20Consultar%20Solicita%C3%A7%C3%B5es%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
+</div>
+
 Após clicar no número da solicitação será possível visualizar mais detalhes. Consulte o link "Detalhar solicitações" no final desta página para saber mais.
 
 ## ➕ Alterar as solicitações
