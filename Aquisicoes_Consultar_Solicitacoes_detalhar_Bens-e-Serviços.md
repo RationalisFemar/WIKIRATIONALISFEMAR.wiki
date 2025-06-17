@@ -34,12 +34,15 @@
 
 ### Histórico
 
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bens%20e%20Servi%C3%A7os/Editadas/03%20-%20hist%C3%B3rico.png)
+
 - Registro completo das movimentações da solicitação.
 - Cada linha indica:
   - **Data da última movimentação**
   - **Situação alcançada:** Em emissão, aguardando autorização, pedido gerado e atendido 
   - **Responsável pela ação:** Usuário solicitante 
   - **Observação incluída (quando houver)**
+
 
 
 ---
