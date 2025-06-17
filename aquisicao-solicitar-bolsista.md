@@ -42,7 +42,7 @@ Listagem dos registros gerados para pagamento:
 - **Parcela, Nome, CPF, Competência, Valor**
 - **Autorizado, Motivo, Registro do Pagamento, Data de Vencimento**
 
-#### ![Ordem de Pagamento de Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisicao/Solicitar%20Bolsista/02%20-%20ABA%20Ordem%20de%20pagamento%20de%20bolsista.png)
+#### ![Ordem de Pagamento de Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/01%20-%20ABA%20Ordem%20de%20pagamento%20de%20bolsista.png)
 
 ---
 
