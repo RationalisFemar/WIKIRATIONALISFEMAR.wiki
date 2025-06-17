@@ -82,19 +82,6 @@ Permite acompanhar todas as ações realizadas na solicitação:
 
 ---
 
-## Situações possíveis
-
-- Em emissão
-- Aguardando autorização
-- Aguardando RH
-- Em Atendimento
-- Atendido
-- Cancelado
-
-#### ![Situações possíveis](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisicao/Solicitar%20Bolsista/05%20-%20Situa%C3%A7%C3%A3o.png)
-
----
-
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: 17/06/2025</em>
 </div>
