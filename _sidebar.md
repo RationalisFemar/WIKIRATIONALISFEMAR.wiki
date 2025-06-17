@@ -4,7 +4,6 @@
   * [Detalhar Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto)
   * [Resumo Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Resumo%E2%80%90do%E2%80%90Projeto)
   * [Cronograma Desembolso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Cronograma%E2%80%90Desembolso)
-
 * [AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
   * [Consultar Solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
        * [Detalhar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar)
@@ -15,8 +14,6 @@
            * [Detalhar sol. Serviço de autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Aut%C3%B4nomo)
            * [Detalhar sol. alteração de folha](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Folha)
            * [Detalhar Sol. de bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bolsista)
-           
-            
   * [Serviço de Autônomo](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90servico%E2%80%90de%E2%80%90autonomo)
   * [Solicitar Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao-solicitar-bolsista)
   * [Solicitar Bens/Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90solicitar%E2%80%90bens%E2%80%90servicos)
