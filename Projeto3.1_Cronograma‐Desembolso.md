@@ -6,9 +6,11 @@ A funcionalidade **Cronograma de Desembolso** permite consultar o histórico e a
 
 A tela também apresenta uma tabela com os registros detalhados dos desembolsos, com possibilidade de exportação dos dados em Excel e PDF.
 
-<div style="text-align:center; margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Cronograma%20Desembolso/Editadas/01%20-%20Consulta%20de%20Cronograma%20de%20Desembolso%20-%20%20PREENCHIDO%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
+<div align="center" style="margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Cronograma%20Desembolso/Editadas/01%20-%20Consulta%20de%20Cronograma%20de%20Desembolso%20-%20%20PREENCHIDO%20%20%5B192.168.0.13%5D.png
+" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
+
 
 ---
 
@@ -41,12 +43,8 @@ Esses indicadores refletem a situação financeira do projeto com base nos crit�
 
 Após clicar em **CONSULTAR**, uma tabela exibe os resultados por linha:
 
-| Data Prevista | Valor Previsto | Projeto             | Situação  | NFS-e | Data de Recebimento | Valor Recebido | Ação             |
-|---------------|----------------|----------------------|-----------|-------|----------------------|-----------------|------------------|
-| 03/02/2025    | R$ 00.000.000,00| PROJETO TESTE FEMAR  | Faturado  | -     | 03/02/2025           | R$ 00.000.000,00| VER RECEBIMENTOS |
-
 <div style="text-align:center; margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Cronograma%20Desembolso/Editadas/02%20-%20Consulta%20de%20Cronograma%20de%20Desembolso%20-%20%20PREENCHIDO+VER%20RECEBIMENTOS%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Cronograma%20Desembolso/Editadas/03%20-%20Consulta%20de%20Cronograma%20de%20Desembolso%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 ---
@@ -55,9 +53,9 @@ Após clicar em **CONSULTAR**, uma tabela exibe os resultados por linha:
 
 Ao clicar em **VER RECEBIMENTOS**, uma nova seção se expande abaixo da tabela principal, apresentando os seguintes dados:
 
-| Número Compensação | Data da Compensação | Valor Recebido | Abatimento |
-|--------------------|---------------------|----------------|------------|
-| 0.000.000.000      | 03/02/2025          | R$ 00.000.000,00| R$ 0,00     |
+<div style="text-align:center; margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Cronograma%20Desembolso/Editadas/02%20-%20Consulta%20de%20Cronograma%20de%20Desembolso%20-%20%20PREENCHIDO%2BVER%20RECEBIMENTOS%20%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
+</div>
 
 Essa funcionalidade permite rastrear exatamente quais recebimentos estão vinculados a uma data prevista e comprovar os valores efetivamente recebidos ou abatidos.
 
