@@ -4,36 +4,52 @@
 
 # Bem-vindo à Wiki do Rationalis
 
-Esta é a documentação oficial do **Rationalis**, o sistema ERP desenvolvido pela FEMAR para integrar e facilitar a gestão dos processos institucionais, abrangendo áreas como Projetos, Aquisições, Financeiro, RH e muito mais.
+Esta é a documentação oficial do **Rationalis**, o sistema ERP desenvolvido pela **FEMAR** para integrar e facilitar a gestão dos processos institucionais. Aqui você encontrará instruções detalhadas para utilização de cada módulo, exemplos práticos e capturas de tela que ajudam a entender o sistema em ação.
 
 ---
 
-## Navegue e Explore
+## ▶️ Como Navegar na Wiki
 
-Utilize o menu lateral (_Sidebar_) para acessar as principais seções:
-- **Manual Rationalis:** Visão geral do sistema e seus objetivos.
-- **Acesso:** Instruções para login e utilização do portal.
-- **Cadastro:** Informações detalhadas sobre a gestão de projetos.
-- **Aquisição:** Procedimentos para solicitações de bens, serviços, diárias, passagens e contratações.
-- **Financeiro:** Controle de pagamentos, demonstrativos e recursos.
-- **RH:** Processos relacionados a progressão, desligamento e relatórios de funcionários.
-- **Solicitação:** Aprovação de solicitação.
+Use o menu lateral (_Sidebar_) para acessar os tópicos principais. A wiki está dividida em módulos conforme as funcionalidades do sistema:
+
+- 🔹 **[Manual Rationalis](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)**  
+  Introdução ao sistema, objetivos, escopo e visão geral.
+
+- 🔹 **[Acesso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Acesso)**  
+  Saiba como fazer login no sistema, redefinir senha e acessar o módulo correto.
+
+- 🔹 **[Cadastro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/ModuloCoordenador)**  
+  Gestão completa de projetos: Detalhamento, Cronograma de Desembolso, Equipe e Instrumentos Jurídicos.
+
+- 🔹 **[Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)**  
+  Solicitação de bens, serviços, diárias, passagens, bolsistas e autônomos.
+
+- 🔹 **[Financeiro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto)**  
+  Consultas de pagamentos, prestação de contas, demonstrativos de recursos e gestão financeira.
+
+- 🔹 **[RH - Recursos Humanos](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao)**  
+  Promoções, desligamentos, relatórios por projeto e outras solicitações relacionadas ao quadro de pessoal.
+
+- 🔹 **[Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/solicitacao%E2%80%90aprovar%E2%80%90solicitacao)**  
+  Aprovação de solicitações de qualquer natureza.
+
 ---
 
-## Objetivos da Wiki
+## 🎯 Objetivos da Wiki
 
-- **Centralizar Informações:** Fornecer um ponto único de consulta para todas as funcionalidades do Rationalis.
-- **Facilitar o Uso:** Orientar os usuários com guias, tutoriais e FAQs para utilização eficaz do sistema.
-- **Apoiar Decisões:** Disponibilizar informações atualizadas que auxiliem na tomada de decisões em tempo real.
-
-### Feedback e Sugestões
-
-Sua opinião é fundamental para aprimorarmos continuamente o Rationalis. Envie suas sugestões e feedback para nossa equipe de suporte e ajude-nos a tornar o sistema ainda melhor.
+- **📚 Centralizar Informações:** Um único lugar para encontrar todas as orientações do sistema.
+- **🔍 Facilitar o Uso:** Tutoriais ilustrados, fluxogramas e exemplos reais para guiar cada ação.
+- **📊 Apoiar Decisões:** Dados atualizados e acessíveis para uso estratégico e operacional.
 
 ---
 
+## 💬 Feedback e Sugestões
+
+Sua contribuição é essencial!  
+Se notar alguma informação desatualizada ou tiver ideias para melhorar o material, envie seu feedback para a equipe de suporte ou pelo canal institucional.
+
+---
 
 <div style="text-align:center; margin-top:30px;">
-  <em>Última atualização: DD/MM/AAAA</em>
+  <em>Última atualização: 17/06/2025</em>
 </div>
-
