@@ -52,7 +52,7 @@ Permite acompanhar todas as ações realizadas na solicitação:
 
 - **Data, Situação, Usuário e Observações**
 
-#### ![Histórico da Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisicao/Solicitar%20Bolsista/03%20-%20hist%C3%B3rico.png)
+#### ![Histórico da Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/04%20-%20hist%C3%B3rico.png)
 
 ---
 
