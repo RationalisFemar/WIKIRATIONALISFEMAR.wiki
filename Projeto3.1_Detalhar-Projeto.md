@@ -159,19 +159,9 @@ Endereços cadastrados para entrega de materiais:
 
 ### 15. Aba **ATIVIDADES**
 
-- **Título, Atividades, Setor, Moeda:** Informações operacionais
-- **Cód. Centro de Custo, Código da Folha, Município, Objeto:** Dados administrativos e descrição do objetivo do projeto
-- **Regras de diárias, Observação, Observação da Situação:** Controle operacional
+- **trabalhos futuros**
 
 #### ![Aba Atividades](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/05%20-%20Dados%20do%20Projeto%20-%20Atividades%20%5B192.168.0.13%5D.png)
-
----
-## Navegação Avançada
-
-Caso deseje ver detalhes ou explicações aprofundadas de cada aba, acesse os links individuais (exemplo):
-
-- [Detalhes sobre a aba Rubricas](URL-PAGINA-RUBRICAS)
-- [Detalhes sobre a aba Anexos](URL-PAGINA-ANEXOS)
 
 ---
 
