@@ -29,17 +29,7 @@ Exibe as informações básicas do projeto:
 
 ---
 
-### 2. Aba **ATIVIDADES**
-
-- **Título, Atividades, Setor, Moeda:** Informações operacionais
-- **Cód. Centro de Custo, Código da Folha, Município, Objeto:** Dados administrativos e descrição do objetivo do projeto
-- **Regras de diárias, Observação, Observação da Situação:** Controle operacional
-
-#### ![Aba Atividades](CAMINHO/IMAGEM/ATIVIDADES.png)
-
----
-
-### 3. Aba **COORDENADOR**
+### 2. Aba **COORDENADOR**
 
 Relação dos coordenadores principais:
 
@@ -49,7 +39,7 @@ Relação dos coordenadores principais:
 
 ---
 
-### 4. Aba **COORDENADOR FEMAR**
+### 3. Aba **COORDENADOR FEMAR**
 
 Lista dos responsáveis internos pela FEMAR:
 
@@ -59,7 +49,7 @@ Lista dos responsáveis internos pela FEMAR:
 
 ---
 
-### 5. Aba **CLIENTE**
+### 4. Aba **CLIENTE**
 
 Informações do cliente do projeto:
 
@@ -69,7 +59,7 @@ Informações do cliente do projeto:
 
 ---
 
-### 6. Aba **INSTRUMENTO JURÍDICO**
+### 5. Aba **INSTRUMENTO JURÍDICO**
 
 Detalhes dos contratos, termos, aditivos e vigências:
 
@@ -79,7 +69,7 @@ Detalhes dos contratos, termos, aditivos e vigências:
 
 ---
 
-### 7. Aba **RUBRICAS**
+### 6. Aba **RUBRICAS**
 
 Controle das rubricas associadas:
 
@@ -89,7 +79,7 @@ Controle das rubricas associadas:
 
 ---
 
-### 8. Aba **AGENTE FINANCIADOR**
+### 7. Aba **AGENTE FINANCIADOR**
 
 Dados do financiador do projeto:
 
@@ -99,7 +89,7 @@ Dados do financiador do projeto:
 
 ---
 
-### 9. Aba **DOAS** (Descontos Obrigatórios)
+### 8. Aba **DOAS** (Descontos Obrigatórios)
 
 - **Tipo de DOA, Valor Negociado, Tipo de Aplicação, Cálculo, Destino**
 
@@ -107,7 +97,7 @@ Dados do financiador do projeto:
 
 ---
 
-### 10. Aba **CONTA**
+### 9. Aba **CONTA**
 
 Relação das contas bancárias vinculadas:
 
@@ -117,7 +107,7 @@ Relação das contas bancárias vinculadas:
 
 ---
 
-### 11. Aba **ANEXOS**
+### 10. Aba **ANEXOS**
 
 Documentos vinculados ao projeto:
 
@@ -127,7 +117,7 @@ Documentos vinculados ao projeto:
 
 ---
 
-### 12. Aba **REMANEJAMENTOS**
+### 11. Aba **REMANEJAMENTOS**
 
 Registros de alterações de rubricas e movimentações financeiras:
 
@@ -137,7 +127,7 @@ Registros de alterações de rubricas e movimentações financeiras:
 
 ---
 
-### 13. Aba **EQUIPE EXECUTORA**
+### 12. Aba **EQUIPE EXECUTORA**
 
 Lista dos integrantes do projeto:
 
@@ -147,7 +137,7 @@ Lista dos integrantes do projeto:
 
 ---
 
-### 14. Aba **RT/PC** (Relatórios Técnicos/Parciais Conclusivos)
+### 13. Aba **RT/PC** (Relatórios Técnicos/Parciais Conclusivos)
 
 Relação dos relatórios entregues:
 
@@ -157,7 +147,7 @@ Relação dos relatórios entregues:
 
 ---
 
-### 15. Aba **LOCAIS DE ENTREGA**
+### 14. Aba **LOCAIS DE ENTREGA**
 
 Endereços cadastrados para entrega de materiais:
 
@@ -167,6 +157,15 @@ Endereços cadastrados para entrega de materiais:
 
 ---
 
+### 15. Aba **ATIVIDADES**
+
+- **Título, Atividades, Setor, Moeda:** Informações operacionais
+- **Cód. Centro de Custo, Código da Folha, Município, Objeto:** Dados administrativos e descrição do objetivo do projeto
+- **Regras de diárias, Observação, Observação da Situação:** Controle operacional
+
+#### ![Aba Atividades](CAMINHO/IMAGEM/ATIVIDADES.png)
+
+---
 ## Navegação Avançada
 
 Caso deseje ver detalhes ou explicações aprofundadas de cada aba, acesse os links individuais (exemplo):
