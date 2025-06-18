@@ -35,7 +35,7 @@ Relação dos coordenadores principais:
 
 - **CPF, Nome, Telefone, Email, Tipo Coordenador** (Coordenador responsável pelo projeto)
 
-#### ![Aba Coordenador](CAMINHO/IMAGEM/COORDENADOR.png)
+#### ![Aba Coordenador](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/07%20-%20Dados%20do%20Projeto%20-%20coord%20%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -45,7 +45,7 @@ Lista dos responsáveis internos pela FEMAR:
 
 - **CPF, Nome, Telefone, Email**
 
-#### ![Aba Coordenador FEMAR](CAMINHO/IMAGEM/COORDENADOR-FEMAR.png)
+#### ![Aba Coordenador FEMAR](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/08%20-%20Dados%20do%20Projeto%20-%20coord%20%20femar%5B192.168.0.13%5D.png)
 
 ---
 
@@ -55,7 +55,7 @@ Informações do cliente do projeto:
 
 - **CPF/CNPJ, Nome/Razão Social**
 
-#### ![Aba Cliente](CAMINHO/IMAGEM/CLIENTE.png)
+#### ![Aba Cliente](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/06%20-%20Dados%20do%20Projeto%20-%20cliente%20%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -65,7 +65,7 @@ Detalhes dos contratos, termos, aditivos e vigências:
 
 - **Número, Tipo, Valor, Valor dos Aditivos, Início/Término Vigência, Execução**
 
-#### ![Aba Instrumento Jurídico](CAMINHO/IMAGEM/INSTRUMENTO-JURIDICO.png)
+#### ![Aba Instrumento Jurídico](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/11%20-%20Dados%20do%20Projeto%20-%20instrumento%20jur%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -75,7 +75,7 @@ Controle das rubricas associadas:
 
 - **Projeto/Rubrica, Folha Pagamento, Valores (original, remanejado, empenhado, total, utilizado, disponível), Situação**
 
-#### ![Aba Rubricas](CAMINHO/IMAGEM/RUBRICAS.png)
+#### ![Aba Rubricas](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/15%20-%20Dados%20do%20Projeto%20-%20rubricas%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -85,7 +85,7 @@ Dados do financiador do projeto:
 
 - **Razão Social, CNPJ**
 
-#### ![Aba Agente Financiador](CAMINHO/IMAGEM/AGENTE-FINANCIADOR.png)
+#### ![Aba Agente Financiador](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/03%20-%20Dados%20do%20Projeto%20-%20Agente%20Financiador%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -93,7 +93,7 @@ Dados do financiador do projeto:
 
 - **Tipo de DOA, Valor Negociado, Tipo de Aplicação, Cálculo, Destino**
 
-#### ![Aba DOAS](CAMINHO/IMAGEM/DOAS.png)
+#### ![Aba DOAS](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/09%20-%20Dados%20do%20Projeto%20-%20DOAS%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -103,7 +103,7 @@ Relação das contas bancárias vinculadas:
 
 - **Banco, Agência, Conta, Natureza da Conta, Ativo**
 
-#### ![Aba Conta](CAMINHO/IMAGEM/CONTA.png)
+#### ![Aba Conta](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/14%20-%20Dados%20do%20Projeto%20-%20conta%5B192.168.0.13%5D.png)
 
 ---
 
@@ -113,7 +113,7 @@ Documentos vinculados ao projeto:
 
 - **Descrição, Data, Autor(a)**
 
-#### ![Aba Anexos](CAMINHO/IMAGEM/ANEXOS.png)
+#### ![Aba Anexos](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/04%20-%20Dados%20do%20Projeto%20-%20Anexos%20%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -123,7 +123,7 @@ Registros de alterações de rubricas e movimentações financeiras:
 
 - **Fase/Rubrica, Crédito, Débito por trimestre**
 
-#### ![Aba Remanejamentos](CAMINHO/IMAGEM/REMANEJAMENTOS.png)
+#### ![Aba Remanejamentos](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/13%20-%20Dados%20do%20Projeto%20-%20Remanejamentos%20%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -133,17 +133,17 @@ Lista dos integrantes do projeto:
 
 - **CPF, Nome, Telefone, Email**
 
-#### ![Aba Equipe Executora](CAMINHO/IMAGEM/EQUIPE-EXECUTORA.png)
+#### ![Aba Equipe Executora](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/10%20-%20Dados%20do%20Projeto%20-%20Equipe%20Executora%20%5B192.168.0.13%5D.png)
 
 ---
 
-### 13. Aba **RT/PC** (Relatórios Técnicos/Parciais Conclusivos)
+### 13. Aba **RT/PC** (Relatórios Técnicos/Prestações de contas)
 
 Relação dos relatórios entregues:
 
 - **Descrição, Data Prevista, Data Envio, Termo de Aceite, Aditivo, Instrumento Jurídico, Situação**
 
-#### ![Aba RT/PC](CAMINHO/IMAGEM/RTPC.png)
+#### ![Aba RT/PC](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/01%20-%20Dados%20do%20Projeto%20-%20%20RTPC%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -153,7 +153,7 @@ Endereços cadastrados para entrega de materiais:
 
 - **Logradouro, Número, Complemento, Bairro, Município**
 
-#### ![Aba Locais de Entrega](CAMINHO/IMAGEM/LOCAIS-ENTREGA.png)
+#### ![Aba Locais de Entrega](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/12%20-%20Dados%20do%20Projeto%20-%20Locais%20de%20Entrega%20%5B192.168.0.13%5D.png)
 
 ---
 
@@ -163,7 +163,7 @@ Endereços cadastrados para entrega de materiais:
 - **Cód. Centro de Custo, Código da Folha, Município, Objeto:** Dados administrativos e descrição do objetivo do projeto
 - **Regras de diárias, Observação, Observação da Situação:** Controle operacional
 
-#### ![Aba Atividades](CAMINHO/IMAGEM/ATIVIDADES.png)
+#### ![Aba Atividades](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/05%20-%20Dados%20do%20Projeto%20-%20Atividades%20%5B192.168.0.13%5D.png)
 
 ---
 ## Navegação Avançada
