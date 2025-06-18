@@ -25,7 +25,7 @@ Exibe as informações básicas do projeto:
 - **Total do Contrato Vigente / Total Executado:** Montantes do projeto
 - **Subprojeto / Apelido Contabilidade / Programa / Interno:** Identificadores adicionais
 
-#### ![Aba Dados](CAMINHO/IMAGEM/DADOS.png)
+#### ![Aba Dados](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png)
 
 ---
 
