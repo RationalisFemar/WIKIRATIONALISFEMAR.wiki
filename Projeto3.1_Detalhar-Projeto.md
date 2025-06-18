@@ -89,7 +89,7 @@ Dados do financiador do projeto:
 
 ---
 
-### 8. Aba **DOAS** (Descontos Obrigatórios)
+### 8. Aba **DOAS**
 
 - **Tipo de DOA, Valor Negociado, Tipo de Aplicação, Cálculo, Destino**
 
