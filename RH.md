@@ -1,3 +1,5 @@
+# GRUPO RH
+
 ## Visão Geral
 
 O grupo **Recursos Humanos** do sistema **Rationalis** foi desenvolvido para facilitar a administração dos processos internos, integrando informações dos colaboradores e promovendo uma gestão eficiente. Nele, você pode registrar solicitações de progressão ou promoção, gerenciar desligamentos, consultar demandas de RH e gerar relatórios dos funcionários alocados em cada projeto.
