@@ -1,4 +1,4 @@
-# MÓDULO COOREDENADOR
+# MÓDULO COORDENADOR
 
 Para acessar o sistema **Rationalis**, siga as instruções abaixo:
 
