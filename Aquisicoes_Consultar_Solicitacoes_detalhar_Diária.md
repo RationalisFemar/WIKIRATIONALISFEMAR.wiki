@@ -1,9 +1,17 @@
-## Detalhar solicitação de diária
-
-## Visão Geral
+# Detalhar Solicitação de Diária
 
 
-### Dados da Solicitação
+## Após a seleção do filtro 
+
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Di%C3%A1ria/editadas/01%20-%20Consultar%20Solicita%C3%A7%C3%B5es%20-%20%5B192.168.0.13%5D.png)
+
+
+
+
+### Dados do detalhamento da diária
+
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Di%C3%A1ria/editadas/02%20-%20Detalhamento%20de%20Solicita%C3%A7%C3%A3o%20de%20Di%C3%A1ria%20-%20%5B192.168.0.13%5D.png)
+
 
 - **Status da aquisição:** Status em que se encontra a solicitação (ex: Em Cotação, Aguardando Autorização, Pago...).
 - **Situação da solicitação:** Status em que se encontra o processo (ex: Em Cotação, Aguardando Autorização, Pago...).
