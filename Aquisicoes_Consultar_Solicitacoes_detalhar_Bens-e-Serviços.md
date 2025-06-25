@@ -1,4 +1,4 @@
-# Detalhar Sol. Bens e Serviços
+# Detalhar Solicitação de Bens e Serviços
 
 
 ## Visão geral
