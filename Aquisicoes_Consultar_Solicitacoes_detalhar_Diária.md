@@ -1,13 +1,5 @@
 # Detalhar Solicitação de Diária
 
-## Após a seleção do filtro
-
-Ao acessar o menu `Aquisição > Consultar Solicitações`, é possível aplicar filtros para localizar uma solicitação de diária específica. Basta selecionar o projeto, o tipo de solicitação (ex: Diária), o ano e a situação desejada, e clicar em **CONSULTAR**. Os resultados serão exibidos em formato de tabela.
-
-![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Di%C3%A1ria/editadas/01%20-%20Consultar%20Solicita%C3%A7%C3%B5es%20-%20%5B192.168.0.13%5D.png)
-
----
-
 ## Detalhamento da Solicitação
 
 Ao clicar sobre o número do pedido listado na consulta, será aberta a tela de detalhamento, com todas as informações referentes à solicitação de diária.
