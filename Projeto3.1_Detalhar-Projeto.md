@@ -33,11 +33,23 @@ A seção superior da aba Dados apresenta os principais identificadores e indica
 
 Exibe as informações básicas do projeto:
 
-- **Projeto:** Código e nome do projeto
-- **Situação do Projeto:** (ex: Execução, Finalizado)
-- **Saldo Orçamentário / Saldo Financeiro:** Valores atualizados
-- **Total do Contrato Vigente / Total Executado:** Montantes do projeto
-- **Subprojeto / Apelido Contabilidade / Programa / Interno:** Identificadores adicionais
+- **Título:** Nome oficial do projeto conforme cadastro (ex: CHM LEPLAC BR II).
+- **Cód. Centro de Custo:** Código interno de controle orçamentário vinculado ao projeto (ex: 1.0075 – CHM LEPLAC BR II).
+- **Tipo do Projeto:** Classificação do projeto conforme sua finalidade (ex: PESQUISA CT&I).
+- **Atividades:** Natureza principal das atividades realizadas (ex: PESQUISA).
+- **Código da Folha de Pagamento:** Código usado para controle e identificação de folha de pagamento do projeto (ex: 01.01.001.075).
+- **Natureza do Projeto:** Indica se o projeto é de natureza pública, privada, mista, etc. (ex: EMPRESA–Mista).
+- **Setor:** Área ou departamento interno responsável pela gestão do projeto.
+- **Município:** Localização principal do projeto ou sede de sua execução (ex: RIO DE JANEIRO – RJ).
+- **Apelido:** Nome alternativo utilizado para referência rápida ao projeto (ex: CHM LEPLAC BR II).
+- **Moeda:** Unidade monetária utilizada para movimentações financeiras (ex: REAL).
+- **Objeto:** Descrição completa do objetivo do projeto conforme contrato.
+- **Este projeto segue regras específicas para Diárias previstas em contrato?:** Indica se há regulamentação especial para pagamento de diárias (ex: Sim).
+- **Gerencia Fases como Subprojetos?:** Informa se as fases do projeto são controladas como subprojetos (ex: Não).
+- **Observação:** Campo livre utilizado para anotações gerais.
+- **Valor das Diárias Internacionais em Dólares:** Indica o valor padronizado para diárias internacionais (ex: U$370.0).
+- **Observação da Situação:** Comentário adicional sobre o status atual (ex: ATIVO).
+
 
 #### ![Aba Dados](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png)
 
