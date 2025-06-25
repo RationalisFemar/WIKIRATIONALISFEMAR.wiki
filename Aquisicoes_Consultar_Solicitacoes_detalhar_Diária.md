@@ -1,7 +1,5 @@
 ## Detalhar solicitação de diária
 
----
-
 ## Visão Geral
 
 
