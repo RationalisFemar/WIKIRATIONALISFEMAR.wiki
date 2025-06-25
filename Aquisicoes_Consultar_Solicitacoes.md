@@ -9,7 +9,7 @@
 
 - Projeto (nome do projeto)
 - Tipo de Solicitação: Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha e Bolsista)
-- Situação da solicitação (Em emissão; Aguardando solicitação; 
+- Situação da solicitação (Em emissão; Aguardando autorização; Aguardando autorização externa; Aguardando atendimento; Aguardando RH; Em Atendimento; Pedido Gerado; Atendido; Negado; Cancelado)
 - Número
 - Ano
 - Período de Data
