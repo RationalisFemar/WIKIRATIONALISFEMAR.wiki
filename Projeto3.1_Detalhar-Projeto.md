@@ -11,6 +11,20 @@ Permite visualizar, gerenciar e consultar todas as informações estratégicas d
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/3-Cadastro/Detalhar%20Projeto/Editadas/02%20-%20Dados%20do%20Projeto%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
+A seção superior da aba Dados apresenta os principais identificadores e indicadores financeiros do projeto:
+
+- **Projeto:** Combinação do código interno e nome oficial do projeto (ex: X-020085 – CHM LEPLAC BR II), utilizada para localização e referência rápida.
+- **Situação do Projeto:** Indica o status atual da execução do projeto, como Execução, Finalizado, Cancelado, entre outros.
+- **Interno:** Indica se o projeto é classificado como interno à instituição. Quando marcado como “Não”, o projeto é externo (vinculado a clientes ou financiadores).
+- **Apelido Contabilidade:** Nome alternativo utilizado para fins contábeis e relatórios financeiros internos.
+- **Programa:** Campo opcional para vinculação do projeto a um programa institucional ou estratégico maior.
+- **Saldo Orçamentário:** Valor restante do orçamento aprovado que ainda pode ser utilizado.
+- **Saldo Financeiro:** Valor já disponível em caixa (efetivamente transferido) para execução financeira.
+- **Total do Contrato Vigente:** Valor total contratado e atualmente vigente para o projeto.
+- **Total Executado:** Soma de todos os valores já utilizados, empenhados ou pagos no projeto até o momento.
+
+
+
 ---
 
 ## Abas Funcionais e Campos Explicados
