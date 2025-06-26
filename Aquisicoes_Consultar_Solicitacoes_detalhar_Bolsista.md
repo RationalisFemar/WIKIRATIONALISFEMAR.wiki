@@ -24,10 +24,17 @@ Ao clicar sobre o número do pedido listado na consulta de solicitações do tip
 - **Última Observação do Fluxo:** Comentário mais recente registrado na linha do tempo da solicitação.
 
 ---
+### Anexos
+
+- Lista de documentos enviados com a solicitação.
+- Inclui nome, data de envio e autor.
+- Opções de visualização ou download em Excel/PDF.
+
+---
 
 ### Ordem de Pagamento de Bolsista
 
-![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/editadas/01%20-%20ABA%20Ordem%20de%20pagamento%20de%20bolsista.png)
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/01%20-%20ABA%20Ordem%20de%20pagamento%20de%20bolsista.png)
 
 - Lista das parcelas previstas para pagamento.
 - Cada linha apresenta:
@@ -39,13 +46,6 @@ Ao clicar sobre o número do pedido listado na consulta de solicitações do tip
   - **Motivo:** Justificativa do pagamento (quando preenchido).
   - **Registro do pagamento e data de vencimento.**
 
----
-
-### Anexos
-
-- Lista de documentos enviados com a solicitação.
-- Inclui nome, data de envio e autor.
-- Opções de visualização ou download em Excel/PDF.
 
 ---
 
