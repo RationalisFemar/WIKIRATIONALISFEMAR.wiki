@@ -24,7 +24,7 @@ Use o menu lateral (_Sidebar_) para acessar os tópicos principais. A wiki está
 - 🔹 **[Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)**  
   Solicitação de bens, serviços, diárias, passagens, bolsistas e autônomos.
 
-- 🔹 **[Financeiro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto)**  
+- 🔹 **[Financeiro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Financeiro)**  
   Consultas de pagamentos, prestação de contas, demonstrativos de recursos e gestão financeira.
 
 - 🔹 **[RH - Recursos Humanos](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao)**  
