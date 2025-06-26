@@ -27,7 +27,7 @@ Use o menu lateral (_Sidebar_) para acessar os tópicos principais. A wiki está
 - 🔹 **[Financeiro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Financeiro)**  
   Consultas de pagamentos, prestação de contas, demonstrativos de recursos e gestão financeira.
 
-- 🔹 **[RH - Recursos Humanos](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao)**  
+- 🔹 **[RH - Recursos Humanos](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/RH)**  
   Promoções, desligamentos, relatórios por projeto e outras solicitações relacionadas ao quadro de pessoal.
 
 - 🔹 **[Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/solicitacao%E2%80%90aprovar%E2%80%90solicitacao)**  
