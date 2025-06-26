@@ -51,7 +51,7 @@ Ao clicar sobre o número do pedido listado na consulta de solicitações do tip
 
 ### Histórico
 
-![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/editadas/04%20-%20hist%C3%B3rico.png)
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/04%20-%20hist%C3%B3rico.png)
 
 - Linha do tempo da solicitação, com registros cronológicos de movimentações.
 - Cada linha apresenta:
