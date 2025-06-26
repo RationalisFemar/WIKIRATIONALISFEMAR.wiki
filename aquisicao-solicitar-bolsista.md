@@ -53,6 +53,8 @@ A funcionalidade "Solicitar Bolsista" permite o cadastro, acompanhamento e envio
 
 ## Aba: Ordem de Pagamento de Bolsista
 
+#### ![Ordem de Pagamento de Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/01%20-%20ABA%20Ordem%20de%20pagamento%20de%20bolsista.png)
+
 Listagem dos registros gerados para pagamento:
 
 - **Parcela:** Número sequencial do pagamento.
@@ -65,7 +67,7 @@ Listagem dos registros gerados para pagamento:
 - **Registro do Pagamento:** Número de referência do lançamento no sistema.
 - **Data de Vencimento:** Prazo final para realização do pagamento.
 
-#### ![Ordem de Pagamento de Bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/01%20-%20ABA%20Ordem%20de%20pagamento%20de%20bolsista.png)
+
 
 ---
 
