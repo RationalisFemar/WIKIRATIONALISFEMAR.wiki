@@ -70,6 +70,8 @@ Listagem dos registros gerados para pagamento:
 
 ## Aba: Histórico
 
+#### ![Histórico da Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/04%20-%20hist%C3%B3rico.png)
+
 Permite acompanhar todas as ações realizadas na solicitação:
 
 - **Data:** Quando a alteração ocorreu.
@@ -77,7 +79,7 @@ Permite acompanhar todas as ações realizadas na solicitação:
 - **Usuário:** Quem realizou a ação.
 - **Observações:** Informações detalhadas sobre o evento (ex: devolução para ajustes, aprovação, reenvio, etc.)
 
-#### ![Histórico da Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/04%20-%20hist%C3%B3rico.png)
+
 
 ---
 
