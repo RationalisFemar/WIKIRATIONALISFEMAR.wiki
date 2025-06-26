@@ -18,7 +18,7 @@ Use o menu lateral (_Sidebar_) para acessar os tópicos principais. A wiki está
 - 🔹 **[Acesso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/ModuloCoordenador)**  
   Saiba como fazer login no sistema, redefinir senha e acessar o módulo correto.
 
-- 🔹 **[Cadastro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/ModuloCoordenador)**  
+- 🔹 **[Cadastro](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto)**  
   Gestão completa de projetos: Detalhamento, Cronograma de Desembolso, Equipe e Instrumentos Jurídicos.
 
 - 🔹 **[Aquisição](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)**  
