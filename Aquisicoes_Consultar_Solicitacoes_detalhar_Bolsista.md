@@ -2,7 +2,7 @@
 
 Ao clicar sobre o número do pedido listado na consulta de solicitações do tipo "Bolsista", será aberta a tela de detalhamento com todas as informações vinculadas à solicitação.
 
-![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/editadas/03%20-%20Solicita%C3%A7%C3%A3o%20de%20Bolsista%20-%20%5B192.168.0.13%5D.png)
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Solicita%C3%A7%C3%B5es/Bolsista/Editadas/03%20-%20Solicita%C3%A7%C3%A3o%20de%20Bolsista%20-%20%5B192.168.0.13%5D.png)
 
 ---
 
