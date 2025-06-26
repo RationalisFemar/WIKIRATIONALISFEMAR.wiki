@@ -1,41 +1,63 @@
-### Dados da Solicitação
+# Detalhar Solicitação de Passagem
 
-- **Status da aquisição:** Status em que se encontra a solicitação (ex: Em Cotação, Aguardando Autorização, Pago...).
-- **Situação da solicitação:** Status em que se encontra o processo (ex: Em Cotação, Aguardando Autorização, Pago...).
-- **Número do Pedido:** Número único associado à solicitação, usado como referência interna.
-- **Data de Criação:** Indica a data em que a solicitação foi registrada no sistema.
-- **Número do Pedido:** Número específico do pedido feito.
-- **Rubrica:**: Registro referente a linha de orçamento e classificação de despesas.
-- **Sub-elemento de despesas (SED):** É O “sobrenome” da rubrica que detalha o objeto do gasto, indispensável para controles contábeis finos e relatórios no Rationalis.
-- **Projeto Vinculado:** Exibe o nome completo do projeto ao qual a solicitação pertence.
-- **Solicitante:** Nome do responsável que realizou a solicitação.
-- **Descrição:** Campo descritivo com detalhes sobre o que está sendo solicitado.
-- **Descrição complementar:** Acréscimo de detalhes à descrição.
-- **Valor Unitário/Quantidade/Valor Total:** Se aplicável, apresenta o valor de cada item e o total acumulado.
-- **Prazo de Atendimento:** Informa o prazo limite para atendimento da demanda.
-- **Sugestão de Fornecedores:** Quando fornecido, apresenta os nomes e contatos de fornecedores sugeridos pelo solicitante.
-- **Local de Entrega:** Endereço ou local para recebimento dos bens/serviços solicitados.
-- **Última Observação do Fluxo:** Comentário mais recente registrado durante o andamento da solicitação.
+Ao clicar sobre o número do pedido listado na consulta, será aberta a tela de detalhamento com todas as informações referentes à solicitação de Passagem.
+
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisição/Consultar%20Solicitações/Passagem/editadas/02%20-%20Solicitação%20de%20Passagem%20-%20%5B192.168.0.13%5D.png)
+
 ---
 
-### Anexos
+### Dados da Solicitação
 
-- Documentos enviados junto à solicitação.
-- Exibição de nome, data de envio e autor do arquivo.
-- Opções de visualização ou download em formato PDF/Excel (quando disponíveis).
+- **Número do Pedido:** Número único atribuído à solicitação no sistema (ex: 362/2025).
+- **Data da Solicitação:** Data em que o pedido foi cadastrado (ex: 27/02/2025).
+- **Prazo:** Data prevista para atendimento da solicitação (ex: 14/03/2025).
+- **Situação:** Status atual do pedido (ex: Atendido).
+- **Projeto Vinculado:** Nome do projeto ao qual a solicitação está associada.
+- **Fase:** Etapa contratual do projeto (ex: TC).
+- **Rubrica:** Classificação orçamentária da despesa (ex: DIÁRIAS, PASSAGENS, etc).
 
-### Histórico
+---
 
-- Registro completo das movimentações da solicitação.
-- Cada linha indica:
-  - **Data da movimentação**
-  - **Situação alcançada:** Em emissão, aguardando autorização, pedido gerado e atendido 
-  - **Responsável pela ação** Usuário solicitante 
-  - **Observação incluída (quando houver)**
+### Dados do Solicitante
 
+- **Nome:** Nome completo do favorecido.
+- **CPF, Identidade, Órgão Expedidor, Data de Expedição**
+- **Telefone, Celular, Email**
+- **Tipo de Passagem:** Nacional ou Internacional.
+- **Tipo de Destino:** Identificação do destino (ex: Nacional).
+- **Cidade/Pais de Destino:** Local da viagem (ex: Estados Unidos da América).
+- **Motivo da Viagem:** Justificativa funcional (ex: Workshop Internacional).
+- **Bagagem Despachada no Retorno:** Informação se há despacho de bagagem no retorno.
+- **Observação:** Campo livre para comentários do solicitante.
+- **Última Observação do Fluxo:** Informação mais recente registrada no fluxo (ex: Solicitação atendida).
+
+---
+
+### Trechos da Viagem
+
+Tabela com os deslocamentos planejados para a viagem:
+
+- **Cidade Origem / Cidade Destino**
+- **Data de Saída / Período de Saída**
+- **Data de Retorno / Período de Retorno**
+
+---
+
+### Histórico da Solicitação
+
+Registro de todas as movimentações da solicitação até o momento:
+
+![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisição/Consultar%20Solicitações/Passagem/editadas/03%20-%20HISTÓRICO.png)
+
+Cada linha inclui:
+
+- **Data:** Data da movimentação.
+- **Situação:** Situação alcançada no momento (ex: Em emissão, Aguardando autorização, Pedido Gerado, Atendido).
+- **Usuário:** Quem realizou a ação.
+- **Observação:** Texto descritivo incluído pelo usuário.
 
 ---
 
 <div style="text-align:center; margin-top:30px;">
-  <em>Última atualização: DD/MM/AAAA</em>
+  <em>Última atualização: 26/06/2025</em>
 </div>
