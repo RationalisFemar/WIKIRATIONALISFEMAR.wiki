@@ -29,14 +29,11 @@ A funcionalidade "Solicitar Bolsista" permite o cadastro, acompanhamento e envio
 - **Valor total:** Valor acumulado ao final da bolsa.
 - **Descrição das atividades:** Resumo das tarefas e objetivos do bolsista no projeto.
 - **Código CBO:** Código Brasileiro de Ocupações, vinculado à função desempenhada.
-
 - **Solicitante:** Nome do responsável por submeter a solicitação.
 - **Observação:** Campo livre para justificativas, recomendações ou observações adicionais.
-
 - **Dados do Bolsista:** Nome completo, CPF, PIS, Identidade (número, UF e órgão expedidor), Data de Expedição, Data de Nascimento, Sexo, Nacionalidade, endereço completo, e-mail, telefone e naturalidade.
 - **Dados bancários:** Banco, Agência, Conta e Tipo de Conta.
 - **Tipo da conta:** Corrente ou poupança, normalmente especificada conforme exigência do projeto.
-
 ---
 
 ## Aba: Anexos
