@@ -33,6 +33,8 @@ Use o menu lateral (_Sidebar_) para acessar os tópicos principais. A wiki está
 - 🔹 **[Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/solicitacao%E2%80%90aprovar%E2%80%90solicitacao)**  
   Aprovação de solicitações de qualquer natureza.
 
+OBS: RECOMENDAMOS AUMENTAR O TAMANHO DA PAGINA PARA MELHOR VISUALIZAÇÃO DAS IMAGENS INCLUSAS. 
+
 ---
 
 ## 🎯 Objetivos da Wiki
