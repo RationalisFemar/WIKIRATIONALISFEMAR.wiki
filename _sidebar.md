@@ -21,7 +21,7 @@
 
     * [Resumo Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Resumo%E2%80%90do%E2%80%90Projeto)
     * [Cronograma Desembolso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Cronograma%E2%80%90Desembolso)
-  * [AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
+  *📦[AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
     * [Consultar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
          * [Detalhar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar)
              * [Detalhar sol. Bens e Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bens-e-Servi%C3%A7os)
@@ -41,7 +41,7 @@
     * [Requisição de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90requisicao%E2%80%90de%E2%80%90pessoal)
     * [Recebimento de Transferência de Material Permanente](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/aquisicao%E2%80%90recebimento%E2%80%90de%E2%80%90transferencia%E2%80%90de%E2%80%90material%E2%80%90permanente)
 
-  * [FINANCEIRO](Financeiro)
+  * 💰[FINANCEIRO](Financeiro)
     * [Consulta de Pagamentos do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto)
     * [Demonstrativo de Recursos do Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90de%E2%80%90recursos%E2%80%90do%E2%80%90projeto)
     * [Demonstrativo do Comprometido](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90do%E2%80%90comprometido)
@@ -49,7 +49,7 @@
     * [Prestação de Contas](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90prestacao%E2%80%90de%E2%80%90contas)
     * [Consulta Gerencial](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90gerencial)
 
-  * [RECURSOS HUMANOS](RH)
+  * 👥[RECURSOS HUMANOS](RH)
     * [Progressão/Promoção](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90progressao%E2%80%90promocao)
     * [Desligamento de Pessoal](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90desligamento%E2%80%90de%E2%80%90pessoal)
     * [Consultar Solicitações RH](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/rh%E2%80%90consultar%E2%80%90solicitacoes%E2%80%90rh)
