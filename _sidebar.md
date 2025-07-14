@@ -1,6 +1,6 @@
 * [MANUAL RATIONALIS](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)
 * [MÓDULO COORDENADOR](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/ModuloCoordenador)
-  * [CADASTRO](Projeto)
+  * 🗂️[CADASTRO](Projeto)
     * [Detalhar Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto)
          * [Aba dados](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto#1-aba-dados)
          * [Aba coordenador](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto#2-aba-coordenador)
