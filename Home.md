@@ -12,9 +12,6 @@ Esta é a documentação oficial do **Rationalis**, o sistema ERP desenvolvido p
 
 Use o menu lateral (_Sidebar_) para acessar os tópicos principais. A wiki está dividida em módulos conforme as funcionalidades do sistema:
 
-- 🔹 **[Manual Rationalis](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki)**  
-  Introdução ao sistema, objetivos, escopo e visão geral.
-
 - 🔹 **[Acesso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/ModuloCoordenador)**  
   Saiba como fazer login no sistema, redefinir senha e acessar o módulo correto.
 
