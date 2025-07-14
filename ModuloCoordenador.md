@@ -39,7 +39,7 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 
   <p>As opções disponíveis na página inicial podem variar conforme as permissões associadas ao seu cargo. Se tiver dificuldades, verifique suas credenciais ou entre em contato com o suporte técnico.</p>
 
-# FUNCIONALIDADES
+# Grupos e Funcionalidades
 
 ### 🗂️ CADASTRO
 - [**Detalhar Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto): Visualização dos projetos vinculados ao coordenador.
