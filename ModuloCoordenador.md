@@ -61,7 +61,7 @@ A página inicial possui grupos e funcionalidades disponíveis conforme as permi
 ### 💰 FINANCEIRO
 - [**Consulta de Pagamentos do Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90pagamentos%E2%80%90do%E2%80%90projeto): Consultar valores pagos e pendentes.
 - [**Demonstrativos de Recursos do projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90de%E2%80%90recursos%E2%80%90do%E2%80%90projeto): Acompanhamento da movimentação financeira.
-- [**Demostrativo do Comprometido**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90do%E2%80%90comprometido): Consulta a registros de valores comprometidos e seus devidos registros, fases e descrições.
+- [**Demostrativo do Comprometido**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90demonstrativo%E2%80%90do%E2%80%90comprometido): Registros de valores comprometidos suas devidas fases e descrições.
 - [**Consulta de Ordem de Pagamento de Bolsista**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90de%E2%80%90ordem%E2%80%90de%E2%80%90pagamento%E2%80%90de%E2%80%90bolsista): Verificar ordens de pagamento emitidas para bolsistas.
 - [**Prestação de Contas**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90prestacao%E2%80%90de%E2%80%90contas): Submissão de relatórios e documentos contábeis.
 - [**Consulta Gerencial**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/financeiro%E2%80%90consulta%E2%80%90gerencial): Visão analítica dos dados financeiros.
