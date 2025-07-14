@@ -9,10 +9,50 @@
 
 - Projeto (nome do projeto)
 - Tipo de Solicitação: Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha e Bolsista)
-- Situação da solicitação (Em emissão, Aguardando autorização, Aguardando autorização externa, Aguardando atendimento, Aguardando RH, Em Atendimento, Pedido Gerado, Atendido, Negado, Cancelado)
 - Número
 - Ano
 - Período de Data
+
+#### Situação da Solicitação
+
+A **situação da solicitação** indica em que etapa do fluxo de aprovação ou execução uma determinada solicitação se encontra dentro do sistema Rationalis. Abaixo estão os significados de cada status possível:
+
+### - **Em emissão**
+A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
+
+### - **Aguardando autorização**
+A solicitação foi enviada e aguarda validação interna.
+
+### - **Aguardando autorização externa**
+A solicitação está pendente de aprovação por parte de um coordenador do projeto em questão.
+
+### - **Aguardando atendimento**
+A solicitação foi aprovada e está na fila para ser processada/executada (ex: compra, pagamento ou contratação).
+
+### - **Aguardando RH**
+Solicitação foi aprovada, mas depende da análise e liberação do setor de Recursos Humanos (comum em pedidos de bolsista, passagem ou diária).
+
+### - **Em atendimento**
+A solicitação está sendo processada ou já está em fase de execução.
+
+### - **Pedido Gerado**
+A solicitação resultou na criação de um pedido formal no sistema.
+
+### - **Atendido**
+A solicitação foi concluída com sucesso. O item ou serviço solicitado foi entregue, pago ou processado integralmente.
+
+### - **Negado**
+A solicitação foi rejeitada por um dos responsáveis no fluxo de aprovação. Não será executada.
+
+### - **Cancelado**
+A solicitação foi anulada manualmente por um usuário com permissão, antes de sua conclusão.
+
+---
+
+> ℹ️ Esses status são fundamentais para o acompanhamento e gestão das demandas internas. Cada transição de status é registrada no **Histórico da Solicitação**.
+
+
+
 
 Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize uma tabela com informações gerais das solicitações, como:
 
