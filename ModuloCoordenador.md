@@ -3,10 +3,11 @@
 
 ## 1. Acesso ao Portal da FEMAR
 
-Para acessar o sistema **Rationalis**, siga as instruções abaixo:
+Para acessar o sistema **Rationalis**, siga as instruções abaixo ou [clique aqui](https://rationalis.fundacaofemar.org.br:9443/rationalis/secure/entrar-login.jsp).
+
 
 1. Acesse o [Portal da FEMAR](https://fundacaofemar.org.br/portalwordpress).
-2. No canto direito da tela, clique em **Área do Coordenador**.
+2. No canto direito da tela, clique em [**Área do Coordenador**](https://fundacaofemar.org.br/portalwordpress/area-do-coordenador/).
 3. Na nova tela, selecione o botão **RATIONALIS - Módulo Externo** para ser redirecionado ao sistema.
 
 ## 2. Login no Rationalis
