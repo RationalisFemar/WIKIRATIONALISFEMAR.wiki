@@ -35,7 +35,7 @@ Solicitação foi aprovada, mas depende da análise e liberação do setor de Re
 #### - **Em atendimento**
 A solicitação está sendo processada ou já está em fase de execução.
 
-### - **Pedido Gerado**
+#### - **Pedido Gerado**
 A solicitação resultou na criação de um pedido formal no sistema.
 
 #### - **Atendido**
