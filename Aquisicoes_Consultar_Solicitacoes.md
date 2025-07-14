@@ -12,13 +12,8 @@
 - Número
 - Ano
 - Período de Data
-
-### Situação da Solicitação
-
-A **situação da solicitação** indica em que etapa do fluxo de aprovação ou execução uma determinada solicitação se encontra dentro do sistema Rationalis. Abaixo estão os significados de cada status possível:
-
-#### - **Em emissão**
-A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
+- **Situação da solicitação** filtro que indica em que etapa do fluxo de aprovação ou execução uma determinada solicitação se encontra:
+#### - **Em emissão** - A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
 
 #### - **Aguardando autorização**
 A solicitação foi enviada e aguarda validação interna.
@@ -44,7 +39,7 @@ A solicitação foi concluída com sucesso. O item ou serviço solicitado foi en
 #### - **Negado**
 A solicitação foi rejeitada por um dos responsáveis no fluxo de aprovação. Não será executada.
 
-### - **Cancelado**
+#### - **Cancelado**
 A solicitação foi anulada manualmente por um usuário com permissão, antes de sua conclusão.
 
 ---
