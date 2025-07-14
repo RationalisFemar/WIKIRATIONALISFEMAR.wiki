@@ -25,7 +25,7 @@ Para acessar o Sistema Rationalis pelo portal da FEMAR, siga as instruções aba
 
 
 
-## 3. Pagina Inicial
+## 3. Página Inicial
 
 Após realizar o login, você terá acesso ao menu principal com os seguintes grupos de funcionalidades:
 
