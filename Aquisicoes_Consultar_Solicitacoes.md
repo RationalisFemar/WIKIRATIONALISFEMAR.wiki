@@ -12,15 +12,15 @@
 - Número
 - Ano
 - Período de Data
-- **Situação da solicitação** filtro que indica em que etapa do fluxo de aprovação (ver Etapas do fluxo de aprovação) uma determinada solicitação se encontra.
+- Situação da solicitação: filtro que indica em que etapa do fluxo de aprovação (ver Etapas do fluxo de aprovação) uma determinada solicitação se encontra.
 
-### **Etapas do fluxo de aprovação:**
+### **Etapas do fluxo de aprovação**
 
 #### **Em emissão:** A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
 #### **Aguardando autorização:** - A solicitação foi enviada e aguarda validação interna.
 #### **Aguardando autorização externa:** - A solicitação está pendente de aprovação por parte de um coordenador do projeto em questão.
 #### **Aguardando atendimento:** A solicitação foi aprovada e está na fila para ser processada/executada (ex: compra, pagamento ou contratação).
-#### **Aguardando RH: ** Solicitação foi aprovada, mas depende da análise e liberação do setor de Recursos Humanos (comum em pedidos de bolsista, passagem ou diária).
+#### **Aguardando RH:** A solicitação foi aprovada, mas depende da análise e liberação do setor de Recursos Humanos (comum em pedidos de bolsista, passagem ou diária).
 #### **Em atendimento: ** A solicitação está sendo processada ou já está em fase de execução.
 #### **Pedido Gerado:** A solicitação resultou na criação de um pedido formal no sistema.
 #### **Atendido:** A solicitação foi concluída com sucesso. O item ou serviço solicitado foi entregue, pago ou processado integralmente.
