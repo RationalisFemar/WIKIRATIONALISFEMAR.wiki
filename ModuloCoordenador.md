@@ -11,8 +11,7 @@ Para acessar o sistema Rationalis pelo portal da FEMAR, siga as instruções aba
 
 ## 2. Login no Rationalis
 
-- **Página de Login:**  
-  Você será direcionado para a página de login do Rationalis.
+Você será direcionado para a página de login do Rationalis:
 
 
 <div style="text-align:center; margin-top:50px;">
