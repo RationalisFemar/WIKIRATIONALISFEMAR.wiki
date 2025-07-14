@@ -27,8 +27,6 @@ Use o menu lateral para acessar os tópicos principais:
 - 🔹 **[RH - Recursos Humanos](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/RH)**  
   Promoções, desligamentos, relatórios por projeto e outras solicitações relacionadas ao quadro de pessoal.
 
-- 🔹 **[Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/solicitacao%E2%80%90aprovar%E2%80%90solicitacao)**  
-  Aprovação de solicitações de qualquer natureza.
 
 OBS: RECOMENDAMOS AUMENTAR O TAMANHO DA PAGINA NAS CONFIGURAÇÕES DO NAVEGADOR PARA MELHOR VISUALIZAÇÃO DAS IMAGENS INCLUSAS (125% OU 150%). 
 
