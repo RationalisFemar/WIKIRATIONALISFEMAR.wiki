@@ -13,7 +13,7 @@
 - Ano
 - Período de Data
 - **Situação da solicitação** filtro que indica em que etapa do fluxo de aprovação ou execução uma determinada solicitação se encontra:
-#### - **Em emissão** - A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
+#### **Em emissão** - A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
 
 #### - **Aguardando autorização**
 A solicitação foi enviada e aguarda validação interna.
