@@ -5,7 +5,7 @@
 A funcionalidade **Consulta de Pagamentos do Projeto** permite localizar registros financeiros vinculados a um projeto específico, utilizando filtros avançados. É uma ferramenta útil para auditoria, conferência contábil, emissão de relatórios e acompanhamento da execução orçamentária.
 
 <div style="text-align:center; margin-top:20px;">
-  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Pagamentos/editadas/01%20-%20Consulta%20de%20Pagamentos%20do%20Projeto.png" style="max-width:100%; height:auto; border-radius:8px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/5-Financeiro/Consulta%20de%20Pagamento%20do%20Projeto/FireShot%20Capture%20019%20-%20Consulta%20de%20Pagamentos%20do%20Projeto%20-%20%5B192.168.0.13%5D.png" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
 
 ---
