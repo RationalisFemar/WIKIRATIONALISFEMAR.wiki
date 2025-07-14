@@ -21,7 +21,7 @@
 #### **Aguardando autorização externa:** - A solicitação está pendente de aprovação por parte de um coordenador do projeto em questão.
 #### **Aguardando atendimento:** A solicitação foi aprovada e está na fila para ser processada/executada (ex: compra, pagamento ou contratação).
 #### **Aguardando RH:** A solicitação foi aprovada, mas depende da análise e liberação do setor de Recursos Humanos (comum em pedidos de bolsista, passagem ou diária).
-#### **Em atendimento: ** A solicitação está sendo processada ou já está em fase de execução.
+#### **Em atendimento:** A solicitação está sendo processada ou já está em fase de execução.
 #### **Pedido Gerado:** A solicitação resultou na criação de um pedido formal no sistema.
 #### **Atendido:** A solicitação foi concluída com sucesso. O item ou serviço solicitado foi entregue, pago ou processado integralmente.
 #### **Negado:** A solicitação foi rejeitada por um dos responsáveis no fluxo de aprovação. Não será executada.
