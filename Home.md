@@ -37,7 +37,7 @@ OBS: RECOMENDAMOS AUMENTAR O TAMANHO DA PAGINA NAS CONFIGURAÇÕES DO NAVEGADOR 
 ## 🎯 Objetivos da Wiki
 
 - **📚 Centralizar Informações:** Um único lugar para encontrar todas as orientações do sistema.
-- **🔍 Facilitar o Uso:** Tutoriais ilustrados, fluxogramas e exemplos reais para guiar cada ação.
+- **🔍 Facilitar o Uso:** Tutoriais ilustrados com imagens e exemplos reais para guiar cada ação.
 - **📊 Apoiar Decisões:** Dados atualizados e acessíveis para uso estratégico e operacional.
 
 ---
