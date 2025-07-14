@@ -13,35 +13,35 @@
 - Ano
 - Período de Data
 
-#### Situação da Solicitação
+### Situação da Solicitação
 
 A **situação da solicitação** indica em que etapa do fluxo de aprovação ou execução uma determinada solicitação se encontra dentro do sistema Rationalis. Abaixo estão os significados de cada status possível:
 
-### - **Em emissão**
+#### - **Em emissão**
 A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
 
-### - **Aguardando autorização**
+#### - **Aguardando autorização**
 A solicitação foi enviada e aguarda validação interna.
 
-### - **Aguardando autorização externa**
+#### - **Aguardando autorização externa**
 A solicitação está pendente de aprovação por parte de um coordenador do projeto em questão.
 
-### - **Aguardando atendimento**
+#### - **Aguardando atendimento**
 A solicitação foi aprovada e está na fila para ser processada/executada (ex: compra, pagamento ou contratação).
 
-### - **Aguardando RH**
+#### - **Aguardando RH**
 Solicitação foi aprovada, mas depende da análise e liberação do setor de Recursos Humanos (comum em pedidos de bolsista, passagem ou diária).
 
-### - **Em atendimento**
+#### - **Em atendimento**
 A solicitação está sendo processada ou já está em fase de execução.
 
 ### - **Pedido Gerado**
 A solicitação resultou na criação de um pedido formal no sistema.
 
-### - **Atendido**
+#### - **Atendido**
 A solicitação foi concluída com sucesso. O item ou serviço solicitado foi entregue, pago ou processado integralmente.
 
-### - **Negado**
+#### - **Negado**
 A solicitação foi rejeitada por um dos responsáveis no fluxo de aprovação. Não será executada.
 
 ### - **Cancelado**
