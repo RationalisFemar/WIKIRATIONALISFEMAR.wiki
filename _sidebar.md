@@ -21,7 +21,7 @@
 
     * [Resumo Projeto](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Resumo%E2%80%90do%E2%80%90Projeto)
     * [Cronograma Desembolso](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Cronograma%E2%80%90Desembolso)
-  *📦[AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
+  * 📦[AQUISIÇÃO](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/AQUISI%C3%87%C3%83O)
     * [Consultar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes)
          * [Detalhar solicitações](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar)
              * [Detalhar sol. Bens e Serviços](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Aquisicoes_Consultar_Solicitacoes_detalhar_Bens-e-Servi%C3%A7os)
