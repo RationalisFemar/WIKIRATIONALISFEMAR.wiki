@@ -12,7 +12,9 @@
 - Número
 - Ano
 - Período de Data
-- **Situação da solicitação** filtro que indica em que etapa do fluxo de aprovação ou execução uma determinada solicitação se encontra:
+- **Situação da solicitação** filtro que indica em que etapa do fluxo de aprovação (ver Etapas do fluxo de aprovação) uma determinada solicitação se encontra.
+
+### **Etapas do fluxo de aprovação**
 #### **Em emissão** - A solicitação está sendo criada ou editada. Ainda não foi enviada para o fluxo de autorização.
 
 #### - **Aguardando autorização**
@@ -45,8 +47,6 @@ A solicitação foi anulada manualmente por um usuário com permissão, antes de
 ---
 
 > ℹ️ Esses status são fundamentais para o acompanhamento e gestão das demandas internas. Cada transição de status é registrada no **Histórico da Solicitação**.
-
-
 
 
 Após o prenchimento dos filtros escolhidos clique no botão "Consultar" e visualize uma tabela com informações gerais das solicitações, como:
