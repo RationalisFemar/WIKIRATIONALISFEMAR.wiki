@@ -45,7 +45,8 @@ OBS: RECOMENDAMOS AUMENTAR O TAMANHO DA PAGINA NAS CONFIGURAÇÕES DO NAVEGADOR 
 ## 💬 Feedback e Sugestões
 
 Sua contribuição é essencial!  
-Se notar alguma informação desatualizada ou tiver ideias para melhorar o material, envie seu feedback para a equipe de suporte ou pelo canal institucional.
+Se notar alguma informação desatualizada ou tiver ideias para melhorar o material, envie seu feedback para a equipe de suporte através de nossa 
+[OUVIDORIA](https://fundacaofemar.org.br/portalwordpress/ouvidoria/).
 
 ---
 
