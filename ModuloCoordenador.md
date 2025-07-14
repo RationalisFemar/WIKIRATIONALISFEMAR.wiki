@@ -3,15 +3,19 @@
 
 ## 1. Acesso ao Módulo Coordenador:
 
-Para acessar o Sistema Rationalis pelo portal da FEMAR, siga as instruções abaixo ou [clique aqui](https://rationalis.fundacaofemar.org.br:9443/rationalis/secure/entrar-login.jsp) para pular as etapas.
+Para acessar o Sistema Rationalis pelo portal da FEMAR, siga as instruções abaixo ou [clique aqui](https://rationalis.fundacaofemar.org.br:9443/rationalis/secure/entrar-login.jsp) para ser direcionado.
 
 1. Acesse o [Portal da FEMAR](https://fundacaofemar.org.br/portalwordpress).
 2. No canto direito da tela, clique em [**Área do Coordenador**](https://fundacaofemar.org.br/portalwordpress/area-do-coordenador/).
-3. Na nova tela, selecione o botão **RATIONALIS - Módulo Externo** para ser redirecionado ao sistema.
+3. Na nova tela, selecione a opção **RATIONALIS - Módulo Externo** para ser redirecionado ao sistema.
 
 ## 2. Login no Rationalis
 
-Você será direcionado para a página de login do Rationalis:
+- **Credenciais:**  
+  Insira seu **login** e **senha** fornecidos pela equipe de apoio técnico da FEMAR.
+- **Dúvidas sobre Credenciais:**  
+  Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
+  Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
 
 
 <div style="text-align:center; margin-top:50px;">
@@ -19,11 +23,6 @@ Você será direcionado para a página de login do Rationalis:
 
 </div>
 
-- **Credenciais:**  
-  Insira seu **login** e **senha** fornecidos pela equipe de apoio técnico da FEMAR.
-- **Dúvidas sobre Credenciais:**  
-  Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
-  Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
 
 
 ## 3. Pagina Inicial
