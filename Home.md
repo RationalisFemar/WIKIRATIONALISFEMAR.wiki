@@ -10,7 +10,7 @@ Esta é a documentação oficial do **Rationalis**, o sistema ERP desenvolvido p
 
 ## ▶️ Como Navegar na Wiki
 
-Use o menu lateral (_Sidebar_) para acessar os tópicos principais:
+Use o menu lateral para acessar os tópicos principais:
 
 - 🔹 **[MÓDULO COORDENADOR](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/ModuloCoordenador)**  
   Saiba como acessar o sistema, redefinir senha, visualizar o menu principal e conhecer as funcionalidades disponíveis.
