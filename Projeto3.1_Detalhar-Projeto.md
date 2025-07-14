@@ -67,7 +67,7 @@ Relação dos coordenadores principais:
 
 ### 3. Aba **COORDENADOR FEMAR**
 
-Lista dos responsáveis internos pela FEMAR:
+Lista dos responsáveis internos pelo projeto:
 
 - **CPF, Nome, Telefone, Email**
 
