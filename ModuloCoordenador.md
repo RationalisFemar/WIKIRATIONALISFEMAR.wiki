@@ -22,7 +22,11 @@ Você será direcionado para a página de login do Rationalis:
 - **Credenciais:**  
   Insira seu **login** e **senha** fornecidos pela equipe de apoio técnico da FEMAR.
 - **Dúvidas sobre Credenciais:**  
-  Caso você não possua suas credenciais ou esteja enfrentando problemas para acessar, entre em contato com o suporte.
+- Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
+- Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
+
+
+## 3. Pagina Inicial
 
 <div style="background-color:#f7f7f7; padding:15px; border-radius:8px; margin:20px 0;">
   <strong>Observação:</strong>
@@ -32,12 +36,6 @@ Você será direcionado para a página de login do Rationalis:
 <div style="text-align:center; margin-top:20px;">
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/FireShot%20Capture%20006%20-%20Tela%20Principal%20-%20%5B192.168.0.13%5D.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
-
-## 3. Recuperação de Senha
-
-- Se você esqueceu sua senha, clique no link **"Esqueceu sua senha?"** na página de login.
-- Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
-
 ---
 
 ## Funcionalidades Disponíveis na Tela Inicial
