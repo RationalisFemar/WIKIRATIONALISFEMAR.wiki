@@ -31,12 +31,15 @@ Após realizar o login, você terá acesso ao menu principal com os seguintes gr
 
 <div style="background-color:#f7f7f7; padding:15px; border-radius:8px; margin:20px 0;">
   <strong>Observação:</strong>
-  <p>As opções disponíveis na página inicial podem variar conforme as permissões associadas ao seu cargo. Se tiver dificuldades, verifique suas credenciais ou entre em contato com o suporte técnico.</p>
 </div>
 
 <div style="text-align:center; margin-top:20px;">
   <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/FireShot%20Capture%20006%20-%20Tela%20Principal%20-%20%5B192.168.0.13%5D.png" alt="Banner Rationalis" style="max-width:100%; height:auto; border-radius:8px;">
 </div>
+
+  <p>As opções disponíveis na página inicial podem variar conforme as permissões associadas ao seu cargo. Se tiver dificuldades, verifique suas credenciais ou entre em contato com o suporte técnico.</p>
+
+# FUNCIONALIDADES
 
 ### 🗂️ CADASTRO
 - [**Detalhar Projeto**](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/wiki/Projeto3.1_Detalhar-Projeto): Visualização dos projetos vinculados ao coordenador.
