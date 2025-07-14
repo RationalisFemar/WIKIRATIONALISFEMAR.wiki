@@ -1,56 +1,56 @@
 # Consulta de Pagamentos do Projeto
 
-A funcionalidade **Consulta de Pagamentos do Projeto** permite que o usuário visualize os pagamentos realizados em projetos específicos, aplicando diversos filtros de pesquisa para refinar os resultados.
+## Visão geral
+
+A funcionalidade **Consulta de Pagamentos do Projeto** permite localizar registros financeiros vinculados a um projeto específico, utilizando filtros avançados. É uma ferramenta útil para auditoria, conferência contábil, emissão de relatórios e acompanhamento da execução orçamentária.
+
+<div style="text-align:center; margin-top:20px;">
+  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Consultar%20Pagamentos/editadas/01%20-%20Consulta%20de%20Pagamentos%20do%20Projeto.png" style="max-width:100%; height:auto; border-radius:8px;">
+</div>
 
 ---
 
-## 📌 Acesso à funcionalidade
+## Campos e filtros disponíveis
 
-O usuário deve acessar o menu referente a **Consultas** e selecionar a opção **Consulta de Pagamentos do Projeto**. A tela exibirá os campos disponíveis para pesquisa conforme abaixo:
+A tela apresenta os seguintes campos para refinar a busca:
 
----
-
-## 🧾 Campos disponíveis para filtro
-
-![](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/main/4-Aquisi%C3%A7%C3%A3o/Consultar%20Pagamentos/editadas/01%20-%20Consulta%20de%20Pagamentos%20do%20Projeto.png)
-
-- **Pessoa Física/Jurídica**: Nome completo do beneficiário do pagamento.
-- **CPF / CNPJ**: Documento de identificação do favorecido.
-- **Tipo Documento**: Permite escolher o tipo de documento fiscal vinculado ao pagamento (nota fiscal, recibo, etc.).
-- **Projeto**: Nome do projeto ao qual o pagamento está relacionado.
-- **Fase**: Fase ou etapa do projeto (quando aplicável).
-- **Situação**: Situação do pagamento (ex: autorizado, pago, pendente).
-- **Valor Bruto De / Até**: Permite limitar a busca por faixa de valor bruto pago.
-- **Data de Pagamento De / Até**: Define o intervalo de datas para os pagamentos.
-- **Imune Isenção**: Marcar caso o pagamento seja isento de impostos (ex: instituições imunes).
-- **Decisão Judicial**: Marcar se o pagamento está atrelado a alguma decisão judicial.
-- **Código CFOP**: Código Fiscal de Operações e Prestações, utilizado para identificar a natureza da operação.
+- **Pessoa Física/Jurídica:** Nome do beneficiário.
+- **CPF / CNPJ:** Documentos de identificação.
+- **Tipo de Documento:** Seleciona o tipo de comprovante (nota fiscal, recibo etc.).
+- **Projeto:** Seleciona o projeto (nome e código).
+- **Fase:** Fase do projeto à qual o pagamento está vinculado.
+- **Situação:** Situação do pagamento (pago, autorizado, pendente...).
+- **Valor Bruto De / Até:** Intervalo de valores para busca por valor bruto.
+- **Data de Pagamento De / Até:** Intervalo de datas para filtrar os pagamentos realizados.
+- **Imune Isenção:** Filtra pagamentos isentos de tributos.
+- **Decisão Judicial:** Pagamentos amparados por decisão judicial.
+- **Código CFOP:** Código fiscal relacionado à operação.
 
 ---
 
-## 🧮 Ações disponíveis
+## Ações disponíveis
 
-- **Consultar**: Executa a busca com base nos filtros preenchidos.
-- **Limpar**: Remove todos os dados preenchidos nos campos.
-- **Voltar**: Retorna à tela anterior.
+- **Consultar:** Executa a busca com os filtros definidos.
+- **Limpar:** Limpa todos os campos preenchidos.
+- **Voltar:** Retorna à tela anterior do sistema.
 
 ---
 
-## ✅ Resultado da consulta
+## Resultados esperados
 
-Após clicar em **Consultar**, o sistema exibirá os registros de pagamento que atendem aos critérios preenchidos. Os resultados geralmente incluem:
+Após realizar a consulta, o sistema exibirá uma lista de pagamentos que atendem aos critérios definidos, contendo colunas com:
 
-- Número do Documento  
-- Beneficiário  
-- Valor Bruto  
-- Data de Pagamento  
-- Situação  
-- Projeto vinculado  
-- Outras informações relevantes ao pagamento.
+- Número do Documento
+- Favorecido
+- Valor Bruto
+- Situação
+- Data de Pagamento
+- Projeto/Fase relacionados
+- Tipo de documento
+- Detalhamento adicional (quando disponível)
 
 ---
 
 <div style="text-align:center; margin-top:30px;">
   <em>Última atualização: 26/06/2025</em>
 </div>
-
