@@ -18,7 +18,7 @@ Para acessar o Sistema Rationalis pelo portal da FEMAR, siga as instruções aba
   Siga as instruções enviadas para o seu e-mail cadastrado para redefinir sua senha.
 
 
-* <div style="text-align:center; margin-top:50px;">
+<div style="text-align:100px; margin-top:50px;">
  <img src="https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/2-ACESSO/LOGIN.png" alt="Banner Rationalis" style="max-width:100%; height:50x; border-radius:8px;">
 
 </div>
