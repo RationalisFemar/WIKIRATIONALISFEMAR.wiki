@@ -36,3 +36,88 @@ Após o preenchimento, o botão `ENVIAR` disponibiliza a solicitação no fluxo 
 
 Mensagem de confirmação:
 
+
+
+---
+
+### Cancelamento de Solicitação
+
+Antes da etapa final, é possível cancelar a solicitação mediante justificativa obrigatória.
+
+Campos apresentados:
+
+- **Número da Solicitação**
+- **Tipo**
+- **Situação atual**
+- **Projeto**
+- **Campo de Justificativa de Cancelamento**
+
+Botões disponíveis:
+
+- `CONFIRMAR` — executa o cancelamento
+- `DESISTIR` — retorna sem cancelar
+
+---
+
+### Visualização da Solicitação
+
+Após o envio, a solicitação pode ser visualizada em formato detalhado:
+
+- Nome do solicitante
+- Projeto, fase, datas, valor total e mensal
+- Dados do bolsista
+- Situação da solicitação
+- Abas adicionais:
+  - **Anexos**
+  - **Ordem de Pagamento de Bolsista**
+  - **Histórico**
+
+---
+
+## Situações da Solicitação
+
+As solicitações de bolsistas podem estar em um dos seguintes estados:
+
+- **Em emissão**: O usuário está preenchendo a solicitação.
+- **Aguardando autorização**: A solicitação foi enviada e aguarda autorização do responsável interno.
+- **Aguardando autorização externa**: A solicitação requer aprovação de um usuário externo.
+- **Aguardando atendimento**: A solicitação está aguardando a análise de um setor responsável.
+- **Aguardando RH**: A solicitação chegou à etapa de análise pelo Recursos Humanos.
+- **Em Atendimento**: A solicitação está sendo processada.
+- **Pedido Gerado**: A ordem de pagamento foi emitida.
+- **Atendido**: Processo finalizado com sucesso.
+- **Negado**: A solicitação foi recusada por um dos setores envolvidos.
+- **Cancelado**: A solicitação foi anulada por iniciativa do usuário ou automaticamente pelo sistema.
+
+---
+
+## Abas Secundárias
+
+### Anexos
+
+Área onde o solicitante pode adicionar documentos comprobatórios ou complementares. O botão `+ INCLUIR ANEXO` permite a adição de arquivos.
+
+### Ordem de Pagamento de Bolsista
+
+Consulta interna das ordens de pagamento geradas para a solicitação selecionada.
+
+### Histórico
+
+Lista os eventos registrados no processo, incluindo data, ação e responsável.
+
+---
+
+## Botões de Ação
+
+- `VOLTAR`: Retorna para a tela anterior.
+- `ALTERAR`: Permite modificar os dados da solicitação.
+- `ENVIAR`: Submete a solicitação.
+- `CANCELAR SOLICITAÇÃO`: Abre a tela de justificativa de cancelamento.
+
+---
+
+_Última atualização: 16/07/2025_
+
+
+
+
