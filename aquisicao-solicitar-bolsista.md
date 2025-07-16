@@ -36,6 +36,8 @@ Campos obrigatórios:
 
 Após o preenchimento, o botão `SALVAR` armazena os dados do preenchimento permitindo assim a edição futura ou o envio dos dados para inclusão no fluxo de aprovação institucional.
 
+
+![Tela Visualização da Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Solicitar%20Bolsista/editadas/02%20-%20Solicita%C3%A7%C3%A3o%20de%20Bolsista%20-%20%5B192.168.0.13%5D.png?raw=true)
 ---
 
 ### Visualização da Solicitação
@@ -51,7 +53,7 @@ Após o envio, a solicitação pode ser visualizada em formato detalhado:
   - **Ordem de Pagamento de Bolsista**
   - **Histórico**
 
-![Tela Visualização da Solicitação](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Solicitar%20Bolsista/editadas/02%20-%20Solicita%C3%A7%C3%A3o%20de%20Bolsista%20-%20%5B192.168.0.13%5D.png?raw=true)
+
 
 ---
 
