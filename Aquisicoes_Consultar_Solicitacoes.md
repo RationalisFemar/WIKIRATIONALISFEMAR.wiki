@@ -8,7 +8,7 @@
 ### Os filtros de busca para acessar as solicitações são:
 
 - Projeto (nome do projeto)
-- Tipo de Solicitação: Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha e Bolsista)
+- Tipo de Solicitação: Bens/Serviços, Férias, Passagem, Diária, Serviço de Autônomo, Alteração de Folha e Bolsista
 - Número
 - Ano
 - Período de Data
