@@ -83,6 +83,8 @@ As solicitações de bolsistas podem estar em um dos seguintes estados:
 
 Consulta interna das ordens de pagamento geradas para a solicitação selecionada.
 
+![Aba Ordem de pagamento de bolsista](https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/99b810264afdd8e4ccb238c797d95439685fd03c/4-Aquisi%C3%A7%C3%A3o/Solicitar%20Bolsista/editadas/FireShot%20Capture%20084%20-%20Solicita%C3%A7%C3%A3o%20de%20Bolsista%20-%20%5B192.168.0.13%5D.png)
+
 ### Histórico
 
 Lista os eventos registrados no processo, incluindo data, ação e responsável.
