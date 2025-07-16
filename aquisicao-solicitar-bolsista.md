@@ -85,20 +85,6 @@ Campos apresentados:
 - **Projeto**
 - **Campo de Justificativa de Cancelamento**
 
-Botões disponíveis:
 
-- `CONFIRMAR` — executa o cancelamento
-- `DESISTIR` — retorna sem cancelar
-
----
-
-## Botões de Ação
-
-- `VOLTAR`: Retorna para a tela anterior.
-- `ALTERAR`: Permite modificar os dados da solicitação.
-- `ENVIAR`: Submete a solicitação.
-- `CANCELAR SOLICITAÇÃO`: Abre a tela de justificativa de cancelamento.
-
----
 
 _Última atualização: 16/07/2025_
