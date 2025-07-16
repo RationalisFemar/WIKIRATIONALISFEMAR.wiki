@@ -4,6 +4,9 @@
 
 A funcionalidade de **Solicitação de Bolsistas** permite o registro, edição, consulta e cancelamento de solicitações relacionadas à contratação de bolsistas vinculados a projetos gerenciados no sistema Rationalis. A ferramenta é utilizada tanto por usuários internos quanto externos e exige o preenchimento completo dos dados do bolsista e do projeto associado.
 
+
+https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Solicitar%20Bolsista/FireShot%20Capture%20060%20-%20Incluir%20CPF%20do%20Bolsista%20-%20%5B192.168.0.13%5D.png
+
 ---
 
 ## Funcionalidades Principais
@@ -11,6 +14,9 @@ A funcionalidade de **Solicitação de Bolsistas** permite o registro, edição,
 ### Inclusão/Alteração de Solicitação
 
 Permite o cadastro de um novo bolsista ou alteração de uma solicitação existente.
+
+https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Solicitar%20Bolsista/editadas/01%20-%20Inclus%C3%A3o_Altera%C3%A7%C3%A3o%20de%20Solicita%C3%A7%C3%A3o%20de%20Bolsista%20-%20%5B192.168.0.13%5D.png
+
 
 Campos obrigatórios:
 
@@ -32,32 +38,8 @@ Campos obrigatórios:
 
 ### Confirmação e Envio
 
-Após o preenchimento, o botão `ENVIAR` disponibiliza a solicitação no fluxo de aprovação institucional.
-
-Mensagem de confirmação:
-
-
-
----
-
-### Cancelamento de Solicitação
-
-Antes da etapa final, é possível cancelar a solicitação mediante justificativa obrigatória.
-
-Campos apresentados:
-
-- **Número da Solicitação**
-- **Tipo**
-- **Situação atual**
-- **Projeto**
-- **Campo de Justificativa de Cancelamento**
-
-Botões disponíveis:
-
-- `CONFIRMAR` — executa o cancelamento
-- `DESISTIR` — retorna sem cancelar
-
----
+Após o preenchimento, o botão `SALVAR` armazena os dados do preenchimento permitindo assim a edição futura ou
+o envio dos dados para inclusão no fluxo de aprovação institucional.
 
 ### Visualização da Solicitação
 
@@ -104,6 +86,32 @@ Consulta interna das ordens de pagamento geradas para a solicitação selecionad
 ### Histórico
 
 Lista os eventos registrados no processo, incluindo data, ação e responsável.
+
+
+
+---
+
+### Cancelamento de Solicitação
+
+Antes da etapa final, é possível cancelar a solicitação mediante justificativa obrigatória.
+
+https://github.com/RationalisFemar/WIKIRATIONALISFEMAR/blob/Prints-telaswiki/4-Aquisi%C3%A7%C3%A3o/Solicitar%20Bolsista/FireShot%20Capture%20064%20-%20Cancelamento%20de%20Solicita%C3%A7%C3%A3o%20-%20%5B192.168.0.13%5D.png
+
+Campos apresentados:
+
+- **Número da Solicitação**
+- **Tipo**
+- **Situação atual**
+- **Projeto**
+- **Campo de Justificativa de Cancelamento**
+
+Botões disponíveis:
+
+- `CONFIRMAR` — executa o cancelamento
+- `DESISTIR` — retorna sem cancelar
+
+---
+
 
 ---
 
