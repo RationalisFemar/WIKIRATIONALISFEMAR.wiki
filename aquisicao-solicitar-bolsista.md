@@ -8,8 +8,6 @@ A funcionalidade de **Solicitação de Bolsistas** permite o registro, edição,
 
 ---
 
-## Funcionalidades Principais
-
 ### Inclusão/Alteração de Solicitação
 
 Permite o cadastro de um novo bolsista ou alteração de uma solicitação existente.
