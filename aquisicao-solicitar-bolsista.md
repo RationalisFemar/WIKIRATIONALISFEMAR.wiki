@@ -44,10 +44,13 @@ Após o preenchimento, o botão `SALVAR` armazena os dados do preenchimento perm
 
 Após o envio, a solicitação pode ser visualizada em formato detalhado:
 
+No topo da página é apresentado um resumo visual do fluxo da solicitação. 
+Logo abaixo serão exibidos outros detalhes como:
+
 - Nome do solicitante
 - Projeto, fase, datas, valor total e mensal
 - Dados do bolsista
-- Situação da solicitação
+- Situação da solicitação: Detalhes específico do fluxo atualizado
 - Abas adicionais:
   - **Anexos**
   - **Ordem de Pagamento de Bolsista**
@@ -63,8 +66,7 @@ As solicitações de bolsistas podem estar em um dos seguintes estados:
 
 - **Em emissão**: O usuário está preenchendo a solicitação.
 - **Aguardando autorização**: A solicitação foi enviada e aguarda autorização do responsável interno.
-- **Aguardando autorização externa**: A solicitação requer aprovação de um usuário externo.
-- **Aguardando atendimento**: A solicitação está aguardando a análise de um setor responsável.
+- **Aguardando RH**: A solicitação chegou à etapa de análise pelo Recursos Humanos.
 - **Aguardando RH**: A solicitação chegou à etapa de análise pelo Recursos Humanos.
 - **Em Atendimento**: A solicitação está sendo processada.
 - **Pedido Gerado**: A ordem de pagamento foi emitida.
