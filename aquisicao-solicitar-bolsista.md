@@ -47,7 +47,7 @@ Logo abaixo serão exibidos outros detalhes como:
 - Nome do solicitante
 - Projeto, fase, datas, valor total e mensal
 - Dados do bolsista
-- Situação da solicitação: Detalhes específico do fluxo atualizado
+- Situação da solicitação: Detalhes específicos do fluxo atualizado.
 - Abas adicionais:
   - **Anexos**
   - **Ordem de Pagamento de Bolsista**
