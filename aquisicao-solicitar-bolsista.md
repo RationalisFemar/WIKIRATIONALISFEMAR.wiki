@@ -53,26 +53,6 @@ Logo abaixo serão exibidos outros detalhes como:
   - **Ordem de Pagamento de Bolsista**
   - **Histórico**
 
-
-
----
-
-## Situações da Solicitação
-
-As solicitações de bolsistas podem estar em um dos seguintes estados:
-
-- **Em emissão**: O usuário está preenchendo a solicitação.
-- **Aguardando autorização**: A solicitação foi enviada e aguarda autorização do responsável interno.
-- **Aguardando RH**: A solicitação chegou à etapa de análise pelo Recursos Humanos.
-- **Aguardando RH**: A solicitação chegou à etapa de análise pelo Recursos Humanos.
-- **Em Atendimento**: A solicitação está sendo processada.
-- **Pedido Gerado**: A ordem de pagamento foi emitida.
-- **Atendido**: Processo finalizado com sucesso.
-- **Negado**: A solicitação foi recusada por um dos setores envolvidos.
-- **Cancelado**: A solicitação foi anulada por iniciativa do usuário ou automaticamente pelo sistema.
-
----
-
 ## Abas Secundárias
 
 ### Anexos
