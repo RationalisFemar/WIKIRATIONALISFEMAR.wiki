@@ -4,7 +4,7 @@
 
 ## Visão geral
 
-Permite visualizar, gerenciar e consultar todas as informações estratégicas de um projeto cadastrado no sistema Rationalis. Essa tela é composta por múltiplas abas/tabs, cada uma focada em uma dimensão do projeto.
+Permite visualizar todas as informações estratégicas de um projeto cadastrado no sistema Rationalis. Essa tela é composta por múltiplas abas/tabs, cada uma focada em uma dimensão do projeto.
 
 
 <div style="text-align:center; margin-top:20px;">
